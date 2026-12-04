@@ -1,0 +1,72 @@
+[
+  {
+    "company": "ExampleCo A",
+    "negative_factors": [
+      {
+        "factor": "old factor",
+        "severity": 1
+      }
+    ],
+    "obesity_position": "entrant",
+    "pipeline": [
+      {
+        "asset": "AX-1",
+        "mechanism": "m",
+        "phase": "Phase 2"
+      },
+      {
+        "asset": "AX-2",
+        "mechanism": "m",
+        "phase": "Phase 1"
+      },
+      {
+        "asset": "AX-3",
+        "mechanism": "m",
+        "phase": "Phase 1"
+      }
+    ],
+    "recent_signals": [
+      {
+        "date": "2026-05-01",
+        "signal": "old signal",
+        "strength": "weak",
+        "url": "https://example.org/synthetic/s0"
+      }
+    ]
+  },
+  {
+    "company": "ExampleCo B",
+    "negative_factors": [],
+    "obesity_position": "leader",
+    "pipeline": [],
+    "recent_signals": []
+  },
+  {
+    "company": "ExampleCo C",
+    "negative_factors": [],
+    "obesity_position": "leader",
+    "pipeline": [],
+    "recent_signals": []
+  },
+  {
+    "company": "ExampleCo D",
+    "negative_factors": [],
+    "obesity_position": "leader",
+    "pipeline": [],
+    "recent_signals": []
+  },
+  {
+    "company": "ExampleCo E",
+    "negative_factors": [],
+    "obesity_position": "absent",
+    "pipeline": [],
+    "recent_signals": []
+  },
+  {
+    "company": "ExampleCo F",
+    "negative_factors": [],
+    "obesity_position": "absent",
+    "pipeline": [],
+    "recent_signals": []
+  }
+]

@@ -1,0 +1,1428 @@
+[
+ {
+  "company": "Novo Nordisk",
+  "aliases": [
+   "Novo Nordisk A/S",
+   "诺和诺德"
+  ],
+  "ctgov_sponsor_names": [
+   "Novo Nordisk",
+   "Novo Nordisk A/S"
+  ],
+  "country": "DK",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 46.8,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Eli Lilly",
+  "aliases": [
+   "Eli Lilly and Company",
+   "Lilly",
+   "礼来"
+  ],
+  "ctgov_sponsor_names": [
+   "Eli Lilly",
+   "Eli Lilly and Company",
+   "Lilly"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 65.2,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Pfizer",
+  "aliases": [
+   "辉瑞",
+   "Metsera"
+  ],
+  "ctgov_sponsor_names": [
+   "Pfizer",
+   "Metsera"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 62.579,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0000078003-26-000026, retrieved 2026-12-04"
+ },
+ {
+  "company": "Roche",
+  "aliases": [
+   "Hoffmann-La Roche",
+   "Genentech",
+   "Genentech, Inc.",
+   "Carmot Therapeutics",
+   "罗氏"
+  ],
+  "ctgov_sponsor_names": [
+   "Roche",
+   "Hoffmann-La Roche",
+   "Genentech",
+   "Genentech, Inc.",
+   "Carmot Therapeutics"
+  ],
+  "country": "CH",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "AstraZeneca",
+  "aliases": [
+   "阿斯利康"
+  ],
+  "ctgov_sponsor_names": [
+   "AstraZeneca"
+  ],
+  "country": "UK",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 58.739,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), ifrs-full:Revenue, accession 0001104659-26-019130, retrieved 2026-12-04"
+ },
+ {
+  "company": "Merck & Co",
+  "aliases": [
+   "Merck Sharp & Dohme LLC",
+   "MSD",
+   "默沙东"
+  ],
+  "ctgov_sponsor_names": [
+   "Merck & Co",
+   "Merck Sharp & Dohme LLC",
+   "MSD"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 65.011,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0000310158-26-000063, retrieved 2026-12-04"
+ },
+ {
+  "company": "AbbVie",
+  "aliases": [
+   "艾伯维"
+  ],
+  "ctgov_sponsor_names": [
+   "AbbVie"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 61.16,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0001551152-26-000008, retrieved 2026-12-04"
+ },
+ {
+  "company": "Amgen",
+  "aliases": [
+   "安进"
+  ],
+  "ctgov_sponsor_names": [
+   "Amgen"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 36.751,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, accession 0000318154-26-000010, retrieved 2026-12-04"
+ },
+ {
+  "company": "Novartis",
+  "aliases": [
+   "Novartis Pharmaceuticals",
+   "诺华"
+  ],
+  "ctgov_sponsor_names": [
+   "Novartis",
+   "Novartis Pharmaceuticals"
+  ],
+  "country": "CH",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 54.532,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), ifrs-full:RevenueFromSaleOfGoods, accession 0001114448-26-000004, retrieved 2026-12-04"
+ },
+ {
+  "company": "Regeneron",
+  "aliases": [
+   "Regeneron Pharmaceuticals",
+   "再生元"
+  ],
+  "ctgov_sponsor_names": [
+   "Regeneron",
+   "Regeneron Pharmaceuticals"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g1",
+  "revenue_usd_bn": 14.343,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, accession 0000872589-26-000008, retrieved 2026-12-04"
+ },
+ {
+  "company": "Johnson & Johnson",
+  "aliases": [
+   "Janssen",
+   "Janssen Research & Development, LLC",
+   "强生"
+  ],
+  "ctgov_sponsor_names": [
+   "Johnson & Johnson",
+   "Janssen",
+   "Janssen Research & Development, LLC"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 94.2,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Sanofi",
+  "aliases": [
+   "赛诺菲"
+  ],
+  "ctgov_sponsor_names": [
+   "Sanofi"
+  ],
+  "country": "FR",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 49.3,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "GSK",
+  "aliases": [
+   "GlaxoSmithKline",
+   "葛兰素史克"
+  ],
+  "ctgov_sponsor_names": [
+   "GSK",
+   "GlaxoSmithKline"
+  ],
+  "country": "UK",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 44.85,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Bristol Myers Squibb",
+  "aliases": [
+   "Bristol-Myers Squibb",
+   "BMS",
+   "百时美施贵宝"
+  ],
+  "ctgov_sponsor_names": [
+   "Bristol Myers Squibb",
+   "Bristol-Myers Squibb",
+   "BMS"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 48.2,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Boehringer Ingelheim",
+  "aliases": [
+   "勃林格殷格翰"
+  ],
+  "ctgov_sponsor_names": [
+   "Boehringer Ingelheim"
+  ],
+  "country": "DE",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 31.4,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Bayer",
+  "aliases": [
+   "拜耳"
+  ],
+  "ctgov_sponsor_names": [
+   "Bayer"
+  ],
+  "country": "DE",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 51.4,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Takeda",
+  "aliases": [
+   "武田"
+  ],
+  "ctgov_sponsor_names": [
+   "Takeda"
+  ],
+  "country": "JP",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 28.3,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Gilead Sciences",
+  "aliases": [
+   "Gilead",
+   "吉利德"
+  ],
+  "ctgov_sponsor_names": [
+   "Gilead Sciences",
+   "Gilead"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 29.4,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Teva",
+  "aliases": [
+   "Teva Pharmaceutical Industries",
+   "Teva Branded Pharmaceutical Products R&D, Inc.",
+   "梯瓦"
+  ],
+  "ctgov_sponsor_names": [
+   "Teva",
+   "Teva Pharmaceutical Industries",
+   "Teva Branded Pharmaceutical Products R&D, Inc."
+  ],
+  "country": "IL",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g2",
+  "revenue_usd_bn": 17.258,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, accession 0001193125-26-034532, retrieved 2026-12-04"
+ },
+ {
+  "company": "Biogen",
+  "aliases": [
+   "渤健"
+  ],
+  "ctgov_sponsor_names": [
+   "Biogen"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "B",
+  "research_group": "g2",
+  "revenue_usd_bn": 9.891,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0000875045-26-000013, retrieved 2026-12-04"
+ },
+ {
+  "company": "Vertex Pharmaceuticals",
+  "aliases": [
+   "Vertex"
+  ],
+  "ctgov_sponsor_names": [
+   "Vertex Pharmaceuticals",
+   "Vertex"
+  ],
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "B",
+  "research_group": "g2",
+  "revenue_usd_bn": 12.001,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, accession 0000875320-26-000056, retrieved 2026-12-04"
+ },
+ {
+  "company": "Organon",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Organon"
+  ],
+  "country": "US",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g2",
+  "revenue_usd_bn": 6.216,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0001628280-26-011125, retrieved 2026-12-04"
+ },
+ {
+  "company": "Viatris",
+  "aliases": [
+   "Mylan"
+  ],
+  "ctgov_sponsor_names": [
+   "Viatris",
+   "Mylan"
+  ],
+  "country": "US",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g2",
+  "revenue_usd_bn": 14.3,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0001792044-26-000013, retrieved 2026-12-04"
+ },
+ {
+  "company": "Sandoz",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Sandoz"
+  ],
+  "country": "CH",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g2",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Zealand Pharma",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Zealand Pharma"
+  ],
+  "country": "DK",
+  "type": "biotech",
+  "tier": "A",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Madrigal Pharmaceuticals",
+  "aliases": [
+   "Madrigal"
+  ],
+  "ctgov_sponsor_names": [
+   "Madrigal Pharmaceuticals",
+   "Madrigal"
+  ],
+  "country": "US",
+  "type": "biotech",
+  "tier": "A",
+  "research_group": "g3",
+  "revenue_usd_bn": 0.9584,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Verdiva Bio",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Verdiva Bio"
+  ],
+  "country": "UK",
+  "type": "newco",
+  "tier": "A",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Kailera Therapeutics",
+  "aliases": [
+   "Hercules CM NewCo"
+  ],
+  "ctgov_sponsor_names": [
+   "Kailera Therapeutics",
+   "Hercules CM NewCo"
+  ],
+  "country": "US",
+  "type": "newco",
+  "tier": "A",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Corxel Pharmaceuticals",
+  "aliases": [
+   "Corxel",
+   "Ji Xing Pharmaceuticals"
+  ],
+  "ctgov_sponsor_names": [
+   "Corxel Pharmaceuticals",
+   "Corxel",
+   "Ji Xing Pharmaceuticals"
+  ],
+  "country": "US",
+  "type": "newco",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Rhythm Pharmaceuticals",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Rhythm Pharmaceuticals"
+  ],
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 0.1898,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Biohaven",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Biohaven"
+  ],
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Alnylam Pharmaceuticals",
+  "aliases": [
+   "Alnylam"
+  ],
+  "ctgov_sponsor_names": [
+   "Alnylam Pharmaceuticals",
+   "Alnylam"
+  ],
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 2.987,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Arrowhead Pharmaceuticals",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Arrowhead Pharmaceuticals"
+  ],
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 0.829,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (FY ended 2025-09-30), accession 0000879407-26-000078, retrieved 2026-12-04"
+ },
+ {
+  "company": "Hims & Hers Health",
+  "aliases": [
+   "Hims & Hers"
+  ],
+  "ctgov_sponsor_names": [
+   "Hims & Hers Health",
+   "Hims & Hers"
+  ],
+  "country": "US",
+  "type": "consumer_health",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 2.348,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, accession 0001773751-26-000022, retrieved 2026-12-04"
+ },
+ {
+  "company": "Nestle Health Science",
+  "aliases": [
+   "Nestlé Health Science",
+   "Nestlé"
+  ],
+  "ctgov_sponsor_names": [
+   "Nestle Health Science"
+  ],
+  "country": "CH",
+  "type": "consumer_health",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Merck KGaA",
+  "aliases": [
+   "EMD Serono",
+   "默克"
+  ],
+  "ctgov_sponsor_names": [
+   "Merck KGaA",
+   "EMD Serono"
+  ],
+  "country": "DE",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Servier",
+  "aliases": [
+   "Institut de Recherches Internationales Servier",
+   "施维雅"
+  ],
+  "ctgov_sponsor_names": [
+   "Servier",
+   "Institut de Recherches Internationales Servier"
+  ],
+  "country": "FR",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Menarini",
+  "aliases": [
+   "Menarini Group"
+  ],
+  "ctgov_sponsor_names": [
+   "Menarini",
+   "Menarini Group"
+  ],
+  "country": "IT",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Hikma Pharmaceuticals",
+  "aliases": [
+   "Hikma"
+  ],
+  "ctgov_sponsor_names": [
+   "Hikma Pharmaceuticals",
+   "Hikma"
+  ],
+  "country": "UK",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "STADA",
+  "aliases": [
+   "STADA Arzneimittel"
+  ],
+  "ctgov_sponsor_names": [
+   "STADA",
+   "STADA Arzneimittel"
+  ],
+  "country": "DE",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Gedeon Richter",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Gedeon Richter"
+  ],
+  "country": "HU",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Neurocrine Biosciences",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Neurocrine Biosciences"
+  ],
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 2.8605,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Royalty Pharma",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Royalty Pharma"
+  ],
+  "country": "US",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 2.378,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0001802768-26-000003, retrieved 2026-12-04"
+ },
+ {
+  "company": "Abbott",
+  "aliases": [
+   "Abbott Laboratories",
+   "雅培"
+  ],
+  "ctgov_sponsor_names": [
+   "Abbott",
+   "Abbott Laboratories"
+  ],
+  "country": "US",
+  "type": "consumer_health",
+  "tier": "B",
+  "research_group": "g3",
+  "revenue_usd_bn": 44.328,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Chugai Pharmaceutical",
+  "aliases": [
+   "Chugai",
+   "中外制药"
+  ],
+  "ctgov_sponsor_names": [
+   "Chugai Pharmaceutical",
+   "Chugai"
+  ],
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g4",
+  "revenue_usd_bn": 8.4,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Shionogi",
+  "aliases": [
+   "盐野义"
+  ],
+  "ctgov_sponsor_names": [
+   "Shionogi"
+  ],
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g4",
+  "revenue_usd_bn": 3.3,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Astellas",
+  "aliases": [
+   "Astellas Pharma Inc",
+   "安斯泰来"
+  ],
+  "ctgov_sponsor_names": [
+   "Astellas",
+   "Astellas Pharma Inc"
+  ],
+  "country": "JP",
+  "type": "big_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Otsuka",
+  "aliases": [
+   "Otsuka Pharmaceutical",
+   "大冢"
+  ],
+  "ctgov_sponsor_names": [
+   "Otsuka",
+   "Otsuka Pharmaceutical"
+  ],
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": 16.5,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Daiichi Sankyo",
+  "aliases": [
+   "第一三共"
+  ],
+  "ctgov_sponsor_names": [
+   "Daiichi Sankyo"
+  ],
+  "country": "JP",
+  "type": "big_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Sumitomo Pharma",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Sumitomo Pharma"
+  ],
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Hanmi Pharmaceutical",
+  "aliases": [
+   "Hanmi",
+   "韩美"
+  ],
+  "ctgov_sponsor_names": [
+   "Hanmi Pharmaceutical",
+   "Hanmi"
+  ],
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "A",
+  "research_group": "g4",
+  "revenue_usd_bn": 1.1,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "HK inno.N",
+  "aliases": [
+   "HK inno.N Corporation"
+  ],
+  "ctgov_sponsor_names": [
+   "HK inno.N",
+   "HK inno.N Corporation"
+  ],
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "A",
+  "research_group": "g4",
+  "revenue_usd_bn": 0.76,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Yuhan",
+  "aliases": [
+   "Yuhan Corporation"
+  ],
+  "ctgov_sponsor_names": [
+   "Yuhan",
+   "Yuhan Corporation"
+  ],
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Daewoong Pharmaceutical",
+  "aliases": [
+   "Daewoong"
+  ],
+  "ctgov_sponsor_names": [
+   "Daewoong Pharmaceutical",
+   "Daewoong"
+  ],
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Dong-A ST",
+  "aliases": [
+   "MetaVia",
+   "NeuroBo Pharmaceuticals"
+  ],
+  "ctgov_sponsor_names": [
+   "Dong-A ST",
+   "MetaVia",
+   "NeuroBo Pharmaceuticals"
+  ],
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "LG Chem",
+  "aliases": [
+   "LG Chem Life Sciences"
+  ],
+  "ctgov_sponsor_names": [
+   "LG Chem",
+   "LG Chem Life Sciences"
+  ],
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Sun Pharma",
+  "aliases": [
+   "Sun Pharmaceutical Industries",
+   "Sun Pharma Advanced Research Company"
+  ],
+  "ctgov_sponsor_names": [
+   "Sun Pharma",
+   "Sun Pharmaceutical Industries",
+   "Sun Pharma Advanced Research Company"
+  ],
+  "country": "IN",
+  "type": "regional_pharma",
+  "tier": "A",
+  "research_group": "g4",
+  "revenue_usd_bn": 6.6,
+  "revenue_year": 2026,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Dr. Reddy's",
+  "aliases": [
+   "Dr. Reddy's Laboratories"
+  ],
+  "ctgov_sponsor_names": [
+   "Dr. Reddy's",
+   "Dr. Reddy's Laboratories"
+  ],
+  "country": "IN",
+  "type": "generics",
+  "tier": "A",
+  "research_group": "g4",
+  "revenue_usd_bn": 3.8,
+  "revenue_year": 2026,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Cipla",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Cipla"
+  ],
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Zydus Lifesciences",
+  "aliases": [
+   "Zydus",
+   "Cadila Healthcare"
+  ],
+  "ctgov_sponsor_names": [
+   "Zydus Lifesciences",
+   "Zydus",
+   "Cadila Healthcare"
+  ],
+  "country": "IN",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Lupin",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Lupin"
+  ],
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Biocon",
+  "aliases": [
+   "Biocon Biologics"
+  ],
+  "ctgov_sponsor_names": [
+   "Biocon",
+   "Biocon Biologics"
+  ],
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": 2.0,
+  "revenue_year": 2026,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Torrent Pharmaceuticals",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Torrent Pharmaceuticals"
+  ],
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Eurofarma",
+  "aliases": [],
+  "ctgov_sponsor_names": [
+   "Eurofarma"
+  ],
+  "country": "BR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "EMS",
+  "aliases": [
+   "EMS S.A.",
+   "EMS Pharma"
+  ],
+  "ctgov_sponsor_names": [
+   "EMS",
+   "EMS S.A.",
+   "EMS Pharma"
+  ],
+  "country": "BR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Hypera Pharma",
+  "aliases": [
+   "Hypera"
+  ],
+  "ctgov_sponsor_names": [
+   "Hypera Pharma",
+   "Hypera"
+  ],
+  "country": "BR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "research_group": "g4",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Jiangsu Hengrui Pharmaceuticals",
+  "aliases": [
+   "Hengrui",
+   "恒瑞医药",
+   "Jiangsu HengRui Medicine Co., Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "Jiangsu Hengrui Pharmaceuticals",
+   "Hengrui",
+   "Jiangsu HengRui Medicine Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "big_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": 4.41,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Innovent Biologics",
+  "aliases": [
+   "信达生物",
+   "Innovent Biologics (Suzhou) Co. Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "Innovent Biologics",
+   "Innovent Biologics (Suzhou) Co. Ltd."
+  ],
+  "country": "CN",
+  "type": "biotech",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": 1.82,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Hansoh Pharma",
+  "aliases": [
+   "翰森制药",
+   "Jiangsu Hansoh Pharmaceutical Co., Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "Hansoh Pharma",
+   "Jiangsu Hansoh Pharmaceutical Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": 2.09,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "CSPC Pharmaceutical",
+  "aliases": [
+   "石药集团",
+   "CSPC ZhongQi Pharmaceutical Technology Co., Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "CSPC Pharmaceutical",
+   "CSPC ZhongQi Pharmaceutical Technology Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Huadong Medicine",
+  "aliases": [
+   "华东医药",
+   "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "Huadong Medicine",
+   "Hangzhou Zhongmei Huadong Pharmaceutical Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": 6.07,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Sino Biopharmaceutical",
+  "aliases": [
+   "中国生物制药",
+   "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
+   "正大天晴"
+  ],
+  "ctgov_sponsor_names": [
+   "Sino Biopharmaceutical",
+   "Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": 4.43,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "Fosun Pharma",
+  "aliases": [
+   "复星医药",
+   "Shanghai Fosun Pharmaceutical",
+   "YaoPharma",
+   "Wanbang"
+  ],
+  "ctgov_sponsor_names": [
+   "Fosun Pharma",
+   "Shanghai Fosun Pharmaceutical",
+   "YaoPharma",
+   "Wanbang"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": 5.8,
+  "revenue_year": 2025,
+  "revenue_source": "buyer profile research (see buyers.json; some figures converted to USD by the analyst)"
+ },
+ {
+  "company": "The United Laboratories",
+  "aliases": [
+   "联邦制药",
+   "United Laboratories"
+  ],
+  "ctgov_sponsor_names": [
+   "The United Laboratories",
+   "United Laboratories"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Gan & Lee Pharmaceuticals",
+  "aliases": [
+   "甘李药业"
+  ],
+  "ctgov_sponsor_names": [
+   "Gan & Lee Pharmaceuticals"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Ascletis Pharma",
+  "aliases": [
+   "歌礼制药"
+  ],
+  "ctgov_sponsor_names": [
+   "Ascletis Pharma"
+  ],
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Sciwind Biosciences",
+  "aliases": [
+   "先为达生物",
+   "Hangzhou Sciwind Biosciences Co., Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "Sciwind Biosciences",
+   "Hangzhou Sciwind Biosciences Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Kelun Pharmaceutical",
+  "aliases": [
+   "科伦药业",
+   "Sichuan Kelun"
+  ],
+  "ctgov_sponsor_names": [
+   "Kelun Pharmaceutical",
+   "Sichuan Kelun"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Livzon Pharmaceutical",
+  "aliases": [
+   "丽珠集团",
+   "Livzon"
+  ],
+  "ctgov_sponsor_names": [
+   "Livzon Pharmaceutical",
+   "Livzon"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Salubris Pharmaceuticals",
+  "aliases": [
+   "信立泰",
+   "Shenzhen Salubris Pharmaceuticals Co., Ltd."
+  ],
+  "ctgov_sponsor_names": [
+   "Salubris Pharmaceuticals",
+   "Shenzhen Salubris Pharmaceuticals Co., Ltd."
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Tonghua Dongbao",
+  "aliases": [
+   "通化东宝"
+  ],
+  "ctgov_sponsor_names": [
+   "Tonghua Dongbao"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Innogen Pharmaceutical",
+  "aliases": [
+   "银诺医药",
+   "Guangzhou Innogen"
+  ],
+  "ctgov_sponsor_names": [
+   "Innogen Pharmaceutical",
+   "Guangzhou Innogen"
+  ],
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Qilu Pharmaceutical",
+  "aliases": [
+   "齐鲁制药"
+  ],
+  "ctgov_sponsor_names": [
+   "Qilu Pharmaceutical"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Zai Lab",
+  "aliases": [
+   "再鼎医药"
+  ],
+  "ctgov_sponsor_names": [
+   "Zai Lab"
+  ],
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": 0.46,
+  "revenue_year": 2025,
+  "revenue_source": "SEC EDGAR XBRL (data.sec.gov), us-gaap:Revenues, accession 0001704292-26-000015, retrieved 2026-12-04"
+ },
+ {
+  "company": "Akeso",
+  "aliases": [
+   "康方生物"
+  ],
+  "ctgov_sponsor_names": [
+   "Akeso"
+  ],
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ },
+ {
+  "company": "Hisun Pharmaceutical",
+  "aliases": [
+   "海正药业",
+   "Zhejiang Hisun"
+  ],
+  "ctgov_sponsor_names": [
+   "Hisun Pharmaceutical",
+   "Zhejiang Hisun"
+  ],
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "research_group": "g5",
+  "revenue_usd_bn": null,
+  "revenue_year": null
+ }
+]

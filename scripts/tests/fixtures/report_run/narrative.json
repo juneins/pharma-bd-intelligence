@@ -1,0 +1,20 @@
+{
+ "executive_summary": "**Synthetic analyst summary.** ExampleCo A leads in this fake run.\n\n- bullet one\n- bullet two",
+ "market_opportunity": "Synthetic market text.",
+ "strategies": {
+  "ExampleCo A": {
+   "entry_point": "Synthetic entry point",
+   "value_proposition": "Synthetic value",
+   "data_package": [
+    "Synthetic data item"
+   ],
+   "obstacles": [
+    "Synthetic obstacle"
+   ],
+   "suggested_structure": "Synthetic structure"
+  }
+ },
+ "caveats": [
+  "Synthetic caveat."
+ ]
+}

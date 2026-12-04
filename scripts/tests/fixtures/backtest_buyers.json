@@ -1,0 +1,6 @@
+[
+  {"company": "ExampleCo A", "revenue_usd_bn": 50},
+  {"company": "ExampleCo B", "revenue_usd_bn": 30},
+  {"company": "ExampleCo C", "revenue_usd_bn": 10},
+  {"company": "ExampleCo D", "revenue_usd_bn": 5}
+]

@@ -1,0 +1,1154 @@
+[
+ {
+  "company": "Novo Nordisk",
+  "country": "DK",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "leader",
+  "pipeline": [
+   {
+    "asset": "Wegovy (semaglutide 2.4 mg / 7.2 mg)",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "Wegovy pill (oral semaglutide)",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral peptide",
+    "phase": "marketed",
+    "origin": "internal",
+    "url": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-s-sales-increased-by-6-in-danis-/9405954"
+   },
+   {
+    "asset": "CagriSema",
+    "mechanism": "amylin analogue + GLP-1 analogue combination",
+    "modality": "peptide injectable",
+    "phase": "filed",
+    "origin": "internal",
+    "url": "https://www.prnewswire.com/news-releases/novo-nordisk-files-for-fda-approval-of-cagrisema-the-first-once-weekly-combination-of-glp1-and-amylin-analogues-for-weight-management-302645868.html"
+   },
+   {
+    "asset": "cagrilintide (NN9833)",
+    "mechanism": "amylin receptor agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "zenagamtide / amycretin (NN9487)",
+    "mechanism": "unimolecular GLP-1/amylin agonist",
+    "modality": "peptide injectable and oral",
+    "phase": "Phase 3",
+    "origin": "internal",
+    "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3"
+   },
+   {
+    "asset": "UBT251 (NN9559)",
+    "mechanism": "triple agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "licensed from United Biotechnology",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "NN9662 triple",
+    "mechanism": "GLP-1/GIP/amylin",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "monlunabant (NN9440)",
+    "mechanism": "CB1 inverse agonist",
+    "modality": "oral small molecule",
+    "phase": "Phase 2",
+    "origin": "not stated in source",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "amylin 355 / amylin 1213",
+    "mechanism": "amylin receptor agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "internal",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "Septerna oral programmes",
+    "mechanism": "GLP-1/GIP/glucagon receptor small molecules",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "licensed from Septerna",
+    "url": "https://www.fiercebiotech.com/biotech/novo-nordisk-inks-22b-deal-septernas-preclinical-obesity-programs"
+   },
+   {
+    "asset": "LX9851",
+    "mechanism": "ACSL5 inhibitor",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "licensed from Lexicon",
+    "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html"
+   },
+   {
+    "asset": "K-554 and two small-molecule programmes",
+    "mechanism": "non-incretin (undisclosed targets)",
+    "modality": "peptide / oral small molecule",
+    "phase": "preclinical",
+    "origin": "acquired from Kallyope",
+    "url": "https://www.ropesgray.com/en/news-and-events/news/2026/09/novo-acquires-three-non-incretin-obesity-drugs"
+   },
+   {
+    "asset": "efruxifermin",
+    "mechanism": "FGF21 analogue (MASH)",
+    "modality": "protein injectable",
+    "phase": "Phase 3",
+    "origin": "acquired with Akero",
+    "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467"
+   }
+  ],
+  "strategy_summary": "肥胖和糖尿病是诺和诺德的核心业务，公司在美国市场面临礼来的份额竞争和价格压力。新任CEO明确表示愿意进行大小规模不等的肥胖交易，但要求资产与现有管线互补且明显优于自有资产。2025-2026年的引进集中在口服递送、非肠促胰素机制和多靶点激动剂。",
+  "why_buy": [
+   "CEO在JPM 2026公开表示正在寻找肥胖资产，并愿意做大额交易",
+   "2025-2026年持续引进口服小分子、口服递送平台和非肠促胰素机制，说明在补充差异化机制",
+   "在美国被礼来抢占份额，需要能与替尔泊肽竞争的下一代资产",
+   "2025年在Metsera竞购中输给辉瑞，仍有并购需求"
+  ],
+  "why_not": [
+   "管线已覆盖GLP-1、胰淀素、三重激动剂、CB1等多数主流机制，重叠风险高",
+   "公司明确要求外部资产'明显更优'，对数据门槛很高",
+   "2026年面临价格压力和销售增长放缓，资本配置可能更谨慎",
+   "作为品类领导者，合作方可能担心资产被搁置"
+  ],
+  "need_tags": [
+   {
+    "tag": "oral_or_convenient_dosing",
+    "evidence": [
+     {
+      "claim": "诺和诺德与Vivtex就口服生物药递送技术达成合作，总额最高21亿美元（含首付款、研究经费和里程碑），聚焦肥胖、糖尿病及合并症。",
+      "url": "https://www.pharmexec.com/view/mergers-acquisitions-roundup-novo-nordisk-enters-2-billion-partnership-vivtex-gsk-enters-950-million-acquisition-35pharma-inc-",
+      "title": "M&A roundup: Novo Nordisk enters $2 billion partnership with Vivtex",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "strong"
+     },
+     {
+      "claim": "诺和诺德与Septerna就临床前口服小分子肥胖项目达成总额约22亿美元的合作。",
+      "url": "https://www.fiercebiotech.com/biotech/novo-nordisk-inks-22b-deal-septernas-preclinical-obesity-programs",
+      "title": "Novo Nordisk inks $2.2B deal for Septerna's preclinical obesity programs",
+      "source_type": "tier1_media",
+      "date": "2025-05-14"
+     }
+    ]
+   },
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "诺和诺德CEO Mike Doustdar在2026年JPM大会上表示公司在市场上寻找大小不一的肥胖交易，但资产必须与自有管线互补且明显更优。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/novos-ceo-is-ready-to-go-very-big-in-hunt-for-obesity-deals",
+      "title": "Novo's CEO Ready to Go 'Very Big' in Hunt for Obesity Deals",
+      "source_type": "trade_media",
+      "date": "2026-01-14",
+      "strength": "strong",
+      "quote": "We're in the market for big or small."
+     }
+    ]
+   },
+   {
+    "tag": "gi_tolerability",
+    "evidence": [
+     {
+      "claim": "诺和诺德通过资产购买协议从Kallyope收购三个非肠促胰素类肥胖项目（含接近IND的多肽K-554及两个小分子项目），财务条款未披露。",
+      "url": "https://www.ropesgray.com/en/news-and-events/news/2026/09/novo-acquires-three-non-incretin-obesity-drugs",
+      "title": "Novo Acquires Three Non-Incretin Obesity Drugs (Ropes & Gray)",
+      "source_type": "other",
+      "date": "2026-09-18",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-11-04",
+    "signal": "Q3业绩上调2026年指引，CagriSema计划2027年初在美上市，口服zenagamtide进入3期",
+    "strength": "weak",
+    "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3"
+   },
+   {
+    "date": "2026-09-18",
+    "signal": "从Kallyope收购三个非肠促胰素肥胖项目",
+    "strength": "strong",
+    "url": "https://www.ropesgray.com/en/news-and-events/news/2026/09/novo-acquires-three-non-incretin-obesity-drugs"
+   },
+   {
+    "date": "2026-02-25",
+    "signal": "与Vivtex就口服生物药递送达成最高21亿美元合作",
+    "strength": "strong",
+    "url": "https://www.pharmexec.com/view/mergers-acquisitions-roundup-novo-nordisk-enters-2-billion-partnership-vivtex-gsk-enters-950-million-acquisition-35pharma-inc-"
+   },
+   {
+    "date": "2026-01-14",
+    "signal": "CEO在JPM表示愿意进行大小规模不等的肥胖交易",
+    "strength": "strong",
+    "url": "https://news.bloomberglaw.com/health-law-and-business/novos-ceo-is-ready-to-go-very-big-in-hunt-for-obesity-deals"
+   },
+   {
+    "date": "2025-12-09",
+    "signal": "完成约47亿美元收购Akero（MASH）",
+    "strength": "medium",
+    "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467"
+   }
+  ],
+  "historical_deals": [
+   "2025-05 Novo Nordisk<-Septerna oral small-molecule obesity programmes",
+   "2025 Novo Nordisk<-United Biotechnology UBT251",
+   "2025 Novo Nordisk<-Lexicon LX9851",
+   "2025-12 Novo Nordisk<-Akero efruxifermin (acquisition)",
+   "2026-02 Novo Nordisk<-Vivtex oral delivery platform",
+   "2026-09 Novo Nordisk<-Kallyope three non-incretin obesity programmes"
+  ],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://www.novonordisk.com/partnering-and-open-innovation/research-development-commercial-partnering.html"
+  },
+  "suggested_deal_structure": "全球独家许可或资产收购；若资产仅为单一机制，更可能以联合用药/补充机制形式的期权或研究合作进入",
+  "ratings": {
+   "strategy_fit": {
+    "score": 5,
+    "rationale": "肥胖为核心业务，且CEO在过去12个月内明确表示寻找外部肥胖资产",
+    "evidence": [
+     {
+      "claim": "诺和诺德CEO Mike Doustdar在2026年JPM大会上表示公司在市场上寻找大小不一的肥胖交易，但资产必须与自有管线互补且明显更优。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/novos-ceo-is-ready-to-go-very-big-in-hunt-for-obesity-deals",
+      "title": "Novo's CEO Ready to Go 'Very Big' in Hunt for Obesity Deals",
+      "source_type": "trade_media",
+      "date": "2026-01-14",
+      "strength": "strong",
+      "quote": "We're in the market for big or small."
+     },
+     {
+      "claim": "诺和诺德通过资产购买协议从Kallyope收购三个非肠促胰素类肥胖项目（含接近IND的多肽K-554及两个小分子项目），财务条款未披露。",
+      "url": "https://www.ropesgray.com/en/news-and-events/news/2026/09/novo-acquires-three-non-incretin-obesity-drugs",
+      "title": "Novo Acquires Three Non-Incretin Obesity Drugs (Ropes & Gray)",
+      "source_type": "other",
+      "date": "2026-09-18",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 1,
+    "rationale": "品类领导者，管线覆盖多数机制和阶段，仅存在补强性缺口（如非肠促胰素、口服递送）",
+    "evidence": [
+     {
+      "claim": "年报管线显示肥胖领域覆盖GLP-1、胰淀素、GLP-1/胰淀素单分子、GLP-1/GIP/胰淀素三重、CB1反向激动剂等多机制，从1期到申报阶段均有资产。",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html",
+      "title": "Innovation and therapeutic focus (Novo Nordisk Annual Report 2025)",
+      "source_type": "company_filing",
+      "date": "2026-02"
+     },
+     {
+      "claim": "2026年第三季度销售额792亿丹麦克朗，口服Wegovy贡献53.9亿丹麦克朗；公司上调2026年指引，CagriSema计划2027年初在美上市，口服zenagamtide（amycretin）已启动3期AMAZE 9。",
+      "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
+      "title": "Oral Wegovy bolsters Novo in Q3",
+      "source_type": "trade_media",
+      "date": "2026-11-04"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；在提供情景时由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "过去3年内多笔肥胖/代谢引进和收购（Septerna、UBT251、LX9851、Akero、Vivtex、Kallyope）",
+    "evidence": [
+     {
+      "claim": "2025年年报列出肥胖领域外部引进：United Biotechnology的三靶点激动剂UBT251、Septerna四个口服小分子项目、Lexicon的口服ACSL5抑制剂LX9851，以及完成收购Akero。",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html",
+      "title": "Innovation and therapeutic focus (Novo Nordisk Annual Report 2025)",
+      "source_type": "company_filing",
+      "date": "2026-02"
+     },
+     {
+      "claim": "诺和诺德于2025年12月完成以约47亿美元现金（另加约5亿美元CVR）收购Akero，获得3期MASH资产efruxifermin。",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467",
+      "title": "Novo Nordisk has completed its acquisition of Akero Therapeutics",
+      "source_type": "company_press_release",
+      "date": "2025-12-09"
+     },
+     {
+      "claim": "诺和诺德与Vivtex就口服生物药递送技术达成合作，总额最高21亿美元（含首付款、研究经费和里程碑），聚焦肥胖、糖尿病及合并症。",
+      "url": "https://www.pharmexec.com/view/mergers-acquisitions-roundup-novo-nordisk-enters-2-billion-partnership-vivtex-gsk-enters-950-million-acquisition-35pharma-inc-",
+      "title": "M&A roundup: Novo Nordisk enters $2 billion partnership with Vivtex",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "strong"
+     },
+     {
+      "claim": "诺和诺德通过资产购买协议从Kallyope收购三个非肠促胰素类肥胖项目（含接近IND的多肽K-554及两个小分子项目），财务条款未披露。",
+      "url": "https://www.ropesgray.com/en/news-and-events/news/2026/09/novo-acquires-three-non-incretin-obesity-drugs",
+      "title": "Novo Acquires Three Non-Incretin Obesity Drugs (Ropes & Gray)",
+      "source_type": "other",
+      "date": "2026-09-18",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "12个月内有强信号：JPM 2026公开表态及2026年9月Kallyope收购",
+    "evidence": [
+     {
+      "claim": "诺和诺德CEO Mike Doustdar在2026年JPM大会上表示公司在市场上寻找大小不一的肥胖交易，但资产必须与自有管线互补且明显更优。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/novos-ceo-is-ready-to-go-very-big-in-hunt-for-obesity-deals",
+      "title": "Novo's CEO Ready to Go 'Very Big' in Hunt for Obesity Deals",
+      "source_type": "trade_media",
+      "date": "2026-01-14",
+      "strength": "strong",
+      "quote": "We're in the market for big or small."
+     },
+     {
+      "claim": "诺和诺德通过资产购买协议从Kallyope收购三个非肠促胰素类肥胖项目（含接近IND的多肽K-554及两个小分子项目），财务条款未披露。",
+      "url": "https://www.ropesgray.com/en/news-and-events/news/2026/09/novo-acquires-three-non-incretin-obesity-drugs",
+      "title": "Novo Acquires Three Non-Incretin Obesity Drugs (Ropes & Gray)",
+      "source_type": "other",
+      "date": "2026-09-18",
+      "strength": "strong"
+     },
+     {
+      "claim": "诺和诺德与Vivtex就口服生物药递送技术达成合作，总额最高21亿美元（含首付款、研究经费和里程碑），聚焦肥胖、糖尿病及合并症。",
+      "url": "https://www.pharmexec.com/view/mergers-acquisitions-roundup-novo-nordisk-enters-2-billion-partnership-vivtex-gsk-enters-950-million-acquisition-35pharma-inc-",
+      "title": "M&A roundup: Novo Nordisk enters $2 billion partnership with Vivtex",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "2025年销售3091亿丹麦克朗、营业利润1277亿丹麦克朗，并完成47亿美元现金收购，可承担10亿美元以上首付",
+    "evidence": [
+     {
+      "claim": "2025年诺和诺德销售额为3091亿丹麦克朗，营业利润1277亿丹麦克朗；2026年初预期按固定汇率销售下滑5%-13%。",
+      "url": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-s-sales-increased-by-6-in-danis-/9405954",
+      "title": "Novo Nordisk's sales increased by 6% in Danish kroner and by 10% at CER to DKK 309.1 billion in 2025",
+      "source_type": "company_press_release",
+      "date": "2026-02-04"
+     },
+     {
+      "claim": "诺和诺德于2025年12月完成以约47亿美元现金（另加约5亿美元CVR）收购Akero，获得3期MASH资产efruxifermin。",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467",
+      "title": "Novo Nordisk has completed its acquisition of Akero Therapeutics",
+      "source_type": "company_press_release",
+      "date": "2025-12-09"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 5,
+    "rationale": "全球糖尿病/肥胖初级保健基础设施，口服Wegovy已在美、英、德、阿联酋上市",
+    "evidence": [
+     {
+      "claim": "2026年第三季度销售额792亿丹麦克朗，口服Wegovy贡献53.9亿丹麦克朗；公司上调2026年指引，CagriSema计划2027年初在美上市，口服zenagamtide（amycretin）已启动3期AMAZE 9。",
+      "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
+      "title": "Oral Wegovy bolsters Novo in Q3",
+      "source_type": "trade_media",
+      "date": "2026-11-04"
+     },
+     {
+      "claim": "2025年诺和诺德销售额为3091亿丹麦克朗，营业利润1277亿丹麦克朗；2026年初预期按固定汇率销售下滑5%-13%。",
+      "url": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-s-sales-increased-by-6-in-danis-/9405954",
+      "title": "Novo Nordisk's sales increased by 6% in Danish kroner and by 10% at CER to DKK 309.1 billion in 2025",
+      "source_type": "company_press_release",
+      "date": "2026-02-04"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "管线高度饱和，外部资产需'明显优于'现有资产",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "诺和诺德CEO Mike Doustdar在2026年JPM大会上表示公司在市场上寻找大小不一的肥胖交易，但资产必须与自有管线互补且明显更优。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/novos-ceo-is-ready-to-go-very-big-in-hunt-for-obesity-deals",
+      "title": "Novo's CEO Ready to Go 'Very Big' in Hunt for Obesity Deals",
+      "source_type": "trade_media",
+      "date": "2026-01-14",
+      "strength": "strong",
+      "quote": "We're in the market for big or small."
+     },
+     {
+      "claim": "年报管线显示肥胖领域覆盖GLP-1、胰淀素、GLP-1/胰淀素单分子、GLP-1/GIP/胰淀素三重、CB1反向激动剂等多机制，从1期到申报阶段均有资产。",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html",
+      "title": "Innovation and therapeutic focus (Novo Nordisk Annual Report 2025)",
+      "source_type": "company_filing",
+      "date": "2026-02"
+     }
+    ]
+   },
+   {
+    "factor": "2026年价格压力和美国份额流失导致增长放缓，CFO将于年底更替",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2025年诺和诺德销售额为3091亿丹麦克朗，营业利润1277亿丹麦克朗；2026年初预期按固定汇率销售下滑5%-13%。",
+      "url": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-s-sales-increased-by-6-in-danis-/9405954",
+      "title": "Novo Nordisk's sales increased by 6% in Danish kroner and by 10% at CER to DKK 309.1 billion in 2025",
+      "source_type": "company_press_release",
+      "date": "2026-02-04"
+     },
+     {
+      "claim": "第三季度按固定汇率增长4%，注射Wegovy和Ozempic份额被礼来侵蚀，公司上调2026年指引。",
+      "url": "https://www.fiercepharma.com/pharma/novo-catches-wegovy-pill-tailwind-q3-ceo-eyes-new-launch-horizons-2027",
+      "title": "Novo catches Wegovy pill tailwind in Q3 as CEO eyes new launch horizons in 2027",
+      "source_type": "tier1_media",
+      "date": "2026-11-04"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 46.8,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Eli Lilly",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "leader",
+  "pipeline": [
+   {
+    "asset": "Mounjaro / Zepbound (tirzepatide)",
+    "mechanism": "GIP/GLP-1 dual agonist",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal",
+    "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+   },
+   {
+    "asset": "Foundayo (orforglipron)",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "phase": "marketed",
+    "origin": "in-licensed (licensor not verified in this run)",
+    "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+   },
+   {
+    "asset": "retatrutide",
+    "mechanism": "GIP/GLP-1/glucagon triple agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides"
+   },
+   {
+    "asset": "eloralintide / EloraTZP",
+    "mechanism": "selective amylin agonist (alone and with tirzepatide)",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-eloratzp-combination-eloralintide-and-tirzepatide"
+   },
+   {
+    "asset": "bimagrumab",
+    "mechanism": "activin type II receptor antibody (muscle preservation)",
+    "modality": "antibody",
+    "phase": "Phase 2",
+    "origin": "acquired with Versanis Bio (2023)",
+    "url": "https://www.biospace.com/drug-development/lilly-antibody-protects-patients-from-losing-muscle-while-taking-novos-wegovy"
+   },
+   {
+    "asset": "Nimbus oral obesity programme",
+    "mechanism": "undisclosed",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "collaboration with Nimbus",
+    "url": "https://finance.yahoo.com/news/eli-lilly-signs-1-3bn-124934998.html"
+   },
+   {
+    "asset": "Superluminal programmes",
+    "mechanism": "undisclosed GPCR-targeted",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "collaboration with Superluminal",
+    "url": "https://www.fiercebiotech.com/biotech/superluminal-secures-13b-pact-backer-lilly-cardiometabolic-obesity-drugs"
+   }
+  ],
+  "strategy_summary": "礼来是肥胖领域收入最大的公司，替尔泊肽和口服orforglipron构成核心，retatrutide和EloraTZP为下一代资产。其官方合作页面明确寻求肠促胰素联用疗法、保留肌肉、能量消耗和体重维持等方向；同时大额并购正向免疫、神经、眼科等领域多元化。",
+  "why_buy": [
+   "官方合作页面明确列出肠促胰素联用、保肌、体重维持等外部需求",
+   "近两年持续签订肥胖早期研究合作（Superluminal、Nimbus），证明愿意外部引进",
+   "财力极强，2026年营收指引910-920亿美元"
+  ],
+  "why_not": [
+   "管线已覆盖双靶、三靶、胰淀素、口服小分子和保肌抗体，几乎所有主流机制",
+   "近年大额并购主要投向肥胖以外领域，肥胖引进以早期平台合作为主",
+   "对标替尔泊肽的资产与其自身核心产品直接竞争，除非是联用或差异化补充"
+  ],
+  "need_tags": [
+   {
+    "tag": "muscle_preservation",
+    "evidence": [
+     {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向：GLP-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "url": "https://www.lilly.com/partners/scientific-areas-of-interest",
+      "title": "Lilly scientific areas of interest",
+      "source_type": "company_press_release",
+      "date": "unknown",
+      "strength": "strong"
+     },
+     {
+      "claim": "礼来bimagrumab联合司美格鲁肽的2期研究显示在减重的同时保留肌肉量。",
+      "url": "https://www.pharmacytimes.com/view/bimagrumab-semaglutide-combination-achieves-significant-weight-loss-while-preserving-muscle-mass",
+      "title": "Bimagrumab-semaglutide combination achieves significant weight loss while preserving muscle mass",
+      "source_type": "trade_media",
+      "date": "2026-03-12"
+     }
+    ]
+   },
+   {
+    "tag": "weight_maintenance",
+    "evidence": [
+     {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向：GLP-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "url": "https://www.lilly.com/partners/scientific-areas-of-interest",
+      "title": "Lilly scientific areas of interest",
+      "source_type": "company_press_release",
+      "date": "unknown",
+      "strength": "strong"
+     }
+    ]
+   },
+   {
+    "tag": "oral_or_convenient_dosing",
+    "evidence": [
+     {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向：GLP-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "url": "https://www.lilly.com/partners/scientific-areas-of-interest",
+      "title": "Lilly scientific areas of interest",
+      "source_type": "company_press_release",
+      "date": "unknown",
+      "strength": "strong"
+     },
+     {
+      "claim": "礼来与Nimbus达成肥胖口服小分子研究合作，首付5500万美元，里程碑最高13亿美元。",
+      "url": "https://finance.yahoo.com/news/eli-lilly-signs-1-3bn-124934998.html",
+      "title": "Eli Lilly signs $1.3bn obesity-focused research deal with Nimbus",
+      "source_type": "trade_media",
+      "date": "2026-01-07",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-10-29",
+    "signal": "Q3营收244亿美元，上调全年指引；Foundayo上市",
+    "strength": "weak",
+    "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio"
+   },
+   {
+    "date": "2026-09-30",
+    "signal": "EloraTZP 2期积极，计划Q4启动3期",
+    "strength": "weak",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-eloratzp-combination-eloralintide-and-tirzepatide"
+   },
+   {
+    "date": "2026-08-31",
+    "signal": "宣布最高28.8亿美元收购Merida（免疫），BD多元化",
+    "strength": "weak",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/08/31/eli-lilly-to-buy-merida-biosciences-in-deal-worth-up-to-us288-billion/"
+   },
+   {
+    "date": "2026-01-08",
+    "signal": "约12亿美元收购Ventyx（NLRP3，含心血管代谢）",
+    "strength": "medium",
+    "url": "https://www.nasdaq.com/articles/llys-ventyx-deal-another-attempt-diversification-beyond-glp-1"
+   },
+   {
+    "date": "2026-01-07",
+    "signal": "与Nimbus签订口服肥胖药研究合作",
+    "strength": "strong",
+    "url": "https://finance.yahoo.com/news/eli-lilly-signs-1-3bn-124934998.html"
+   }
+  ],
+  "historical_deals": [
+   "2025-08 Eli Lilly<-Superluminal obesity/cardiometabolic small molecules",
+   "2026-01 Eli Lilly<-Nimbus oral obesity small molecule",
+   "2026-01 Eli Lilly<-Ventyx NLRP3 inhibitors (acquisition)"
+  ],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://www.lilly.com/partners/collaborate-with-us"
+  },
+  "suggested_deal_structure": "若资产可作为肠促胰素联用或保肌/维持疗法，可考虑研究合作或期权+里程碑结构；直接替代替尔泊肽的资产可能性较低",
+  "ratings": {
+   "strategy_fit": {
+    "score": 5,
+    "rationale": "肥胖为核心增长领域，官方页面及2026年1月Nimbus交易显示仍在主动寻求外部资产",
+    "evidence": [
+     {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向：GLP-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "url": "https://www.lilly.com/partners/scientific-areas-of-interest",
+      "title": "Lilly scientific areas of interest",
+      "source_type": "company_press_release",
+      "date": "unknown",
+      "strength": "strong"
+     },
+     {
+      "claim": "礼来与Nimbus达成肥胖口服小分子研究合作，首付5500万美元，里程碑最高13亿美元。",
+      "url": "https://finance.yahoo.com/news/eli-lilly-signs-1-3bn-124934998.html",
+      "title": "Eli Lilly signs $1.3bn obesity-focused research deal with Nimbus",
+      "source_type": "trade_media",
+      "date": "2026-01-07",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年第三季度营收244亿美元（同比+39%），全年指引上调至910-920亿美元；Foundayo（orforglipron）已上市，retatrutide在2型糖尿病头对头3期中优于Ozempic。",
+      "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio",
+      "title": "Lilly reports third-quarter 2026 financial results, raises full-year guidance",
+      "source_type": "company_press_release",
+      "date": "2026-10-29"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 1,
+    "rationale": "品类领导者，管线饱和，仅在联用、保肌、维持等方向存在补强缺口",
+    "evidence": [
+     {
+      "claim": "2025年全年营收651.79亿美元，同比增长45%；orforglipron已在美日欧递交肥胖适应症申请，retatrutide首个3期成功。",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides",
+      "title": "Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance",
+      "source_type": "company_press_release",
+      "date": "2026-02-04"
+     },
+     {
+      "claim": "EloraTZP（eloralintide+替尔泊肽）2期在肥胖合并2型糖尿病患者中减重23.3%，礼来计划2026年第四季度启动3期。",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-eloratzp-combination-eloralintide-and-tirzepatide",
+      "title": "Lilly's EloraTZP (eloralintide + tirzepatide) Phase 2 results",
+      "source_type": "company_press_release",
+      "date": "2026-09-30"
+     },
+     {
+      "claim": "礼来bimagrumab联合司美格鲁肽的2期研究显示在减重的同时保留肌肉量。",
+      "url": "https://www.pharmacytimes.com/view/bimagrumab-semaglutide-combination-achieves-significant-weight-loss-while-preserving-muscle-mass",
+      "title": "Bimagrumab-semaglutide combination achieves significant weight loss while preserving muscle mass",
+      "source_type": "trade_media",
+      "date": "2026-03-12"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；在提供情景时由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "过去3年至少两笔肥胖/代谢引进（Superluminal 2025、Nimbus 2026），另有Ventyx心血管代谢收购",
+    "evidence": [
+     {
+      "claim": "礼来与Superluminal就心血管代谢和肥胖小分子药物达成最高13亿美元的研发合作。",
+      "url": "https://www.fiercebiotech.com/biotech/superluminal-secures-13b-pact-backer-lilly-cardiometabolic-obesity-drugs",
+      "title": "Superluminal secures $1.3B pact with backer Lilly to develop cardiometabolic, obesity drugs",
+      "source_type": "tier1_media",
+      "date": "2025-08-15",
+      "strength": "strong"
+     },
+     {
+      "claim": "礼来与Nimbus达成肥胖口服小分子研究合作，首付5500万美元，里程碑最高13亿美元。",
+      "url": "https://finance.yahoo.com/news/eli-lilly-signs-1-3bn-124934998.html",
+      "title": "Eli Lilly signs $1.3bn obesity-focused research deal with Nimbus",
+      "source_type": "trade_media",
+      "date": "2026-01-07",
+      "strength": "strong"
+     },
+     {
+      "claim": "礼来以约12亿美元收购Ventyx（NLRP3抑制剂，涉及心血管代谢适应症）；文章称礼来在加速多元化以降低对GLP-1单一市场的依赖。",
+      "url": "https://www.nasdaq.com/articles/llys-ventyx-deal-another-attempt-diversification-beyond-glp-1",
+      "title": "Is LLY's Ventyx Deal Another Attempt at Diversification Beyond GLP-1?",
+      "source_type": "trade_media",
+      "date": "2026-01-08",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "12个月内的强信号：2026年1月Nimbus肥胖交易及官方合作页面公开的肥胖需求",
+    "evidence": [
+     {
+      "claim": "礼来与Nimbus达成肥胖口服小分子研究合作，首付5500万美元，里程碑最高13亿美元。",
+      "url": "https://finance.yahoo.com/news/eli-lilly-signs-1-3bn-124934998.html",
+      "title": "Eli Lilly signs $1.3bn obesity-focused research deal with Nimbus",
+      "source_type": "trade_media",
+      "date": "2026-01-07",
+      "strength": "strong"
+     },
+     {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向：GLP-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "url": "https://www.lilly.com/partners/scientific-areas-of-interest",
+      "title": "Lilly scientific areas of interest",
+      "source_type": "company_press_release",
+      "date": "unknown",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "2025年营收652亿美元，2026年指引910-920亿美元，可轻松支付10亿美元以上首付",
+    "evidence": [
+     {
+      "claim": "2025年全年营收651.79亿美元，同比增长45%；orforglipron已在美日欧递交肥胖适应症申请，retatrutide首个3期成功。",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides",
+      "title": "Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance",
+      "source_type": "company_press_release",
+      "date": "2026-02-04"
+     },
+     {
+      "claim": "2026年第三季度营收244亿美元（同比+39%），全年指引上调至910-920亿美元；Foundayo（orforglipron）已上市，retatrutide在2型糖尿病头对头3期中优于Ozempic。",
+      "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio",
+      "title": "Lilly reports third-quarter 2026 financial results, raises full-year guidance",
+      "source_type": "company_press_release",
+      "date": "2026-10-29"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 5,
+    "rationale": "全球领先的肥胖/糖尿病商业化网络",
+    "evidence": [
+     {
+      "claim": "2026年第三季度营收244亿美元（同比+39%），全年指引上调至910-920亿美元；Foundayo（orforglipron）已上市，retatrutide在2型糖尿病头对头3期中优于Ozempic。",
+      "url": "https://finviz.com/news/411197/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio",
+      "title": "Lilly reports third-quarter 2026 financial results, raises full-year guidance",
+      "source_type": "company_press_release",
+      "date": "2026-10-29"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "管线高度饱和，新资产与替尔泊肽/retatrutide/orforglipron直接竞争",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2025年全年营收651.79亿美元，同比增长45%；orforglipron已在美日欧递交肥胖适应症申请，retatrutide首个3期成功。",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides",
+      "title": "Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance",
+      "source_type": "company_press_release",
+      "date": "2026-02-04"
+     },
+     {
+      "claim": "EloraTZP（eloralintide+替尔泊肽）2期在肥胖合并2型糖尿病患者中减重23.3%，礼来计划2026年第四季度启动3期。",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-eloratzp-combination-eloralintide-and-tirzepatide",
+      "title": "Lilly's EloraTZP (eloralintide + tirzepatide) Phase 2 results",
+      "source_type": "company_press_release",
+      "date": "2026-09-30"
+     }
+    ]
+   },
+   {
+    "factor": "大额BD近期向免疫、神经等领域多元化，肥胖引进偏早期平台型",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "礼来以约12亿美元收购Ventyx（NLRP3抑制剂，涉及心血管代谢适应症）；文章称礼来在加速多元化以降低对GLP-1单一市场的依赖。",
+      "url": "https://www.nasdaq.com/articles/llys-ventyx-deal-another-attempt-diversification-beyond-glp-1",
+      "title": "Is LLY's Ventyx Deal Another Attempt at Diversification Beyond GLP-1?",
+      "source_type": "trade_media",
+      "date": "2026-01-08",
+      "strength": "medium"
+     },
+     {
+      "claim": "礼来2026年8月宣布以最高28.8亿美元收购Merida（免疫领域），显示其大额BD重心正扩展到肥胖以外。",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/08/31/eli-lilly-to-buy-merida-biosciences-in-deal-worth-up-to-us288-billion/",
+      "title": "Eli Lilly to buy Merida Biosciences in deal worth up to US$2.88 billion",
+      "source_type": "trade_media",
+      "date": "2026-08-31"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 65.2,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Pfizer",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "berobenatide (PF-08653944 / MET-097i)",
+    "mechanism": "ultra-long-acting GLP-1 receptor agonist (weekly/monthly)",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "acquired with Metsera",
+    "url": "https://www.businesswire.com/news/home/20261111068291/en/Pfizer-and-Blackstone-Life-Sciences-Announce-Strategic-Funding-Agreement-for-Obesity-Program"
+   },
+   {
+    "asset": "PF-08653945 (MET-233i)",
+    "mechanism": "monthly amylin analogue (mono and combination)",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "acquired with Metsera",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera"
+   },
+   {
+    "asset": "PF-08654696 (MET-034i)",
+    "mechanism": "GIPR agonist (combination)",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "acquired with Metsera",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust"
+   },
+   {
+    "asset": "YP05002",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "phase": "Phase 1",
+    "origin": "licensed from YaoPharma",
+    "url": "https://www.pharmexec.com/view/pfizer-exclusive-collaboration-license-agreement-yao-pharma-oral-small-molecule-glp-1-agonists"
+   },
+   {
+    "asset": "Metsera oral GLP-1 candidate",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral",
+    "phase": "discontinued",
+    "origin": "acquired with Metsera",
+    "url": "https://www.axios.com/pro/biotech-deals/2026/08/04/pfizer-metsera-oral-glp-1"
+   },
+   {
+    "asset": "danuglipron",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "phase": "discontinued",
+    "origin": "internal",
+    "url": "https://finviz.com/news/303069/pfizer-bets-big-on-obesity-and-oncology-with-2026-pipeline-push"
+   }
+  ],
+  "strategy_summary": "辉瑞在danuglipron失败后通过约100亿美元收购Metsera重返肥胖市场，以月制剂GLP-1 berobenatide为核心，2026年推进20余项肥胖试验并开发与胰淀素、GIPR的联用。公司表示要解决耐受性、肌肉流失、合并症和可及性缺口；同时强调资本纪律，引入Blackstone分担开发费用。",
+  "why_buy": [
+   "肥胖是明确投资领域，但临床资产集中于单一GLP-1骨干，联用伙伴多处于早期",
+   "口服路线反复受挫（danuglipron及Metsera口服GLP-1被放弃），口服仍是缺口",
+   "公开表示关注耐受性、肌肉流失和可及性等差异化属性",
+   "有能力支付大额首付（Metsera约70亿美元企业价值）"
+  ],
+  "why_not": [
+   "Metsera后已有大量肥胖资产需投入，3期项目耗资巨大",
+   "CFO强调资本纪律并引入外部资金分担开发成本，说明对新增大额肥胖投入较谨慎",
+   "2026年前九个月BD投入仅约8.5亿美元，主要不在肥胖",
+   "对标替尔泊肽的资产可能与berobenatide定位重叠"
+  ],
+  "need_tags": [
+   {
+    "tag": "gi_tolerability",
+    "evidence": [
+     {
+      "claim": "辉瑞称VESPER-3 2b期支持PF'3944每月给药，2026年推进10项3期；公司将在耐受性、肌肉流失、合并症和可及性等缺口上发力，并开发与胰淀素和GIPR激动剂的联用。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust",
+      "title": "Pfizer's ultra-long-acting injectable GLP-1 RA shows robust weight loss (VESPER-3)",
+      "source_type": "company_press_release",
+      "date": "2026-02-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "tag": "muscle_preservation",
+    "evidence": [
+     {
+      "claim": "辉瑞称VESPER-3 2b期支持PF'3944每月给药，2026年推进10项3期；公司将在耐受性、肌肉流失、合并症和可及性等缺口上发力，并开发与胰淀素和GIPR激动剂的联用。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust",
+      "title": "Pfizer's ultra-long-acting injectable GLP-1 RA shows robust weight loss (VESPER-3)",
+      "source_type": "company_press_release",
+      "date": "2026-02-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "tag": "oral_or_convenient_dosing",
+    "evidence": [
+     {
+      "claim": "辉瑞从YaoPharma引进口服小分子GLP-1激动剂YP05002（1期），首付1.5亿美元，里程碑最高19.35亿美元。",
+      "url": "https://www.pharmexec.com/view/pfizer-exclusive-collaboration-license-agreement-yao-pharma-oral-small-molecule-glp-1-agonists",
+      "title": "Pfizer exclusive collaboration and license agreement with YaoPharma for oral small-molecule GLP-1 agonists",
+      "source_type": "trade_media",
+      "date": "2025-12-09",
+      "strength": "strong"
+     },
+     {
+      "claim": "Blackstone旗下基金将出资最高15亿美元承担berobenatide（月制剂GLP-1）至2028年的开发费用；CFO称此举是将内部研发与外部资本结合、保留投资能力的'纪律性'做法。",
+      "url": "https://www.businesswire.com/news/home/20261111068291/en/Pfizer-and-Blackstone-Life-Sciences-Announce-Strategic-Funding-Agreement-for-Obesity-Program",
+      "title": "Pfizer and Blackstone Life Sciences Announce Strategic Funding Agreement for Obesity Program",
+      "source_type": "company_press_release",
+      "date": "2026-11-11",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-11-11",
+    "signal": "Blackstone出资最高15亿美元分担berobenatide开发费用",
+    "strength": "medium",
+    "url": "https://www.businesswire.com/news/home/20261111068291/en/Pfizer-and-Blackstone-Life-Sciences-Announce-Strategic-Funding-Agreement-for-Obesity-Program"
+   },
+   {
+    "date": "2026-11-03",
+    "signal": "Q3业绩上调指引，肥胖项目持续推进；BD投入约8.5亿美元",
+    "strength": "weak",
+    "url": "https://www.businesswire.com/news/home/20261103921895/en/Pfizer-Reports-Strong-Third-Quarter-2026-Results-And-Raises-2026-Guidance"
+   },
+   {
+    "date": "2026-08-04",
+    "signal": "放弃两个临床阶段肥胖项目（含Metsera口服GLP-1）",
+    "strength": "medium",
+    "url": "https://www.axios.com/pro/biotech-deals/2026/08/04/pfizer-metsera-oral-glp-1"
+   },
+   {
+    "date": "2026-02-03",
+    "signal": "VESPER-3 2b期数据公布，计划10项3期",
+    "strength": "weak",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust"
+   },
+   {
+    "date": "2025-12-09",
+    "signal": "从YaoPharma引进口服GLP-1 YP05002",
+    "strength": "strong",
+    "url": "https://www.pharmexec.com/view/pfizer-exclusive-collaboration-license-agreement-yao-pharma-oral-small-molecule-glp-1-agonists"
+   }
+  ],
+  "historical_deals": [
+   "2025-11 Pfizer<-Metsera (acquisition)",
+   "2025-12 Pfizer<-YaoPharma YP05002 oral GLP-1",
+   "2026-11 Pfizer/Blackstone berobenatide development co-funding"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "作为berobenatide联用伙伴或口服/差异化补充资产的全球许可，首付适中、里程碑较重",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖是明确优先领域并有大量投资；过去12个月未见明确公开寻求外部肥胖资产的表态",
+    "evidence": [
+     {
+      "claim": "辉瑞称VESPER-3 2b期支持PF'3944每月给药，2026年推进10项3期；公司将在耐受性、肌肉流失、合并症和可及性等缺口上发力，并开发与胰淀素和GIPR激动剂的联用。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust",
+      "title": "Pfizer's ultra-long-acting injectable GLP-1 RA shows robust weight loss (VESPER-3)",
+      "source_type": "company_press_release",
+      "date": "2026-02-03",
+      "strength": "medium"
+     },
+     {
+      "claim": "辉瑞于2025年11月完成收购Metsera，每股65.60美元现金（企业价值约70亿美元）另加最高每股20.65美元CVR，获得GLP-1、胰淀素及口服GLP-1等资产。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera",
+      "title": "Pfizer Completes Acquisition of Metsera",
+      "source_type": "company_press_release",
+      "date": "2025-11-13"
+     },
+     {
+      "claim": "辉瑞CSO Chris Boshoff表示公司正以更早期药物推进差异化联用方案；目标2028年起获批。",
+      "url": "https://medcitynews.com/2026/02/pfizer-monthly-injectable-glp-1-obesity-weight-loss-metabolic-pfe/",
+      "title": "Pfizer monthly injectable GLP-1 obesity plans (MedCity News)",
+      "source_type": "trade_media",
+      "date": "2026-02-03"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "有3期GLP-1骨干，但口服路线屡遭放弃，胰淀素/GIPR联用仍处早期",
+    "evidence": [
+     {
+      "claim": "据Axios报道，辉瑞放弃两个临床阶段肥胖项目，其中之一是从Metsera获得的口服GLP-1候选药。",
+      "url": "https://www.axios.com/pro/biotech-deals/2026/08/04/pfizer-metsera-oral-glp-1",
+      "title": "Axios Pro: Pfizer scraps two clinical-stage obesity programmes",
+      "source_type": "trade_media",
+      "date": "2026-08-04",
+      "strength": "medium"
+     },
+     {
+      "claim": "辉瑞从YaoPharma引进口服小分子GLP-1激动剂YP05002（1期），首付1.5亿美元，里程碑最高19.35亿美元。",
+      "url": "https://www.pharmexec.com/view/pfizer-exclusive-collaboration-license-agreement-yao-pharma-oral-small-molecule-glp-1-agonists",
+      "title": "Pfizer exclusive collaboration and license agreement with YaoPharma for oral small-molecule GLP-1 agonists",
+      "source_type": "trade_media",
+      "date": "2025-12-09",
+      "strength": "strong"
+     },
+     {
+      "claim": "辉瑞称VESPER-3 2b期支持PF'3944每月给药，2026年推进10项3期；公司将在耐受性、肌肉流失、合并症和可及性等缺口上发力，并开发与胰淀素和GIPR激动剂的联用。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust",
+      "title": "Pfizer's ultra-long-acting injectable GLP-1 RA shows robust weight loss (VESPER-3)",
+      "source_type": "company_press_release",
+      "date": "2026-02-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；在提供情景时由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "过去3年两笔肥胖交易：收购Metsera和引进YaoPharma口服GLP-1",
+    "evidence": [
+     {
+      "claim": "辉瑞于2025年11月完成收购Metsera，每股65.60美元现金（企业价值约70亿美元）另加最高每股20.65美元CVR，获得GLP-1、胰淀素及口服GLP-1等资产。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera",
+      "title": "Pfizer Completes Acquisition of Metsera",
+      "source_type": "company_press_release",
+      "date": "2025-11-13"
+     },
+     {
+      "claim": "辉瑞从YaoPharma引进口服小分子GLP-1激动剂YP05002（1期），首付1.5亿美元，里程碑最高19.35亿美元。",
+      "url": "https://www.pharmexec.com/view/pfizer-exclusive-collaboration-license-agreement-yao-pharma-oral-small-molecule-glp-1-agonists",
+      "title": "Pfizer exclusive collaboration and license agreement with YaoPharma for oral small-molecule GLP-1 agonists",
+      "source_type": "trade_media",
+      "date": "2025-12-09",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 4,
+    "rationale": "YaoPharma引进（2025-12-09）恰处12个月边界，即将过期；12个月内另有两项中等信号（2026年8月放弃两个肥胖项目留下缺口、2026年11月Blackstone融资）",
+    "evidence": [
+     {
+      "claim": "辉瑞从YaoPharma引进口服小分子GLP-1激动剂YP05002（1期），首付1.5亿美元，里程碑最高19.35亿美元。",
+      "url": "https://www.pharmexec.com/view/pfizer-exclusive-collaboration-license-agreement-yao-pharma-oral-small-molecule-glp-1-agonists",
+      "title": "Pfizer exclusive collaboration and license agreement with YaoPharma for oral small-molecule GLP-1 agonists",
+      "source_type": "trade_media",
+      "date": "2025-12-09",
+      "strength": "strong"
+     },
+     {
+      "claim": "据Axios报道，辉瑞放弃两个临床阶段肥胖项目，其中之一是从Metsera获得的口服GLP-1候选药。",
+      "url": "https://www.axios.com/pro/biotech-deals/2026/08/04/pfizer-metsera-oral-glp-1",
+      "title": "Axios Pro: Pfizer scraps two clinical-stage obesity programmes",
+      "source_type": "trade_media",
+      "date": "2026-08-04",
+      "strength": "medium"
+     },
+     {
+      "claim": "Blackstone旗下基金将出资最高15亿美元承担berobenatide（月制剂GLP-1）至2028年的开发费用；CFO称此举是将内部研发与外部资本结合、保留投资能力的'纪律性'做法。",
+      "url": "https://www.businesswire.com/news/home/20261111068291/en/Pfizer-and-Blackstone-Life-Sciences-Announce-Strategic-Funding-Agreement-for-Obesity-Program",
+      "title": "Pfizer and Blackstone Life Sciences Announce Strategic Funding Agreement for Obesity Program",
+      "source_type": "company_press_release",
+      "date": "2026-11-11",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "已完成企业价值约70亿美元的Metsera收购，2026年营收指引620-640亿美元",
+    "evidence": [
+     {
+      "claim": "辉瑞于2025年11月完成收购Metsera，每股65.60美元现金（企业价值约70亿美元）另加最高每股20.65美元CVR，获得GLP-1、胰淀素及口服GLP-1等资产。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera",
+      "title": "Pfizer Completes Acquisition of Metsera",
+      "source_type": "company_press_release",
+      "date": "2025-11-13"
+     },
+     {
+      "claim": "辉瑞2026年第三季度营收166亿美元，全年营收指引上调至620-640亿美元；前九个月BD投入约8.5亿美元，主要用于Innovent合作。",
+      "url": "https://www.businesswire.com/news/home/20261103921895/en/Pfizer-Reports-Strong-Third-Quarter-2026-Results-And-Raises-2026-Guidance",
+      "title": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance",
+      "source_type": "company_press_release",
+      "date": "2026-11-03"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 5,
+    "rationale": "全球初级保健与心血管代谢商业化网络，2026年营收指引620-640亿美元",
+    "evidence": [
+     {
+      "claim": "辉瑞2026年第三季度营收166亿美元，全年营收指引上调至620-640亿美元；前九个月BD投入约8.5亿美元，主要用于Innovent合作。",
+      "url": "https://www.businesswire.com/news/home/20261103921895/en/Pfizer-Reports-Strong-Third-Quarter-2026-Results-And-Raises-2026-Guidance",
+      "title": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance",
+      "source_type": "company_press_release",
+      "date": "2026-11-03"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "CFO强调资本纪律，并通过外部资金分担berobenatide开发成本，新增大额肥胖投入空间受限",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Blackstone旗下基金将出资最高15亿美元承担berobenatide（月制剂GLP-1）至2028年的开发费用；CFO称此举是将内部研发与外部资本结合、保留投资能力的'纪律性'做法。",
+      "url": "https://www.businesswire.com/news/home/20261111068291/en/Pfizer-and-Blackstone-Life-Sciences-Announce-Strategic-Funding-Agreement-for-Obesity-Program",
+      "title": "Pfizer and Blackstone Life Sciences Announce Strategic Funding Agreement for Obesity Program",
+      "source_type": "company_press_release",
+      "date": "2026-11-11",
+      "strength": "medium"
+     },
+     {
+      "claim": "辉瑞2026年第三季度营收166亿美元，全年营收指引上调至620-640亿美元；前九个月BD投入约8.5亿美元，主要用于Innovent合作。",
+      "url": "https://www.businesswire.com/news/home/20261103921895/en/Pfizer-Reports-Strong-Third-Quarter-2026-Results-And-Raises-2026-Guidance",
+      "title": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance",
+      "source_type": "company_press_release",
+      "date": "2026-11-03"
+     }
+    ]
+   },
+   {
+    "factor": "已有Metsera资产组合，新资产可能与berobenatide定位重叠",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "辉瑞称VESPER-3 2b期支持PF'3944每月给药，2026年推进10项3期；公司将在耐受性、肌肉流失、合并症和可及性等缺口上发力，并开发与胰淀素和GIPR激动剂的联用。",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-ultra-long-acting-injectable-glp-1-ra-shows-robust",
+      "title": "Pfizer's ultra-long-acting injectable GLP-1 RA shows robust weight loss (VESPER-3)",
+      "source_type": "company_press_release",
+      "date": "2026-02-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "berobenatide数据被认为差异化不足，可能需先集中资源推进3期",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "BioCentury认为VESPER-3数据支持月制剂但可能需更高剂量才能形成差异化，数据拖累股价。",
+      "url": "https://www.biocentury.com/article/658290/obesity-data-weigh-on-pfizer-shares-but-growing-pipeline-has-multiple-catalysts",
+      "title": "Obesity data weigh on Pfizer shares but growing pipeline has multiple catalysts",
+      "source_type": "tier1_media",
+      "date": "2026-02-03"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ }
+]

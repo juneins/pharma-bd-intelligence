@@ -1,0 +1,3546 @@
+[
+ {
+  "company": "Chugai Pharmaceutical",
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+   {
+    "asset": "orforglipron (Foundayo)",
+    "mechanism": "口服小分子 GLP-1 受体激动剂",
+    "modality": "oral small molecule",
+    "phase": "marketed",
+    "origin": "internal (Chugai 发现,已许可 Lilly 全球权益;Chugai 收特许权使用费)",
+    "url": "https://chemxplore.com/news/lilly-foundayo-orforglipron-fda-approval"
+   },
+   {
+    "asset": "emugrobart (GYM329)",
+    "mechanism": "抗潜伏肌肉生长抑制素抗体(保肌肉)",
+    "modality": "antibody",
+    "phase": "discontinued",
+    "origin": "internal (曾授权 Roche)",
+    "url": "https://chemxplore.com/news/chugai-discontinues-gym329-obesity-development"
+   }
+  ],
+  "strategy_summary": "Chugai 是 orforglipron 的发现方并已将其全球权益许可给 Lilly,自身只收取特许权使用费;2026-09 终止了自研保肌肉抗体 emugrobart 的肥胖项目,但称将继续多平台抗肥胖药物发现。其做法是以自研发现+向外授权为主,而非从外部引进区域权益。",
+  "why_buy": [
+   "日本是 Chugai 核心市场,orforglipron 在日本处于审评中,具备日本肥胖市场的商业化基础",
+   "emugrobart 失败后自有临床阶段肥胖管线出现缺口,公司已表态将持续投入肥胖发现",
+   "财务实力强(2025 年收入约 1.26 万亿日元,核心营业利润 6232 亿日元)"
+  ],
+  "why_not": [
+   "公司核心逻辑是自研并向外授权(orforglipron 即授予 Lilly),历史上更像授权方而非引进方",
+   "orforglipron 已在日本申报,若引进另一款竞争性减重药物将与自身特许权使用费收益及 Lilly 合作产生利益冲突",
+   "Chugai 是 Roche 集团成员,是否引进外部肥胖资产可能受 Roche 肥胖布局影响(未找到公开证据,仅为推断)"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-09-28",
+    "signal": "Chugai 终止 emugrobart 肥胖项目,并称继续多平台抗肥胖发现、数年内推进多个候选进入临床",
+    "strength": "medium",
+    "url": "https://chemxplore.com/news/chugai-discontinues-gym329-obesity-development"
+   },
+   {
+    "date": "2026-07-24",
+    "signal": "Chugai 开始确认 Foundayo 特许权使用费收入",
+    "strength": "medium",
+    "url": "https://www.1stoncology.com/blog/?p=112429"
+   },
+   {
+    "date": "2026-04-02",
+    "signal": "Foundayo 获 FDA 批准,日本及欧盟审评中",
+    "strength": "medium",
+    "url": "https://chemxplore.com/news/lilly-foundayo-orforglipron-fda-approval"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "若讨论,更可能是日本区域独家许可(含商业化),或联合开发;Chugai 作为授权方的惯例使其更适合作为全球/日本联合伙伴而非纯引进方",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "Chugai 继续肥胖发现并计划推进多个候选入临床,属相邻代谢布局且有明确投入意愿,但未表态寻求外部资产。",
+    "evidence": [
+     {
+      "claim": "Chugai 终止 emugrobart(GYM329,抗潜伏肌肉生长抑制素抗体)的肥胖适应症开发,因 Phase II 中期分析显示与 GLP-1/GIP 激动剂联用难以达到有临床意义的减重;但将继续以多种技术平台推进抗肥胖药物发现,并计划未来几年将多个候选推进临床。",
+      "url": "https://chemxplore.com/news/chugai-discontinues-gym329-obesity-development",
+      "title": "Chugai regains emugrobart rights — obesity program halted, SMA development to resume",
+      "source_type": "other",
+      "date": "2026-09-28",
+      "strength": "medium"
+     },
+     {
+      "claim": "Foundayo(orforglipron)于 2026-04-01 获 FDA 批准用于肥胖/超重;该药由 Chugai 发现并独家许可给 Eli Lilly 全球开发和商业化。",
+      "url": "https://chemxplore.com/news/lilly-foundayo-orforglipron-fda-approval",
+      "title": "Chugai: Lilly's Foundayo (orforglipron) FDA-approved for weight loss",
+      "source_type": "other",
+      "date": "2026-04-02",
+      "strength": "medium"
+     },
+     {
+      "claim": "Chugai 转发 Lilly 关于 orforglipron ATTAIN-1 III 期肥胖结果阳性的新闻稿。",
+      "url": "https://uk.marketscreener.com/news/chugai-pharmaceutical-co-ltd-announces-positive-topline-phase-3-results-from-attain-1-ce7c51dbde89ff26",
+      "title": "Chugai announces positive topline Phase 3 results from ATTAIN-1",
+      "source_type": "other",
+      "date": "2025-08-08"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "自研肥胖临床资产仅剩已外授的 orforglipron(只收特许权使用费),保肌肉抗体已终止,存在明确缺口。",
+    "evidence": [
+     {
+      "claim": "Chugai 终止 emugrobart(GYM329,抗潜伏肌肉生长抑制素抗体)的肥胖适应症开发,因 Phase II 中期分析显示与 GLP-1/GIP 激动剂联用难以达到有临床意义的减重;但将继续以多种技术平台推进抗肥胖药物发现,并计划未来几年将多个候选推进临床。",
+      "url": "https://chemxplore.com/news/chugai-discontinues-gym329-obesity-development",
+      "title": "Chugai regains emugrobart rights — obesity program halted, SMA development to resume",
+      "source_type": "other",
+      "date": "2026-09-28",
+      "strength": "medium"
+     },
+     {
+      "claim": "Chugai 自 2026 年 Q2 起确认 Foundayo 的特许权使用费收入;Q2 核心收入 6633 亿日元,同比+14.7%。",
+      "url": "https://www.1stoncology.com/blog/?p=112429",
+      "title": "Chugai Announces 2026 2nd Quarter Results",
+      "source_type": "other",
+      "date": "2026-07-24"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到 Chugai 近年引进肥胖/代谢资产的交易证据;其肥胖相关交易均为向外授权(orforglipron→Lilly,emugrobart→Roche)。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等强度信号:emugrobart 失败留下管线缺口,同时宣布继续发现投入;未见明确引进外部资产的表态。",
+    "evidence": [
+     {
+      "claim": "Chugai 终止 emugrobart(GYM329,抗潜伏肌肉生长抑制素抗体)的肥胖适应症开发,因 Phase II 中期分析显示与 GLP-1/GIP 激动剂联用难以达到有临床意义的减重;但将继续以多种技术平台推进抗肥胖药物发现,并计划未来几年将多个候选推进临床。",
+      "url": "https://chemxplore.com/news/chugai-discontinues-gym329-obesity-development",
+      "title": "Chugai regains emugrobart rights — obesity program halted, SMA development to resume",
+      "source_type": "other",
+      "date": "2026-09-28",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "2025 年收入 1.26 万亿日元(约 84 亿美元,按 1 美元≈150 日元估算),核心营业利润 6232 亿日元,且已开始获得 Foundayo 特许权使用费,可承担 10 亿美元以上首付款。",
+    "evidence": [
+     {
+      "claim": "Chugai 2025 年收入 1.26 万亿日元,同比+7.5%;核心营业利润 6232 亿日元。",
+      "url": "https://www.rttnews.com/3614748/chugai-pharma-fy25-results-climb-sees-growth-in-fy26-core-profit-revenues.aspx",
+      "title": "Chugai Pharma FY25 Results Climb, Sees Growth In FY26",
+      "source_type": "trade_media",
+      "date": "2026-01"
+     },
+     {
+      "claim": "Chugai 自 2026 年 Q2 起确认 Foundayo 的特许权使用费收入;Q2 核心收入 6633 亿日元,同比+14.7%。",
+      "url": "https://www.1stoncology.com/blog/?p=112429",
+      "title": "Chugai Announces 2026 2nd Quarter Results",
+      "source_type": "other",
+      "date": "2026-07-24"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "日本区域领先企业(2026 Q1 国内销售 1114 亿日元),orforglipron 已在日本申报;但主要为肿瘤/专科,日本基层代谢渠道强度未单独核实。",
+    "evidence": [
+     {
+      "claim": "Foundayo 在包括日本、欧盟在内的 40 多个国家处于审评中;Chugai 2026 年 Q1 核心收入 3217 亿日元,其中国内销售 1114 亿日元。",
+      "url": "https://chemxplore.com/news/chugai-2026-q1-results",
+      "title": "Chugai Q1 FY2026 Results",
+      "source_type": "other",
+      "date": "2026-04"
+     },
+     {
+      "claim": "Chugai 2025 年收入 1.26 万亿日元,同比+7.5%;核心营业利润 6232 亿日元。",
+      "url": "https://www.rttnews.com/3614748/chugai-pharma-fy25-results-climb-sees-growth-in-fy26-core-profit-revenues.aspx",
+      "title": "Chugai Pharma FY25 Results Climb, Sees Growth In FY26",
+      "source_type": "trade_media",
+      "date": "2026-01"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研发现+外授模式,且 orforglipron 日本权益由 Lilly 商业化,引进竞品存在利益冲突",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Foundayo(orforglipron)于 2026-04-01 获 FDA 批准用于肥胖/超重;该药由 Chugai 发现并独家许可给 Eli Lilly 全球开发和商业化。",
+      "url": "https://chemxplore.com/news/lilly-foundayo-orforglipron-fda-approval",
+      "title": "Chugai: Lilly's Foundayo (orforglipron) FDA-approved for weight loss",
+      "source_type": "other",
+      "date": "2026-04-02",
+      "strength": "medium"
+     },
+     {
+      "claim": "Chugai 自 2026 年 Q2 起确认 Foundayo 的特许权使用费收入;Q2 核心收入 6633 亿日元,同比+14.7%。",
+      "url": "https://www.1stoncology.com/blog/?p=112429",
+      "title": "Chugai Announces 2026 2nd Quarter Results",
+      "source_type": "other",
+      "date": "2026-07-24"
+     }
+    ]
+   },
+   {
+    "factor": "肥胖领域仍倾向内部发现,公司公告未提及外部引进",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Chugai 终止 emugrobart(GYM329,抗潜伏肌肉生长抑制素抗体)的肥胖适应症开发,因 Phase II 中期分析显示与 GLP-1/GIP 激动剂联用难以达到有临床意义的减重;但将继续以多种技术平台推进抗肥胖药物发现,并计划未来几年将多个候选推进临床。",
+      "url": "https://chemxplore.com/news/chugai-discontinues-gym329-obesity-development",
+      "title": "Chugai regains emugrobart rights — obesity program halted, SMA development to resume",
+      "source_type": "other",
+      "date": "2026-09-28",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 8.4,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Shionogi",
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "absent",
+  "pipeline": [
+   {
+    "asset": "S-309309",
+    "mechanism": "MOGAT2 抑制剂",
+    "modality": "oral small molecule",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://www.biocentury.com/article/652663/clinical-report-shionogi-mulls-next-steps-after-underwhelming-obesity-readout"
+   }
+  ],
+  "strategy_summary": "Shionogi 此前自研的肥胖资产 S-309309 在 2024 年 II 期读出不及预期,公司考虑联合用药;另有 GLP-1R 激动剂专利披露,但未找到 2026 年关于肥胖引进或战略重点的公开表态。官网说明欢迎引进与授出两类合作。",
+  "why_buy": [
+   "自研肥胖资产 S-309309 单药未达标,存在管线缺口",
+   "官方合作页面明确欢迎外部引进,日本为其本土市场",
+   "收入规模较大(截至 2026-03 财年 4997 亿日元)"
+  ],
+  "why_not": [
+   "未找到 2026 年 Shionogi 将肥胖/代谢列为重点或寻求外部资产的公开表态",
+   "公司战略重心为抗感染等领域(官网合作亮点中无代谢交易),基层代谢商业化能力未得到证实",
+   "2024 年肥胖失败后可能趋于谨慎(推断,无直接证据)"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2024-06-11",
+    "signal": "S-309309 II 期单药减重不足 5%,公司考虑联合方案",
+    "strength": "medium",
+    "url": "https://www.biocentury.com/article/652663/clinical-report-shionogi-mulls-next-steps-after-underwhelming-obesity-readout"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://www.shionogi.com/eu/en/innovation/strategic-partnering-in-europe.html"
+  },
+  "suggested_deal_structure": "日本区域独家许可(含商业化)或联合开发;须先验证其是否仍有肥胖兴趣",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "有肥胖研发历史(S-309309、GLP-1R 专利)且官网欢迎引进,但近期无肥胖优先级或外部寻源的公开表态,属偶发兴趣。",
+    "evidence": [
+     {
+      "claim": "Shionogi 的 MOGAT2 抑制剂 S-309309 单药 II 期 24 周减重不足 5%,未达主要终点,低于公司期望的 8-10%,股价当日下跌 13%,公司考虑联合用药方案。",
+      "url": "https://www.biocentury.com/article/652663/clinical-report-shionogi-mulls-next-steps-after-underwhelming-obesity-readout",
+      "title": "Clinical Report: Shionogi mulls next steps after underwhelming obesity readout",
+      "source_type": "tier1_media",
+      "date": "2024-06-11",
+      "strength": "medium"
+     },
+     {
+      "claim": "BioWorld 报道 Shionogi 披露了用于肥胖和糖尿病的新型 GLP-1R 激动剂(仅标题可见,正文未能读取)。",
+      "url": "https://www.bioworld.com/articles/707660-shionogi-presents-new-glp-1r-agonists-for-obesity-and-diabetes?v=preview",
+      "title": "Shionogi presents new GLP-1R agonists for obesity and diabetes",
+      "source_type": "trade_media",
+      "date": "unknown",
+      "strength": "weak"
+     },
+     {
+      "claim": "Shionogi 欧洲战略合作页面表示其寻求引进与授出两类合作,全球合作伙伴超过 50 家,但页面未给出具体联系方式。",
+      "url": "https://www.shionogi.com/eu/en/innovation/strategic-partnering-in-europe.html",
+      "title": "Strategic partnering in Europe",
+      "source_type": "other",
+      "date": "unknown"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "唯一披露的自研肥胖临床资产单药未达标,基本无临床阶段肥胖管线;未核实是否有其他未披露资产。",
+    "evidence": [
+     {
+      "claim": "Shionogi 的 MOGAT2 抑制剂 S-309309 单药 II 期 24 周减重不足 5%,未达主要终点,低于公司期望的 8-10%,股价当日下跌 13%,公司考虑联合用药方案。",
+      "url": "https://www.biocentury.com/article/652663/clinical-report-shionogi-mulls-next-steps-after-underwhelming-obesity-readout",
+      "title": "Clinical Report: Shionogi mulls next steps after underwhelming obesity readout",
+      "source_type": "tier1_media",
+      "date": "2024-06-11",
+      "strength": "medium"
+     },
+     {
+      "claim": "Shionogi 官网合作亮点页面仅列出 Eli Lilly(始于 1909 年)与 OncoTherapy Science 两个合作方,没有代谢/肥胖相关交易。",
+      "url": "https://www.shionogi.com/eu/en/innovation/our-partners/partnership-highlights.html",
+      "title": "Partnership highlights",
+      "source_type": "other",
+      "date": "unknown"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到 Shionogi 的代谢/肥胖引进交易;官网合作亮点页中无此类交易。",
+    "evidence": [
+     {
+      "claim": "Shionogi 官网合作亮点页面仅列出 Eli Lilly(始于 1909 年)与 OncoTherapy Science 两个合作方,没有代谢/肥胖相关交易。",
+      "url": "https://www.shionogi.com/eu/en/innovation/our-partners/partnership-highlights.html",
+      "title": "Partnership highlights",
+      "source_type": "other",
+      "date": "unknown"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有较弱信号(专利披露、2024 年失败后的下一步评估);中等信号已超过 24 个月,2026 年无新信号。",
+    "evidence": [
+     {
+      "claim": "Shionogi 的 MOGAT2 抑制剂 S-309309 单药 II 期 24 周减重不足 5%,未达主要终点,低于公司期望的 8-10%,股价当日下跌 13%,公司考虑联合用药方案。",
+      "url": "https://www.biocentury.com/article/652663/clinical-report-shionogi-mulls-next-steps-after-underwhelming-obesity-readout",
+      "title": "Clinical Report: Shionogi mulls next steps after underwhelming obesity readout",
+      "source_type": "tier1_media",
+      "date": "2024-06-11",
+      "strength": "medium"
+     },
+     {
+      "claim": "BioWorld 报道 Shionogi 披露了用于肥胖和糖尿病的新型 GLP-1R 激动剂(仅标题可见,正文未能读取)。",
+      "url": "https://www.bioworld.com/articles/707660-shionogi-presents-new-glp-1r-agonists-for-obesity-and-diabetes?v=preview",
+      "title": "Shionogi presents new GLP-1R agonists for obesity and diabetes",
+      "source_type": "trade_media",
+      "date": "unknown",
+      "strength": "weak"
+     },
+     {
+      "claim": "Scrip 报道标题指出 Shionogi 正在补强管线(正文未能读取)。",
+      "url": "https://insights.citeline.com/SC147224/Shionogi-Moves-To-Build-Pipeline-Amid-Progress-Challenges",
+      "title": "Shionogi Moves To Build Pipeline Amid Progress Challenges",
+      "source_type": "trade_media",
+      "date": "unknown",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "截至 2026-03 财年收入 4997 亿日元(约 33 亿美元,按 150 日元/美元估算),预计可承担 3 亿至 10 亿美元量级首付款;现金状况未核实。",
+    "evidence": [
+     {
+      "claim": "Shionogi 截至 2026-03 的财年收入为 4997 亿日元(上一财年 4383 亿日元)。",
+      "url": "https://stockanalysis.com/quote/tyo/4507/financials/",
+      "title": "Shionogi & Co., Ltd. (TYO:4507) financials",
+      "source_type": "other",
+      "date": "2026-03"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "日本主要制药企业之一(收入约 5000 亿日元),但基层心血管代谢渠道强度未核实,按区域领先企业评 3。",
+    "evidence": [
+     {
+      "claim": "Shionogi 截至 2026-03 的财年收入为 4997 亿日元(上一财年 4383 亿日元)。",
+      "url": "https://stockanalysis.com/quote/tyo/4507/financials/",
+      "title": "Shionogi & Co., Ltd. (TYO:4507) financials",
+      "source_type": "other",
+      "date": "2026-03"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "2024 年肥胖自研读出失败,2026 年无新的肥胖投入信号",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Shionogi 的 MOGAT2 抑制剂 S-309309 单药 II 期 24 周减重不足 5%,未达主要终点,低于公司期望的 8-10%,股价当日下跌 13%,公司考虑联合用药方案。",
+      "url": "https://www.biocentury.com/article/652663/clinical-report-shionogi-mulls-next-steps-after-underwhelming-obesity-readout",
+      "title": "Clinical Report: Shionogi mulls next steps after underwhelming obesity readout",
+      "source_type": "tier1_media",
+      "date": "2024-06-11",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "战略重心非代谢,日本基层处方覆盖未经证实",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Shionogi 官网合作亮点页面仅列出 Eli Lilly(始于 1909 年)与 OncoTherapy Science 两个合作方,没有代谢/肥胖相关交易。",
+      "url": "https://www.shionogi.com/eu/en/innovation/our-partners/partnership-highlights.html",
+      "title": "Partnership highlights",
+      "source_type": "other",
+      "date": "unknown"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 3.3,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Hanmi Pharmaceutical",
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "efpeglenatide (Epeoto)",
+    "mechanism": "长效 GLP-1 受体激动剂(LAPSCOVERY)",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (曾授权 Sanofi,2020 年权益退回)",
+    "url": "https://www.mt.co.kr/en/thebio/2026/10/07/2026100717200695484"
+   },
+   {
+    "asset": "HM17321",
+    "mechanism": "非增肌型 UCN2 类似物(减脂保肌)",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "internal (已授权 Genentech,除韩国外)",
+    "url": "https://www.koreatimes.co.kr/business/companies/20260826/hanmi-pharm-in-spotlight-as-koreas-1st-obesity-drug-nears-launch"
+   }
+  ],
+  "strategy_summary": "肥胖是 Hanmi 2030 路线图的核心领域:自研 GLP-1 药物 Epe 于 2026-10 在韩国获批并计划年底上市;同时把保肌肉资产 HM17321 以 1.9 亿美元首付授予 Genentech,自留韩国权益。其做法是自研+向外授权,而非引进。",
+  "why_buy": [
+   "韩国肥胖市场已有自有产品和商业化专项组,具备韩国本土商业化网络",
+   "可作为韩国区域伙伴,为已有 GLP-1 提供组合(例如不同机制或剂型的补充)",
+   "近期具备大型授权交易能力的经验(Genentech 交易)"
+  ],
+  "why_not": [
+   "刚获批自研 GLP-1 肥胖药并将在韩国上市,引进另一款竞品在韩国存在直接冲突",
+   "自身战略是自研+向外授权(Sanofi、Genentech),未找到引进肥胖资产的先例",
+   "若新资产与 Epe 同类,Hanmi 很可能无意再引进;且 HM17321 的韩国以外权益已授予 Genentech"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Hanmi 2024-11 宣布 efpeglenatide 上市提前至 2026 下半年,国内年销售目标 1000 亿韩元,并开发数字联合产品。",
+      "url": "https://www.kedglobal.com/bio-pharma/newsView/ked202411210009",
+      "title": "Hanmi moves up efpeglenatide launch",
+      "source_type": "trade_media",
+      "date": "2024-11-21"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-10-07",
+    "signal": "Epe 获 MFDS 批准,韩国首个自主研发 GLP-1 肥胖药",
+    "strength": "strong",
+    "url": "https://www.mt.co.kr/en/thebio/2026/10/07/2026100717200695484"
+   },
+   {
+    "date": "2026-08-24",
+    "signal": "HM17321 以 1.9 亿美元首付授予 Genentech",
+    "strength": "strong",
+    "url": "https://www.koreatimes.co.kr/business/companies/20260826/hanmi-pharm-in-spotlight-as-koreas-1st-obesity-drug-nears-launch"
+   },
+   {
+    "date": "2026-04-17",
+    "signal": "成立 Epe 商业化专项组",
+    "strength": "medium",
+    "url": "https://en.sedaily.com/finance/2026/04/17/hanmi-pharmaceutical-launches-commercialization-task-force"
+   }
+  ],
+  "historical_deals": [
+   "2026-08 Genentech<-Hanmi HM17321(Hanmi 为授权方)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅适用于韩国区域独家许可或联合推广;预计 Hanmi 偏好自研资产,可能作为授权方而非引进方",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖被列为集团 2030 四大核心领域之一并有实质投入(Epe 获批、商业化专项组),但未表态寻求外部肥胖资产。",
+    "evidence": [
+     {
+      "claim": "肥胖是 Hanmi 集团 2030 增长路线图四大核心领域之一,Hanmi Pharmaceutical 目标 2030 年销售 2.9 万亿韩元;该页仅点名 efpeglenatide 一个肥胖产品。",
+      "url": "https://view.asiae.co.kr/en/article/2025120508001774067",
+      "title": "Hanmi Group Unveils 2030 Blueprint",
+      "source_type": "trade_media",
+      "date": "2025-12-05",
+      "strength": "medium"
+     },
+     {
+      "claim": "Hanmi 成立全公司商业化专项组推进 GLP-1 肥胖药 efpeglenatide,先肥胖后糖尿病;该药于 2015 年授予 Sanofi,后被退回;III 期 CV 结局试验报告显示 3 点 MACE 风险降低。",
+      "url": "https://en.sedaily.com/finance/2026/04/17/hanmi-pharmaceutical-launches-commercialization-task-force",
+      "title": "Hanmi Pharmaceutical Launches Commercialization Task Force for Obesity Drug Efpeglenatide",
+      "source_type": "trade_media",
+      "date": "2026-04-17",
+      "strength": "medium"
+     },
+     {
+      "claim": "韩国 MFDS 于 2026-10-07 批准 Hanmi 的 epeglenatide(Epeoto)用于无糖尿病的成人慢性体重管理,是韩国首个自主研发的 GLP-1 肥胖药。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/10/07/2026100717200695484",
+      "title": "Hanmi Pharm's Epe wins domestic approval",
+      "source_type": "trade_media",
+      "date": "2026-10-07",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "拥有已获批的注射型 GLP-1(Epe)与处于 I 期的保肌资产(已外授),已具中后期资产,缺口可能在口服/下一代增强机制(未证实)。",
+    "evidence": [
+     {
+      "claim": "韩国 MFDS 于 2026-10-07 批准 Hanmi 的 epeglenatide(Epeoto)用于无糖尿病的成人慢性体重管理,是韩国首个自主研发的 GLP-1 肥胖药。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/10/07/2026100717200695484",
+      "title": "Hanmi Pharm's Epe wins domestic approval",
+      "source_type": "trade_media",
+      "date": "2026-10-07",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-08-24 Hanmi 将非增肌型 UCN2 类似物 HM17321(减脂保肌)许可给 Genentech:首付 1.9 亿美元,总额最高 23 亿美元;Genentech 获除韩国外全球权益,Hanmi 保留韩国权益并完成 I 期、获分成。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260826/hanmi-pharm-in-spotlight-as-koreas-1st-obesity-drug-nears-launch",
+      "title": "Hanmi Pharm in spotlight as Korea's 1st obesity drug nears launch",
+      "source_type": "trade_media",
+      "date": "2026-08-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "Hanmi 的肥胖交易均为授出(Sanofi 2015、Genentech 2026),未找到引进肥胖资产的证据。",
+    "evidence": [
+     {
+      "claim": "2026-08-24 Hanmi 将非增肌型 UCN2 类似物 HM17321(减脂保肌)许可给 Genentech:首付 1.9 亿美元,总额最高 23 亿美元;Genentech 获除韩国外全球权益,Hanmi 保留韩国权益并完成 I 期、获分成。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260826/hanmi-pharm-in-spotlight-as-koreas-1st-obesity-drug-nears-launch",
+      "title": "Hanmi Pharm in spotlight as Korea's 1st obesity drug nears launch",
+      "source_type": "trade_media",
+      "date": "2026-08-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "近期信号均指向自研资产商业化和向外授权,未发现 Hanmi 寻求引进肥胖资产的信号。",
+    "evidence": [
+     {
+      "claim": "Hanmi 成立全公司商业化专项组推进 GLP-1 肥胖药 efpeglenatide,先肥胖后糖尿病;该药于 2015 年授予 Sanofi,后被退回;III 期 CV 结局试验报告显示 3 点 MACE 风险降低。",
+      "url": "https://en.sedaily.com/finance/2026/04/17/hanmi-pharmaceutical-launches-commercialization-task-force",
+      "title": "Hanmi Pharmaceutical Launches Commercialization Task Force for Obesity Drug Efpeglenatide",
+      "source_type": "trade_media",
+      "date": "2026-04-17",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-08-24 Hanmi 将非增肌型 UCN2 类似物 HM17321(减脂保肌)许可给 Genentech:首付 1.9 亿美元,总额最高 23 亿美元;Genentech 获除韩国外全球权益,Hanmi 保留韩国权益并完成 I 期、获分成。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260826/hanmi-pharm-in-spotlight-as-koreas-1st-obesity-drug-nears-launch",
+      "title": "Hanmi Pharm in spotlight as Korea's 1st obesity drug nears launch",
+      "source_type": "trade_media",
+      "date": "2026-08-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "2025 年收入 1.55 万亿韩元(约 11 亿美元,按 1400 韩元/美元估算),营业利润 2578 亿韩元,可承担 5000 万至 3 亿美元量级首付。",
+    "evidence": [
+     {
+      "claim": "Hanmi 2025 年合并收入 1.5475 万亿韩元(+3.5%),营业利润 2578 亿韩元(+19.2%)。",
+      "url": "https://view.asiae.co.kr/en/article/2026020520144038162",
+      "title": "Hanmi Pharm Achieves Record-High Revenue and Operating Profit Last Year",
+      "source_type": "trade_media",
+      "date": "2026-02-05"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "韩国领先本土药企,2025 年收入创纪录,Epe 计划本土上市并组建商业化组织;海外覆盖有限。",
+    "evidence": [
+     {
+      "claim": "Hanmi 2025 年合并收入 1.5475 万亿韩元(+3.5%),营业利润 2578 亿韩元(+19.2%)。",
+      "url": "https://view.asiae.co.kr/en/article/2026020520144038162",
+      "title": "Hanmi Pharm Achieves Record-High Revenue and Operating Profit Last Year",
+      "source_type": "trade_media",
+      "date": "2026-02-05"
+     },
+     {
+      "claim": "Hanmi 计划 2026 年底前在韩国上市 Epe,并在平泽工厂生产。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261008/hanmi-pharms-obesity-treatment-eppe-wins-domestic-approval",
+      "title": "Hanmi Pharm's obesity treatment Eppe wins domestic approval",
+      "source_type": "trade_media",
+      "date": "2026-10-08"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研 GLP-1 Epe 刚获批并计划年底在韩国上市,与同类新资产直接竞争",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "韩国 MFDS 于 2026-10-07 批准 Hanmi 的 epeglenatide(Epeoto)用于无糖尿病的成人慢性体重管理,是韩国首个自主研发的 GLP-1 肥胖药。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/10/07/2026100717200695484",
+      "title": "Hanmi Pharm's Epe wins domestic approval",
+      "source_type": "trade_media",
+      "date": "2026-10-07",
+      "strength": "medium"
+     },
+     {
+      "claim": "Hanmi 计划 2026 年底前在韩国上市 Epe,并在平泽工厂生产。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261008/hanmi-pharms-obesity-treatment-eppe-wins-domestic-approval",
+      "title": "Hanmi Pharm's obesity treatment Eppe wins domestic approval",
+      "source_type": "trade_media",
+      "date": "2026-10-08"
+     },
+     {
+      "claim": "Hanmi 的 Epe 预计首月约 129,800 韩元,维持期较 Wegovy 便宜 17%、较 Mounjaro 便宜 19%(Hanmi 未正式披露定价)。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261016/koreas-1st-homegrown-obesity-drug-likely-to-intensify-price-competition",
+      "title": "Korea's 1st homegrown obesity drug likely to intensify price competition",
+      "source_type": "trade_media",
+      "date": "2026-10-16"
+     }
+    ]
+   },
+   {
+    "factor": "HM17321 全球(除韩国)权益已授予 Genentech,肥胖战略以授出为主",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2026-08-24 Hanmi 将非增肌型 UCN2 类似物 HM17321(减脂保肌)许可给 Genentech:首付 1.9 亿美元,总额最高 23 亿美元;Genentech 获除韩国外全球权益,Hanmi 保留韩国权益并完成 I 期、获分成。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260826/hanmi-pharm-in-spotlight-as-koreas-1st-obesity-drug-nears-launch",
+      "title": "Hanmi Pharm in spotlight as Korea's 1st obesity drug nears launch",
+      "source_type": "trade_media",
+      "date": "2026-08-26",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 1.1,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "HK inno.N",
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "ecnoglutide (XW003)",
+    "mechanism": "每周一次 cAMP 偏向 GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "licensed from Sciwind Biosciences (韩国独家权益)",
+    "url": "https://www.inno-n.com/eng/pr/news/view/2/952"
+   },
+   {
+    "asset": "AI 设计非增肌小分子(与 Atomatrix 合作)",
+    "mechanism": "新机制小分子(非增肌方向)",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "internal collaboration (Atomatrix)",
+    "url": "https://view.asiae.co.kr/en/article/2026042710080258489"
+   }
+  ],
+  "strategy_summary": "HK inno.N 已通过引进 Sciwind 的 ecnoglutide 取得韩国肥胖/糖尿病权益,并在韩国进行 III 期;同时与 Atomatrix 合作用 AI 找非增肌型新机制小分子,强调规避胃肠副作用和肌肉流失。公司以 K-CAB 的成功为蓝本,目标是做出韩国肥胖药大品种。",
+  "why_buy": [
+   "已有区域引进先例(Sciwind→韩国),愿意为肥胖引进外部权益",
+   "明确表达对胃肠耐受性和肌肉保留的需求",
+   "K-CAB 在韩国的商业化成功证明基层/专科渠道能力"
+  ],
+  "why_not": [
+   "已有一个在韩国 III 期的 GLP-1 类资产(ecnoglutide),新资产若同类则与之竞争",
+   "资金规模有限(2025 年营业利润约 1109 亿韩元),大额首付能力受限",
+   "其非增肌方向偏好意味着对同类 GLP-1 新资产兴趣可能较低"
+  ],
+  "need_tags": [
+   {
+    "tag": "gi_tolerability",
+    "evidence": [
+     {
+      "claim": "2026-04-27 HK inno.N 与 Atomatrix 签署联合研发协议,以 AI 设计新型非增肌小分子肥胖药,旨在避免 GLP-1 类药物的胃肠副作用与肌肉流失;金额未披露。",
+      "url": "https://view.asiae.co.kr/en/article/2026042710080258489",
+      "title": "HK inno.N and Atomatrix to Jointly Develop AI-Based Obesity Treatments",
+      "source_type": "trade_media",
+      "date": "2026-04-27",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "tag": "muscle_preservation",
+    "evidence": [
+     {
+      "claim": "2026-04-27 HK inno.N 与 Atomatrix 签署联合研发协议,以 AI 设计新型非增肌小分子肥胖药,旨在避免 GLP-1 类药物的胃肠副作用与肌肉流失;金额未披露。",
+      "url": "https://view.asiae.co.kr/en/article/2026042710080258489",
+      "title": "HK inno.N and Atomatrix to Jointly Develop AI-Based Obesity Treatments",
+      "source_type": "trade_media",
+      "date": "2026-04-27",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-10-06",
+    "signal": "公布 ecnoglutide 青少年 Ib 期结果,韩国 III 期进行中",
+    "strength": "weak",
+    "url": "https://view.asiae.co.kr/en/article/2026100608571037897"
+   },
+   {
+    "date": "2026-04-27",
+    "signal": "与 Atomatrix 签署肥胖新机制小分子联合研发",
+    "strength": "medium",
+    "url": "https://view.asiae.co.kr/en/article/2026042710080258489"
+   }
+  ],
+  "historical_deals": [
+   "2024-05 HK inno.N<-Sciwind ecnoglutide (韩国)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "韩国区域独家许可(首付+里程碑+分成),如资产机制优于或差异于 ecnoglutide 可作为组合",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖是明确投入方向:已引进 ecnoglutide 并推进 III 期,又启动新机制研发合作;未见近 12 个月明确的外部寻源声明。",
+    "evidence": [
+     {
+      "claim": "2024-05-02 HK inno.N 从 Sciwind 引进 ecnoglutide(XW003,每周一次 GLP-1 类似物)韩国独家开发和商业化权:含首付、里程碑与销售分成(金额未披露),CEO 目标韩国销售超 1000 亿韩元。",
+      "url": "https://www.inno-n.com/eng/pr/news/view/2/952",
+      "title": "HK inno.N press release on ecnoglutide licensing",
+      "source_type": "company_press_release",
+      "date": "2024-05-02",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026-04-27 HK inno.N 与 Atomatrix 签署联合研发协议,以 AI 设计新型非增肌小分子肥胖药,旨在避免 GLP-1 类药物的胃肠副作用与肌肉流失;金额未披露。",
+      "url": "https://view.asiae.co.kr/en/article/2026042710080258489",
+      "title": "HK inno.N and Atomatrix to Jointly Develop AI-Based Obesity Treatments",
+      "source_type": "trade_media",
+      "date": "2026-04-27",
+      "strength": "medium"
+     },
+     {
+      "claim": "Ecnoglutide 在韩国的肥胖与糖尿病 III 期试验进行中;2026-10-06 HK inno.N 公布其青少年(中国 Ib 期)20 周减重最高约 12.1%。",
+      "url": "https://view.asiae.co.kr/en/article/2026100608571037897",
+      "title": "Obesity Drug Introduced by HK inno.N Reduces Weight by Up to 12.1% in Obese Adolescents",
+      "source_type": "trade_media",
+      "date": "2026-10-06",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有一个 III 期 GLP-1 类资产(单一机制)加早期研发,存在明确缺口(如口服/非增肌机制)。",
+    "evidence": [
+     {
+      "claim": "2024-05-02 报道:HK inno.N 将同时推进 ecnoglutide 的 2 型糖尿病与肥胖 III 期,并借鉴把 K-CAB 做成重磅药的经验。",
+      "url": "https://view.asiae.co.kr/en/article/2024050210053120051",
+      "title": "HK Innoen also enters obesity treatment market",
+      "source_type": "trade_media",
+      "date": "2024-05-02"
+     },
+     {
+      "claim": "2026-04-27 HK inno.N 与 Atomatrix 签署联合研发协议,以 AI 设计新型非增肌小分子肥胖药,旨在避免 GLP-1 类药物的胃肠副作用与肌肉流失;金额未披露。",
+      "url": "https://view.asiae.co.kr/en/article/2026042710080258489",
+      "title": "HK inno.N and Atomatrix to Jointly Develop AI-Based Obesity Treatments",
+      "source_type": "trade_media",
+      "date": "2026-04-27",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近 3 年有 1 笔肥胖引进(2024-05 Sciwind ecnoglutide 韩国权益)。",
+    "evidence": [
+     {
+      "claim": "2024-05-02 HK inno.N 从 Sciwind 引进 ecnoglutide(XW003,每周一次 GLP-1 类似物)韩国独家开发和商业化权:含首付、里程碑与销售分成(金额未披露),CEO 目标韩国销售超 1000 亿韩元。",
+      "url": "https://www.inno-n.com/eng/pr/news/view/2/952",
+      "title": "HK inno.N press release on ecnoglutide licensing",
+      "source_type": "company_press_release",
+      "date": "2024-05-02",
+      "strength": "strong"
+     },
+     {
+      "claim": "BioWorld 标题报道 Sciwind 将 GLP-1 药物的韩国权益出售给 HK inno.N(正文未能读取)。",
+      "url": "https://www.bioworld.com/articles/708363-chinas-sciwind-sells-s-korea-rights-of-glp-1-drug-to-hk-innon",
+      "title": "China's Sciwind sells S. Korea rights of GLP-1 drug to HK inno.N",
+      "source_type": "trade_media",
+      "date": "2024-05",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等强度信号(2026-04 Atomatrix 新机制合作);ecnoglutide 临床数据属弱信号。",
+    "evidence": [
+     {
+      "claim": "2026-04-27 HK inno.N 与 Atomatrix 签署联合研发协议,以 AI 设计新型非增肌小分子肥胖药,旨在避免 GLP-1 类药物的胃肠副作用与肌肉流失;金额未披露。",
+      "url": "https://view.asiae.co.kr/en/article/2026042710080258489",
+      "title": "HK inno.N and Atomatrix to Jointly Develop AI-Based Obesity Treatments",
+      "source_type": "trade_media",
+      "date": "2026-04-27",
+      "strength": "medium"
+     },
+     {
+      "claim": "Ecnoglutide 在韩国的肥胖与糖尿病 III 期试验进行中;2026-10-06 HK inno.N 公布其青少年(中国 Ib 期)20 周减重最高约 12.1%。",
+      "url": "https://view.asiae.co.kr/en/article/2026100608571037897",
+      "title": "Obesity Drug Introduced by HK inno.N Reduces Weight by Up to 12.1% in Obese Adolescents",
+      "source_type": "trade_media",
+      "date": "2026-10-06",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 2,
+    "rationale": "2025 年销售约 7.6 亿美元(按 1400 韩元/美元估算)、营业利润约 1109 亿韩元,首付能力偏向 5000 万美元以下、里程碑为主。",
+    "evidence": [
+     {
+      "claim": "HK inno.N 2025 年合并销售额约 1.0632 万亿韩元(+18.5%),营业利润约 1109 亿韩元(+25.7%),首次突破 1 万亿韩元;K-CAB(tegoprazan)为核心产品。",
+      "url": "https://view.asiae.co.kr/en/article/2026021206535242539",
+      "title": "HK inno.N 2025 results",
+      "source_type": "trade_media",
+      "date": "2026-02-12"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "韩国本土区域领先企业,K-CAB 是韩国重磅产品,首次实现年销售超 1 万亿韩元。",
+    "evidence": [
+     {
+      "claim": "HK inno.N 2025 年合并销售额约 1.0632 万亿韩元(+18.5%),营业利润约 1109 亿韩元(+25.7%),首次突破 1 万亿韩元;K-CAB(tegoprazan)为核心产品。",
+      "url": "https://view.asiae.co.kr/en/article/2026021206535242539",
+      "title": "HK inno.N 2025 results",
+      "source_type": "trade_media",
+      "date": "2026-02-12"
+     },
+     {
+      "claim": "2024-05-02 报道:HK inno.N 将同时推进 ecnoglutide 的 2 型糖尿病与肥胖 III 期,并借鉴把 K-CAB 做成重磅药的经验。",
+      "url": "https://view.asiae.co.kr/en/article/2024050210053120051",
+      "title": "HK Innoen also enters obesity treatment market",
+      "source_type": "trade_media",
+      "date": "2024-05-02"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "已有 III 期 GLP-1 类资产 ecnoglutide(韩国),同类引进存在竞争",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2024-05-02 HK inno.N 从 Sciwind 引进 ecnoglutide(XW003,每周一次 GLP-1 类似物)韩国独家开发和商业化权:含首付、里程碑与销售分成(金额未披露),CEO 目标韩国销售超 1000 亿韩元。",
+      "url": "https://www.inno-n.com/eng/pr/news/view/2/952",
+      "title": "HK inno.N press release on ecnoglutide licensing",
+      "source_type": "company_press_release",
+      "date": "2024-05-02",
+      "strength": "strong"
+     },
+     {
+      "claim": "Ecnoglutide 在韩国的肥胖与糖尿病 III 期试验进行中;2026-10-06 HK inno.N 公布其青少年(中国 Ib 期)20 周减重最高约 12.1%。",
+      "url": "https://view.asiae.co.kr/en/article/2026100608571037897",
+      "title": "Obesity Drug Introduced by HK inno.N Reduces Weight by Up to 12.1% in Obese Adolescents",
+      "source_type": "trade_media",
+      "date": "2026-10-06",
+      "strength": "weak"
+     }
+    ]
+   },
+   {
+    "factor": "资金体量有限,难以承担高额首付",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "HK inno.N 2025 年合并销售额约 1.0632 万亿韩元(+18.5%),营业利润约 1109 亿韩元(+25.7%),首次突破 1 万亿韩元;K-CAB(tegoprazan)为核心产品。",
+      "url": "https://view.asiae.co.kr/en/article/2026021206535242539",
+      "title": "HK inno.N 2025 results",
+      "source_type": "trade_media",
+      "date": "2026-02-12"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 0.76,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Sun Pharma",
+  "country": "IN",
+  "type": "regional_pharma",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "semaglutide 仿制 (Noveltreat/Sematrinity)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (仿制药,印度专利到期后)",
+    "url": "https://www.businesstoday.in/india/story/sun-pharma-gets-dcgi-nod-for-generic-semaglutide-plans-india-launch-post-patent-expiry-512669-2026-01-23"
+   },
+   {
+    "asset": "GL0034 (utreglutide)",
+    "mechanism": "GLP-1 受体激动剂(长效)",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://www.marketscreener.com/news/sun-pharmaceutical-industries-limited-presents-data-from-phase-1b-2a-study-of-gl0034-at-the-american-ce7d5ed3d880f427"
+   }
+  ],
+  "strategy_summary": "Sun Pharma 一方面以仿制司美格鲁肽(Noveltreat/Sematrinity)在印度专利到期首日抢占市场、并在巴西获批 Seemasun,另一方面自研 GL0034(utreglutide)处于 Ib/IIa 期。这表明其已投入肥胖品类,但主要路径是仿制+自研,未见公开寻求外部新药的表态。",
+  "why_buy": [
+   "印度市场份额第一梯队(8.4%),已搭建肥胖销售队伍,具备印度独家许可的商业化基础",
+   "已展示对肥胖品类的承诺(仿制 sema+自研 GL0034),可为新资产提供差异化组合",
+   "财务实力较强(FY26 收入 5822 亿卢比)"
+  ],
+  "why_not": [
+   "自研 GL0034 与仿制司美格鲁肽已构成内部竞品,可能降低引进新资产的紧迫性",
+   "印度仿制司美格鲁肽价格战压缩品类利润,新药高价定位的可及性受限",
+   "未发现公开的肥胖资产引进需求或交易先例"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-01-23",
+    "signal": "获 DCGI 批准肥胖适应症仿制司美格鲁肽(Noveltreat)",
+    "strength": "medium",
+    "url": "https://www.businesstoday.in/india/story/sun-pharma-gets-dcgi-nod-for-generic-semaglutide-plans-india-launch-post-patent-expiry-512669-2026-01-23"
+   },
+   {
+    "date": "2026-02-01",
+    "signal": "宣布专利到期首日上市并新增销售团队",
+    "strength": "medium",
+    "url": "https://news.bloomberglaw.com/pharma-and-life-sciences/sun-pharma-to-launch-generic-ozempic-on-day-1-of-expiry"
+   },
+   {
+    "date": "2026-07-29",
+    "signal": "巴西 Anvisa 批准 Sun Pharma 的 Seemasun",
+    "strength": "medium",
+    "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "印度(及可能的新兴市场)区域独家许可,以首付+里程碑+销售分成;可组合在 Noveltreat 之外",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "已为肥胖投入实质资源(仿制 Noveltreat 上市、新增销售队伍、自研 GL0034),但未明确为优先增长领域或公开寻求外部资产。",
+    "evidence": [
+     {
+      "claim": "2026-01-23 Sun Pharma 获 DCGI 批准生产和销售仿制司美格鲁肽(肥胖适应症,品牌 Noveltreat;2025-12 已获糖尿病适应症 Sematrinity),在印度专利到期后上市。",
+      "url": "https://www.businesstoday.in/india/story/sun-pharma-gets-dcgi-nod-for-generic-semaglutide-plans-india-launch-post-patent-expiry-512669-2026-01-23",
+      "title": "Sun Pharma gets DCGI nod for generic semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-01-23",
+      "strength": "medium"
+     },
+     {
+      "claim": "Sun Pharma MD 表示将在印度专利到期第一天上市 Noveltreat(体重管理)与 Sematrinity(糖尿病),并将新增销售团队。",
+      "url": "https://news.bloomberglaw.com/pharma-and-life-sciences/sun-pharma-to-launch-generic-ozempic-on-day-1-of-expiry",
+      "title": "Sun Pharma to Launch Generic Ozempic on 'Day 1' of Expiry",
+      "source_type": "trade_media",
+      "date": "2026-02-01",
+      "strength": "medium"
+     },
+     {
+      "claim": "Sun Pharma 自研 GL0034(utreglutide)Ib/IIa 期数据:14 周平均减重约 8%(安慰剂 2.1%),肝脂肪下降 28.6%;后续试验计划中。",
+      "url": "https://www.marketscreener.com/news/sun-pharmaceutical-industries-limited-presents-data-from-phase-1b-2a-study-of-gl0034-at-the-american-ce7d5ed3d880f427",
+      "title": "Sun Pharma presents data from Phase 1b/2a study of GL0034 at AHA",
+      "source_type": "company_press_release",
+      "date": "2025-11-12",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "有仿制司美格鲁肽和 Ib/IIa 期自研资产,缺口可能在差异化/新机制或口服,但自研 GL0034 已覆盖部分空间。",
+    "evidence": [
+     {
+      "claim": "Sun Pharma 自研 GL0034(utreglutide)Ib/IIa 期数据:14 周平均减重约 8%(安慰剂 2.1%),肝脂肪下降 28.6%;后续试验计划中。",
+      "url": "https://www.marketscreener.com/news/sun-pharmaceutical-industries-limited-presents-data-from-phase-1b-2a-study-of-gl0034-at-the-american-ce7d5ed3d880f427",
+      "title": "Sun Pharma presents data from Phase 1b/2a study of GL0034 at AHA",
+      "source_type": "company_press_release",
+      "date": "2025-11-12",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-01-23 Sun Pharma 获 DCGI 批准生产和销售仿制司美格鲁肽(肥胖适应症,品牌 Noveltreat;2025-12 已获糖尿病适应症 Sematrinity),在印度专利到期后上市。",
+      "url": "https://www.businesstoday.in/india/story/sun-pharma-gets-dcgi-nod-for-generic-semaglutide-plans-india-launch-post-patent-expiry-512669-2026-01-23",
+      "title": "Sun Pharma gets DCGI nod for generic semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-01-23",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到 Sun Pharma 近年肥胖/代谢引进交易的可核实证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 4,
+    "rationale": "近 12 个月有多个中等信号(印度获批与首日上市、新增销售队伍、巴西获批),按量表为 4;但这些信号针对仿制药承诺,并非寻求新药引进,需谨慎解读。",
+    "evidence": [
+     {
+      "claim": "2026-01-23 Sun Pharma 获 DCGI 批准生产和销售仿制司美格鲁肽(肥胖适应症,品牌 Noveltreat;2025-12 已获糖尿病适应症 Sematrinity),在印度专利到期后上市。",
+      "url": "https://www.businesstoday.in/india/story/sun-pharma-gets-dcgi-nod-for-generic-semaglutide-plans-india-launch-post-patent-expiry-512669-2026-01-23",
+      "title": "Sun Pharma gets DCGI nod for generic semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-01-23",
+      "strength": "medium"
+     },
+     {
+      "claim": "Sun Pharma MD 表示将在印度专利到期第一天上市 Noveltreat(体重管理)与 Sematrinity(糖尿病),并将新增销售团队。",
+      "url": "https://news.bloomberglaw.com/pharma-and-life-sciences/sun-pharma-to-launch-generic-ozempic-on-day-1-of-expiry",
+      "title": "Sun Pharma to Launch Generic Ozempic on 'Day 1' of Expiry",
+      "source_type": "trade_media",
+      "date": "2026-02-01",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-07 巴西 Anvisa 批准五款司美格鲁肽产品,其中包括 Sun Pharma 的 Seemasun。",
+      "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/",
+      "title": "Hypera lança Semavy e passa a atuar no mercado de GLP-1",
+      "source_type": "trade_media",
+      "date": "2026-07-29",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "FY26 收入 5822 亿卢比(约 66 亿美元,按 88 卢比/美元估算),净利润 1148 亿卢比(约 13 亿美元),可承担 3 亿至 10 亿美元量级首付。",
+    "evidence": [
+     {
+      "claim": "Sun Pharma FY26 收入 5822 亿卢比(+11.9%);印度制剂市场份额由 8.1% 升至 8.4%;全球创新药销售 14.2 亿美元。",
+      "url": "https://www.indianpharmapost.com/news/lite/sun-pharma-reports-fy26-revenue-of-rs-58220-crore-net-profit-at-rs-11479-crore-20314",
+      "title": "Sun Pharma reports FY26 revenue of Rs. 58,220 crore",
+      "source_type": "trade_media",
+      "date": "2026-05-22"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 4,
+    "rationale": "印度处方药市场份额 8.4%,同时有美国专科/全球创新药销售(14.2 亿美元)及巴西市场准入,属两大区域较强。",
+    "evidence": [
+     {
+      "claim": "Sun Pharma FY26 收入 5822 亿卢比(+11.9%);印度制剂市场份额由 8.1% 升至 8.4%;全球创新药销售 14.2 亿美元。",
+      "url": "https://www.indianpharmapost.com/news/lite/sun-pharma-reports-fy26-revenue-of-rs-58220-crore-net-profit-at-rs-11479-crore-20314",
+      "title": "Sun Pharma reports FY26 revenue of Rs. 58,220 crore",
+      "source_type": "trade_media",
+      "date": "2026-05-22"
+     },
+     {
+      "claim": "2026-07 巴西 Anvisa 批准五款司美格鲁肽产品,其中包括 Sun Pharma 的 Seemasun。",
+      "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/",
+      "title": "Hypera lança Semavy e passa a atuar no mercado de GLP-1",
+      "source_type": "trade_media",
+      "date": "2026-07-29",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研 GL0034 及仿制司美格鲁肽已构成内部竞品",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Sun Pharma 自研 GL0034(utreglutide)Ib/IIa 期数据:14 周平均减重约 8%(安慰剂 2.1%),肝脂肪下降 28.6%;后续试验计划中。",
+      "url": "https://www.marketscreener.com/news/sun-pharmaceutical-industries-limited-presents-data-from-phase-1b-2a-study-of-gl0034-at-the-american-ce7d5ed3d880f427",
+      "title": "Sun Pharma presents data from Phase 1b/2a study of GL0034 at AHA",
+      "source_type": "company_press_release",
+      "date": "2025-11-12",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-01-23 Sun Pharma 获 DCGI 批准生产和销售仿制司美格鲁肽(肥胖适应症,品牌 Noveltreat;2025-12 已获糖尿病适应症 Sematrinity),在印度专利到期后上市。",
+      "url": "https://www.businesstoday.in/india/story/sun-pharma-gets-dcgi-nod-for-generic-semaglutide-plans-india-launch-post-patent-expiry-512669-2026-01-23",
+      "title": "Sun Pharma gets DCGI nod for generic semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-01-23",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "印度仿制司美格鲁肽价格战,差异化新药定价空间受限",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2026-03-19 报道:Sun Pharma 预计与 Dr Reddy's 等最先进入印度仿制司美格鲁肽市场,自有一体化生产和营销。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships as India's semaglutide market opens",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 6.6,
+  "revenue_year": 2026,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。（Sun Pharma 另有自研早期资产 GL0034，但其公开意向信号均为仿制药上市。）"
+ },
+ {
+  "company": "Dr. Reddy's",
+  "country": "IN",
+  "type": "generics",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "semaglutide 仿制 (Obeda)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (仿制药)",
+    "url": "https://www.indianpharmapost.com/news/lite/dr-reddys-laboratories-launches-indias-first-dcgi-approved-semaglutide-injection-obeda-for-type-2-diabetes-19429"
+   },
+   {
+    "asset": "semaglutide 口服片剂仿制",
+    "mechanism": "GLP-1 受体激动剂(口服)",
+    "modality": "oral small molecule",
+    "phase": "filed",
+    "origin": "internal (仿制药,CDSCO 审批中/已获上市许可)",
+    "url": "https://www.nasdaq.com/articles/dr-reddys-laboratories-q4-earnings-call-highlights"
+   }
+  ],
+  "strategy_summary": "Dr. Reddy's 把仿制司美格鲁肽作为未来增长支柱:印度 Obeda 首日上市、加拿大 2026-05 上市,计划覆盖 87 个国家,并投入肥胖卓越中心和患者管理。其路径是仿制/生物类似药+服务生态,管理层仅提到评估'增值型外延机会',未见新药引进表态。",
+  "why_buy": [
+   "把 GLP-1 作为核心增长点,愿意投入医生教育和患者管理,可为新药提供印度/新兴市场商业化平台",
+   "多国准入网络(印度、加拿大、巴西、新兴市场)",
+   "需要延续 lenalidomide 之后的增长引擎"
+  ],
+  "why_not": [
+   "战略核心是仿制成本领先(87 国司美格鲁肽),对高价新药授权的兴趣尚无证据",
+   "FY26 利润下降 24%、北美收入下降 22%,财务压力使其对大额首付谨慎",
+   "仿制 semaglutide 已在多个国家占据产能与销售团队,可能与新药争夺资源"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's 计划在印度以'超越药片'模式推广司美格鲁肽:建立肥胖卓越中心、患者管理项目,并开发多个 GLP-1 资产和药械组合;印度已获批、首日上市。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/dr-reddys-plans-beyond-the-pill-strategy-for-semaglutide-517068-2026-02-19",
+      "title": "Dr Reddy's plans 'beyond-the-pill' strategy for Semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-02-19",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-05-16",
+    "signal": "加拿大上市仿制司美格鲁肽",
+    "strength": "medium",
+    "url": "https://www.business-standard.com/companies/news/dr-reddy-s-laboratories-launches-generic-semaglutide-injection-in-canada-126051600317_1.html"
+   },
+   {
+    "date": "2026-03-21",
+    "signal": "印度上市 Obeda",
+    "strength": "medium",
+    "url": "https://www.indianpharmapost.com/news/lite/dr-reddys-laboratories-launches-indias-first-dcgi-approved-semaglutide-injection-obeda-for-type-2-diabetes-19429"
+   },
+   {
+    "date": "2026-05-14",
+    "signal": "管理层称将评估增值型外延机会(无具体交易)",
+    "strength": "weak",
+    "url": "https://www.nasdaq.com/articles/dr-reddys-laboratories-q4-earnings-call-highlights"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "印度及新兴市场(可含巴西/拉美)区域独家许可;若新资产与司美格鲁肽服务生态互补可考虑组合",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "GLP-1/肥胖是明确的增长重点并有实质投入(肥胖卓越中心、87 国计划),但战略聚焦仿制,未表态寻求新药资产。",
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's CEO 称将在 2026 年于 87 个国家推出仿制司美格鲁肽,核心市场为加拿大、巴西和印度。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/dr-reddys-plans-to-launch-generic-semaglutide-in-87-countries",
+      "title": "Dr Reddy's Plans to Launch Generic Semaglutide in 87 Countries",
+      "source_type": "trade_media",
+      "date": "2025-07-23",
+      "strength": "medium"
+     },
+     {
+      "claim": "Dr. Reddy's 计划在印度以'超越药片'模式推广司美格鲁肽:建立肥胖卓越中心、患者管理项目,并开发多个 GLP-1 资产和药械组合;印度已获批、首日上市。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/dr-reddys-plans-beyond-the-pill-strategy-for-semaglutide-517068-2026-02-19",
+      "title": "Dr Reddy's plans 'beyond-the-pill' strategy for Semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-02-19",
+      "strength": "medium"
+     },
+     {
+      "claim": "Q4 FY26 电话会:半导体量预期 2026 年底 600-700 万支,巴西延迟可能使 1200 万支目标推迟至 FY2028 初;管理层仅称将'评估增值型外延机会',未点名交易。",
+      "url": "https://www.nasdaq.com/articles/dr-reddys-laboratories-q4-earnings-call-highlights",
+      "title": "Dr Reddy's Laboratories Q4 earnings call highlights",
+      "source_type": "trade_media",
+      "date": "2026-05-14",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "在已查证来源中未见任何临床阶段新型肥胖资产,管线以仿制司美格鲁肽为主,而公司有明确的肥胖战略意图;未核实是否有未披露的内部项目。",
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's 计划在印度以'超越药片'模式推广司美格鲁肽:建立肥胖卓越中心、患者管理项目,并开发多个 GLP-1 资产和药械组合;印度已获批、首日上市。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/dr-reddys-plans-beyond-the-pill-strategy-for-semaglutide-517068-2026-02-19",
+      "title": "Dr Reddy's plans 'beyond-the-pill' strategy for Semaglutide",
+      "source_type": "trade_media",
+      "date": "2026-02-19",
+      "strength": "medium"
+     },
+     {
+      "claim": "Dr. Reddy's FY26 合并收入 3359.3 亿卢比(+3.2%),净利润下降 24% 至 428.5 亿卢比;印度收入全年+16%,北美收入下降 22%;印度已推出 Obeda 并获口服司美格鲁肽批准。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/after-lenalidomide-dr-reddys-turns-to-obesity-drugs-biosimilars-and-consumer-health-531160-2026-05-12",
+      "title": "After lenalidomide, Dr Reddy's turns to obesity drugs, biosimilars and consumer health",
+      "source_type": "trade_media",
+      "date": "2026-05-12"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到 Dr. Reddy's 近 3 年的肥胖/代谢引进交易(Immutep 合作属其他领域)。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 4,
+    "rationale": "近 12 个月有多个中等信号(印度、加拿大上市与 87 国计划),按量表为 4;但均为仿制药承诺,尚无寻求新药引进的明确信号。",
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's 于 2026-03-21 在印度推出仿制司美格鲁肽 Obeda(糖尿病),月价 4200 卢比,III 期头对头研究显示非劣效;计划转向 GLP-1 API 与制剂的自有生产。",
+      "url": "https://www.indianpharmapost.com/news/lite/dr-reddys-laboratories-launches-indias-first-dcgi-approved-semaglutide-injection-obeda-for-type-2-diabetes-19429",
+      "title": "Dr. Reddy's launches India's first DCGI-approved semaglutide injection 'Obeda'",
+      "source_type": "trade_media",
+      "date": "2026-03-21",
+      "strength": "medium"
+     },
+     {
+      "claim": "Dr. Reddy's 于 2026-05-16 在加拿大推出仿制司美格鲁肽(糖尿病),Health Canada 于 2026-04-28 批准。",
+      "url": "https://www.business-standard.com/companies/news/dr-reddy-s-laboratories-launches-generic-semaglutide-injection-in-canada-126051600317_1.html",
+      "title": "Dr Reddy's launches generic semaglutide injection in Canada",
+      "source_type": "trade_media",
+      "date": "2026-05-16",
+      "strength": "medium"
+     },
+     {
+      "claim": "Dr. Reddy's CEO 称将在 2026 年于 87 个国家推出仿制司美格鲁肽,核心市场为加拿大、巴西和印度。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/dr-reddys-plans-to-launch-generic-semaglutide-in-87-countries",
+      "title": "Dr Reddy's Plans to Launch Generic Semaglutide in 87 Countries",
+      "source_type": "trade_media",
+      "date": "2025-07-23",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "FY26 收入 3359 亿卢比(约 38 亿美元,按 88 卢比/美元估算),净利润 428.5 亿卢比(约 4.9 亿美元,同比下降 24%),可承担 3 亿美元量级首付,更大额度受限。",
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's FY26 合并收入 3359.3 亿卢比(+3.2%),净利润下降 24% 至 428.5 亿卢比;印度收入全年+16%,北美收入下降 22%;印度已推出 Obeda 并获口服司美格鲁肽批准。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/after-lenalidomide-dr-reddys-turns-to-obesity-drugs-biosimilars-and-consumer-health-531160-2026-05-12",
+      "title": "After lenalidomide, Dr Reddy's turns to obesity drugs, biosimilars and consumer health",
+      "source_type": "trade_media",
+      "date": "2026-05-12"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 4,
+    "rationale": "印度(FY26 收入+16%)与北美(收入约 1137 亿卢比)两大市场,加上欧洲和新兴市场,具备跨区域处方药渠道。",
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's FY26 合并收入 3359.3 亿卢比(+3.2%),净利润下降 24% 至 428.5 亿卢比;印度收入全年+16%,北美收入下降 22%;印度已推出 Obeda 并获口服司美格鲁肽批准。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/after-lenalidomide-dr-reddys-turns-to-obesity-drugs-biosimilars-and-consumer-health-531160-2026-05-12",
+      "title": "After lenalidomide, Dr Reddy's turns to obesity drugs, biosimilars and consumer health",
+      "source_type": "trade_media",
+      "date": "2026-05-12"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "以仿制成本领先为核心路径,对新药高价授权需求未经证实",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's CEO 称将在 2026 年于 87 个国家推出仿制司美格鲁肽,核心市场为加拿大、巴西和印度。",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/dr-reddys-plans-to-launch-generic-semaglutide-in-87-countries",
+      "title": "Dr Reddy's Plans to Launch Generic Semaglutide in 87 Countries",
+      "source_type": "trade_media",
+      "date": "2025-07-23",
+      "strength": "medium"
+     },
+     {
+      "claim": "Q4 FY26 电话会:半导体量预期 2026 年底 600-700 万支,巴西延迟可能使 1200 万支目标推迟至 FY2028 初;管理层仅称将'评估增值型外延机会',未点名交易。",
+      "url": "https://www.nasdaq.com/articles/dr-reddys-laboratories-q4-earnings-call-highlights",
+      "title": "Dr Reddy's Laboratories Q4 earnings call highlights",
+      "source_type": "trade_media",
+      "date": "2026-05-14",
+      "strength": "weak"
+     }
+    ]
+   },
+   {
+    "factor": "利润下降 24%、北美收入下降 22%,资金与资源压力",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Dr. Reddy's FY26 合并收入 3359.3 亿卢比(+3.2%),净利润下降 24% 至 428.5 亿卢比;印度收入全年+16%,北美收入下降 22%;印度已推出 Obeda 并获口服司美格鲁肽批准。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/after-lenalidomide-dr-reddys-turns-to-obesity-drugs-biosimilars-and-consumer-health-531160-2026-05-12",
+      "title": "After lenalidomide, Dr Reddy's turns to obesity drugs, biosimilars and consumer health",
+      "source_type": "trade_media",
+      "date": "2026-05-12"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 3.8,
+  "revenue_year": 2026,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Astellas",
+  "country": "JP",
+  "type": "big_pharma",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Astellas 2026-05 发布的五年战略聚焦肿瘤、眼科、泌尿、免疫和女性健康,公告中没有肥胖/代谢内容。未找到其肥胖管线或引进计划。",
+  "why_buy": [
+   "日本大型药企,战略计划提到将开展有针对性的 BD"
+  ],
+  "why_not": [
+   "五年战略的重点领域不含肥胖/代谢",
+   "未找到肥胖相关管线或交易证据"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "当前不建议作为优先对象;仅在其表态扩展领域后重新评估",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "CSP2026 点名的重点领域不含肥胖/代谢,未见相关兴趣表述。",
+    "evidence": [
+     {
+      "claim": "Astellas 2026-05-26 发布 CSP2026(FY2026-2030):重点领域为肿瘤、眼科、泌尿、免疫、女性健康,新靶点/先进模式;新闻稿未提及肥胖/代谢;称将开展有针对性的战略性业务拓展。",
+      "url": "https://newsroom.astellas.com/2026-05-26-astellas-announces-five-year-corporate-strategic-plan-to-deliver-greater-value-faster-for-patients-and-position-itself-as-a-sustainable-growth-company",
+      "title": "Astellas announces five-year corporate strategic plan",
+      "source_type": "company_press_release",
+      "date": "2026-05-26",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到 Astellas 对肥胖资产的任何信号。",
+    "evidence": [
+     {
+      "claim": "Astellas 2026-05-26 发布 CSP2026(FY2026-2030):重点领域为肿瘤、眼科、泌尿、免疫、女性健康,新靶点/先进模式;新闻稿未提及肥胖/代谢;称将开展有针对性的战略性业务拓展。",
+      "url": "https://newsroom.astellas.com/2026-05-26-astellas-announces-five-year-corporate-strategic-plan-to-deliver-greater-value-faster-for-patients-and-position-itself-as-a-sustainable-growth-company",
+      "title": "Astellas announces five-year corporate strategic plan",
+      "source_type": "company_press_release",
+      "date": "2026-05-26",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "战略重点领域不含肥胖/代谢",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Astellas 2026-05-26 发布 CSP2026(FY2026-2030):重点领域为肿瘤、眼科、泌尿、免疫、女性健康,新靶点/先进模式;新闻稿未提及肥胖/代谢;称将开展有针对性的战略性业务拓展。",
+      "url": "https://newsroom.astellas.com/2026-05-26-astellas-announces-five-year-corporate-strategic-plan-to-deliver-greater-value-faster-for-patients-and-position-itself-as-a-sustainable-growth-company",
+      "title": "Astellas announces five-year corporate strategic plan",
+      "source_type": "company_press_release",
+      "date": "2026-05-26",
+      "strength": "weak"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Otsuka",
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Otsuka 是积极的外部资产引进方(FY2025 引进五项资产并收购 Araris),但重点领域为精神/神经、肿瘤、自免与罕见病;已读取的报告文本中未出现肥胖/代谢(报告后段未读取,可能有遗漏)。",
+  "why_buy": [
+   "积极引进外部资产(FY2025 五项引进),财务规模大",
+   "日本营养保健品与药品渠道较强(收入 2.47 万亿日元)"
+  ],
+  "why_not": [
+   "已披露的重点领域不含肥胖/代谢",
+   "引进的资产均为非代谢领域"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "当前无证据支持;如其拓展领域可考虑日本区域许可",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "已披露的制药重点领域为精神/神经、肿瘤、自免/罕见病,未见肥胖兴趣。",
+    "evidence": [
+     {
+      "claim": "Otsuka 第四期中期计划:制药重点为精神/神经、肿瘤、自身免疫与罕见病;FY2025 引进 4D-150、CAN10、HBM7020、casdatifan、risovalisib 并收购 Araris;FY2025 收入 2.4689 万亿日元(+6.0%)。可见文本未出现肥胖/代谢。",
+      "url": "https://www.otsuka.com/en/ir/library/pdf/annual/2026/04.pdf",
+      "title": "Otsuka Integrated/Annual Report 2026",
+      "source_type": "company_filing",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 3,
+    "rationale": "FY2025 引进五项资产并收购 Araris,属活跃引进方,但均非代谢领域。",
+    "evidence": [
+     {
+      "claim": "Otsuka 第四期中期计划:制药重点为精神/神经、肿瘤、自身免疫与罕见病;FY2025 引进 4D-150、CAN10、HBM7020、casdatifan、risovalisib 并收购 Araris;FY2025 收入 2.4689 万亿日元(+6.0%)。可见文本未出现肥胖/代谢。",
+      "url": "https://www.otsuka.com/en/ir/library/pdf/annual/2026/04.pdf",
+      "title": "Otsuka Integrated/Annual Report 2026",
+      "source_type": "company_filing",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到 Otsuka 对肥胖的信号;公司称将继续引进能与现有业务协同的外部资产(非肥胖)。",
+    "evidence": [
+     {
+      "claim": "Otsuka 第四期中期计划:制药重点为精神/神经、肿瘤、自身免疫与罕见病;FY2025 引进 4D-150、CAN10、HBM7020、casdatifan、risovalisib 并收购 Araris;FY2025 收入 2.4689 万亿日元(+6.0%)。可见文本未出现肥胖/代谢。",
+      "url": "https://www.otsuka.com/en/ir/library/pdf/annual/2026/04.pdf",
+      "title": "Otsuka Integrated/Annual Report 2026",
+      "source_type": "company_filing",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "重点领域不含肥胖/代谢",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Otsuka 第四期中期计划:制药重点为精神/神经、肿瘤、自身免疫与罕见病;FY2025 引进 4D-150、CAN10、HBM7020、casdatifan、risovalisib 并收购 Araris;FY2025 收入 2.4689 万亿日元(+6.0%)。可见文本未出现肥胖/代谢。",
+      "url": "https://www.otsuka.com/en/ir/library/pdf/annual/2026/04.pdf",
+      "title": "Otsuka Integrated/Annual Report 2026",
+      "source_type": "company_filing",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 16.5,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Sumitomo Pharma",
+  "country": "JP",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Sumitomo Pharma 的 Boost 2028 聚焦血液肿瘤、CNS、再生医学和感染病;在日本与 Novo Nordisk 就 Ozempic/Wegovy 有推广合作,但没有自有肥胖战略。公司称将围绕日本引进机会进行战略投资。",
+  "why_buy": [
+   "在日本已有 Ozempic/Wegovy 推广经验,具备日本基层代谢渠道",
+   "计划做以日本为主的引进型战略投资"
+  ],
+  "why_not": [
+   "推广 Wegovy/Ozempic 意味着与 Novo 的关系可能与新资产冲突",
+   "肥胖/代谢不在其战略重点中",
+   "规模较小,财务能力有限"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-03-02",
+    "signal": "Boost 2028 提出日本引进导向的战略投资(未指向肥胖)",
+    "strength": "weak",
+    "url": "https://d145j8vag8dpyh.cloudfront.net/news/assets/pdf/eir20260302.pdf"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "日本区域许可/联合推广(须评估与 Novo 推广协议的冲突)",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "战略重点不含代谢/肥胖,仅有对 Novo 产品的推广合作。",
+    "evidence": [
+     {
+      "claim": "Sumitomo Pharma 'Boost 2028'(FY2026-2028):聚焦血液肿瘤、CNS、再生医学、感染病及 ORGOVYX/GEMTESA;页面提到其在日本与 Novo Nordisk 就 Ozempic/Wegovy 有推广合作,但无自有代谢/肥胖战略;计划围绕日本引进机会进行战略投资。",
+      "url": "https://d145j8vag8dpyh.cloudfront.net/news/assets/pdf/eir20260302.pdf",
+      "title": "Sumitomo Pharma Boost 2028 presentation",
+      "source_type": "company_filing",
+      "date": "2026-03-02",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号:计划日本引进导向的战略投资,未指向肥胖。",
+    "evidence": [
+     {
+      "claim": "Sumitomo Pharma 'Boost 2028'(FY2026-2028):聚焦血液肿瘤、CNS、再生医学、感染病及 ORGOVYX/GEMTESA;页面提到其在日本与 Novo Nordisk 就 Ozempic/Wegovy 有推广合作,但无自有代谢/肥胖战略;计划围绕日本引进机会进行战略投资。",
+      "url": "https://d145j8vag8dpyh.cloudfront.net/news/assets/pdf/eir20260302.pdf",
+      "title": "Sumitomo Pharma Boost 2028 presentation",
+      "source_type": "company_filing",
+      "date": "2026-03-02",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "与 Novo Nordisk 在日本有 Ozempic/Wegovy 推广合作,可能阻碍引进竞品",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Sumitomo Pharma 'Boost 2028'(FY2026-2028):聚焦血液肿瘤、CNS、再生医学、感染病及 ORGOVYX/GEMTESA;页面提到其在日本与 Novo Nordisk 就 Ozempic/Wegovy 有推广合作,但无自有代谢/肥胖战略;计划围绕日本引进机会进行战略投资。",
+      "url": "https://d145j8vag8dpyh.cloudfront.net/news/assets/pdf/eir20260302.pdf",
+      "title": "Sumitomo Pharma Boost 2028 presentation",
+      "source_type": "company_filing",
+      "date": "2026-03-02",
+      "strength": "weak"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Yuhan",
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+   {
+    "asset": "YH25724",
+    "mechanism": "GLP-1/FGF21 双靶点融合蛋白(MASH)",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "internal (曾授权 Boehringer,2025 年退回)",
+    "url": "https://en.sedaily.com/finance/2026/05/29/yuhan-wins-korean-phase-1-approval-for-mash-drug-candidate"
+   }
+  ],
+  "strategy_summary": "Yuhan 的代谢布局以 MASH 为主:YH25724 在 Boehringer 退回权益后自主推进 I 期,并有 GLP-1R 激动剂专利。没有肥胖临床资产,也未找到引进肥胖资产的公开表态。",
+  "why_buy": [
+   "具备 GLP-1 类研发能力和代谢方向的临床投入",
+   "韩国头部本土药企,本土渠道成熟(未单独核实)"
+  ],
+  "why_not": [
+   "最近代谢资产被 Boehringer 退回,自研优先",
+   "未找到肥胖引进需求或交易证据"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-05-27",
+    "signal": "YH25724 获韩国 I 期 IND,自主开发",
+    "strength": "medium",
+    "url": "https://en.sedaily.com/finance/2026/05/29/yuhan-wins-korean-phase-1-approval-for-mash-drug-candidate"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "韩国区域许可,或在 MASH/肥胖组合下合作",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "MASH(相邻代谢)有投入并有 GLP-1R 肥胖相关专利,但未见肥胖优先级声明。",
+    "evidence": [
+     {
+      "claim": "Yuhan 的 YH25724(GLP-1/FGF21 双靶点融合蛋白,MASH)2019 年授权 Boehringer,2025 年权益退回,2026-05-27 获韩国 I 期 IND 批准,自主开发。",
+      "url": "https://en.sedaily.com/finance/2026/05/29/yuhan-wins-korean-phase-1-approval-for-mash-drug-candidate",
+      "title": "Yuhan Wins Korean Phase 1 Approval for MASH Drug Candidate",
+      "source_type": "trade_media",
+      "date": "2026-05-29",
+      "strength": "medium"
+     },
+     {
+      "claim": "BioWorld 报道 Yuhan 发现可用于肥胖、糖尿病、脂肪肝等的 GLP-1R 激动剂(仅摘要可见)。",
+      "url": "https://www.bioworld.com/articles/729891-yuhan-presents-new-glp-1r-agonists",
+      "title": "Yuhan presents new GLP-1R agonists",
+      "source_type": "trade_media",
+      "date": "2026-03-25",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有 I 期 GLP-1/FGF21 资产(MASH),无临床肥胖资产。",
+    "evidence": [
+     {
+      "claim": "Yuhan 的 YH25724(GLP-1/FGF21 双靶点融合蛋白,MASH)2019 年授权 Boehringer,2025 年权益退回,2026-05-27 获韩国 I 期 IND 批准,自主开发。",
+      "url": "https://en.sedaily.com/finance/2026/05/29/yuhan-wins-korean-phase-1-approval-for-mash-drug-candidate",
+      "title": "Yuhan Wins Korean Phase 1 Approval for MASH Drug Candidate",
+      "source_type": "trade_media",
+      "date": "2026-05-29",
+      "strength": "medium"
+     },
+     {
+      "claim": "Yuhan 将在 EASL 2026 展示 YH25724 I 期结果:150 mg 12 周肝脂肪平均下降 40.5%。",
+      "url": "https://view.asiae.co.kr/en/article/2026052108072492515",
+      "title": "Three Korean Biotech Firms to Unveil New Drugs at EASL 2026",
+      "source_type": "trade_media",
+      "date": "2026-05-21",
+      "strength": "weak"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号(专利、早期临床与会议展示)。",
+    "evidence": [
+     {
+      "claim": "Yuhan 将在 EASL 2026 展示 YH25724 I 期结果:150 mg 12 周肝脂肪平均下降 40.5%。",
+      "url": "https://view.asiae.co.kr/en/article/2026052108072492515",
+      "title": "Three Korean Biotech Firms to Unveil New Drugs at EASL 2026",
+      "source_type": "trade_media",
+      "date": "2026-05-21",
+      "strength": "weak"
+     },
+     {
+      "claim": "BioWorld 报道 Yuhan 发现可用于肥胖、糖尿病、脂肪肝等的 GLP-1R 激动剂(仅摘要可见)。",
+      "url": "https://www.bioworld.com/articles/729891-yuhan-presents-new-glp-1r-agonists",
+      "title": "Yuhan presents new GLP-1R agonists",
+      "source_type": "trade_media",
+      "date": "2026-03-25",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Boehringer 退回的 YH25724 表明外部合作历史并不稳定,且更倾向自研",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Yuhan 的 YH25724(GLP-1/FGF21 双靶点融合蛋白,MASH)2019 年授权 Boehringer,2025 年权益退回,2026-05-27 获韩国 I 期 IND 批准,自主开发。",
+      "url": "https://en.sedaily.com/finance/2026/05/29/yuhan-wins-korean-phase-1-approval-for-mash-drug-candidate",
+      "title": "Yuhan Wins Korean Phase 1 Approval for MASH Drug Candidate",
+      "source_type": "trade_media",
+      "date": "2026-05-29",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Daewoong Pharmaceutical",
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "TION-L002",
+    "mechanism": "每月一次长效司美格鲁肽注射",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "internal (与 Tion Lab 合作)",
+    "url": "https://www.mt.co.kr/en/thebio/2026/11/19/2026111908375692171"
+   },
+   {
+    "asset": "DWRX5003",
+    "mechanism": "司美格鲁肽微针贴片",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "internal (与 Daewoong Therapeutics 合作)",
+    "url": "https://www.koreaherald.com/article/10682148"
+   }
+  ],
+  "strategy_summary": "Daewoong 把肥胖作为明确的自研方向,围绕司美格鲁肽的给药方式创新(月制剂、微针贴片)布局,且准备为 TION-L002 寻找全球合作伙伴(即以授出为主)。其核心是给药便利性。",
+  "why_buy": [
+   "对便利给药(月制剂、贴片)有明确投入",
+   "韩国本土渠道强(未单独核实),已规划肥胖全周期管线"
+  ],
+  "why_not": [
+   "自研司美格鲁肽改良剂型与新资产直接竞争",
+   "其合作逻辑偏向授出自有资产",
+   "I 期阶段资产,资金能力未核实"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-19",
+    "signal": "TION-L002 获 I 期 IND,拟寻求全球合作伙伴",
+    "strength": "weak",
+    "url": "https://www.mt.co.kr/en/thebio/2026/11/19/2026111908375692171"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "韩国区域许可或互补型组合",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖已是明确的有投入方向(两个自研项目、关联公司平台许可),但未表态寻求外部肥胖资产。",
+    "evidence": [
+     {
+      "claim": "Daewoong 于 2026-11-19 获 TION-L002(每月一次长效司美格鲁肽注射剂)韩国 I 期 IND;同时有司美格鲁肽微针贴片 DWRX5003;计划之后寻求全球合作伙伴。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/19/2026111908375692171",
+      "title": "Daewoong obesity IND TION-L002",
+      "source_type": "trade_media",
+      "date": "2026-11-19",
+      "strength": "weak"
+     },
+     {
+      "claim": "2026-02-25 Daewoong Pharmaceutical 与关联公司 Daewoong Therapeutics 签署全球独家许可,获得微针贴片平台全球商业化权利,首个产品为 I 期司美格鲁肽贴片,并计划构建覆盖肥胖全周期的管线。",
+      "url": "https://www.koreaherald.com/article/10682148",
+      "title": "Obesity treatment microneedle patch developed by Daewoong",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "两个早期(I 期)司美格鲁肽剂型项目,单一机制,存在明确缺口。",
+    "evidence": [
+     {
+      "claim": "Daewoong 于 2026-11-19 获 TION-L002(每月一次长效司美格鲁肽注射剂)韩国 I 期 IND;同时有司美格鲁肽微针贴片 DWRX5003;计划之后寻求全球合作伙伴。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/19/2026111908375692171",
+      "title": "Daewoong obesity IND TION-L002",
+      "source_type": "trade_media",
+      "date": "2026-11-19",
+      "strength": "weak"
+     },
+     {
+      "claim": "2026-02-25 Daewoong Pharmaceutical 与关联公司 Daewoong Therapeutics 签署全球独家许可,获得微针贴片平台全球商业化权利,首个产品为 I 期司美格鲁肽贴片,并计划构建覆盖肥胖全周期的管线。",
+      "url": "https://www.koreaherald.com/article/10682148",
+      "title": "Obesity treatment microneedle patch developed by Daewoong",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号(IND、内部授权);公司在找合作伙伴是为了自有资产。",
+    "evidence": [
+     {
+      "claim": "Daewoong 于 2026-11-19 获 TION-L002(每月一次长效司美格鲁肽注射剂)韩国 I 期 IND;同时有司美格鲁肽微针贴片 DWRX5003;计划之后寻求全球合作伙伴。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/19/2026111908375692171",
+      "title": "Daewoong obesity IND TION-L002",
+      "source_type": "trade_media",
+      "date": "2026-11-19",
+      "strength": "weak"
+     },
+     {
+      "claim": "2026-02-25 Daewoong Pharmaceutical 与关联公司 Daewoong Therapeutics 签署全球独家许可,获得微针贴片平台全球商业化权利,首个产品为 I 期司美格鲁肽贴片,并计划构建覆盖肥胖全周期的管线。",
+      "url": "https://www.koreaherald.com/article/10682148",
+      "title": "Obesity treatment microneedle patch developed by Daewoong",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研司美格鲁肽改良项目与外部同类资产竞争",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Daewoong 于 2026-11-19 获 TION-L002(每月一次长效司美格鲁肽注射剂)韩国 I 期 IND;同时有司美格鲁肽微针贴片 DWRX5003;计划之后寻求全球合作伙伴。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/19/2026111908375692171",
+      "title": "Daewoong obesity IND TION-L002",
+      "source_type": "trade_media",
+      "date": "2026-11-19",
+      "strength": "weak"
+     },
+     {
+      "claim": "2026-02-25 Daewoong Pharmaceutical 与关联公司 Daewoong Therapeutics 签署全球独家许可,获得微针贴片平台全球商业化权利,首个产品为 I 期司美格鲁肽贴片,并计划构建覆盖肥胖全周期的管线。",
+      "url": "https://www.koreaherald.com/article/10682148",
+      "title": "Obesity treatment microneedle patch developed by Daewoong",
+      "source_type": "trade_media",
+      "date": "2026-02-25",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Dong-A ST",
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "DA-1726",
+    "mechanism": "oxyntomodulin 类似物(GLP-1R/GCGR)",
+    "modality": "peptide injectable",
+    "phase": "preclinical",
+    "origin": "internal (与 MetaVia 合作)",
+    "url": "https://www.mt.co.kr/en/thebio/2026/11/17/2026111715392230504"
+   }
+  ],
+  "strategy_summary": "Dong-A ST 有自研肥胖/MetALD 方向的 DA-1726,与 MetaVia 合作,目前以动物数据为主,II 期计划在 2027 年下半年。未找到引进肥胖资产的证据。",
+  "why_buy": [
+   "有自研肥胖/代谢项目并持续展示数据",
+   "韩国药企,具备本土商业化渠道(未单独核实)"
+  ],
+  "why_not": [
+   "自研同类多重激动剂与新资产可能竞争",
+   "未找到引进肥胖资产的先例或表态"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-17",
+    "signal": "在 ObesityWeek 2026 展示 DA-1726 临床前数据",
+    "strength": "weak",
+    "url": "https://www.mt.co.kr/en/thebio/2026/11/17/2026111715392230504"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "韩国区域许可(仅在其自研资产不重叠时)",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "MetALD/肥胖相邻代谢方向有自研投入,但未见外部引进兴趣声明。",
+    "evidence": [
+     {
+      "claim": "Dong-A ST 与 MetaVia 的 DA-1726(oxyntomodulin 类似物)在 ObesityWeek 2026 展示临床前数据并与 retatrutide 对比,计划 2027 下半年开展 MetALD/ALD 的 II 期。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/17/2026111715392230504",
+      "title": "Dong-A ST DA-1726 ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     },
+     {
+      "claim": "Dong-A ST 将在 EASL 2026 展示代谢相关新药(与 D&D Pharmatech、Yuhan 并列)。",
+      "url": "https://view.asiae.co.kr/en/article/2026052108072492515",
+      "title": "Three Korean Biotech Firms to Unveil New Drugs at EASL 2026",
+      "source_type": "trade_media",
+      "date": "2026-05-21",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有临床前阶段的单一资产,临床阶段明显缺口。",
+    "evidence": [
+     {
+      "claim": "Dong-A ST 与 MetaVia 的 DA-1726(oxyntomodulin 类似物)在 ObesityWeek 2026 展示临床前数据并与 retatrutide 对比,计划 2027 下半年开展 MetALD/ALD 的 II 期。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/17/2026111715392230504",
+      "title": "Dong-A ST DA-1726 ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号(会议数据展示)。",
+    "evidence": [
+     {
+      "claim": "Dong-A ST 与 MetaVia 的 DA-1726(oxyntomodulin 类似物)在 ObesityWeek 2026 展示临床前数据并与 retatrutide 对比,计划 2027 下半年开展 MetALD/ALD 的 II 期。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/17/2026111715392230504",
+      "title": "Dong-A ST DA-1726 ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     },
+     {
+      "claim": "Dong-A ST 将在 EASL 2026 展示代谢相关新药(与 D&D Pharmatech、Yuhan 并列)。",
+      "url": "https://view.asiae.co.kr/en/article/2026052108072492515",
+      "title": "Three Korean Biotech Firms to Unveil New Drugs at EASL 2026",
+      "source_type": "trade_media",
+      "date": "2026-05-21",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研 DA-1726 与 MetaVia 合作,未见对外引进倾向",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Dong-A ST 与 MetaVia 的 DA-1726(oxyntomodulin 类似物)在 ObesityWeek 2026 展示临床前数据并与 retatrutide 对比,计划 2027 下半年开展 MetALD/ALD 的 II 期。",
+      "url": "https://www.mt.co.kr/en/thebio/2026/11/17/2026111715392230504",
+      "title": "Dong-A ST DA-1726 ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "LG Chem",
+  "country": "KR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "bivamelagon",
+    "mechanism": "口服 MC4R 激动剂(罕见肥胖相关疾病)",
+    "modality": "oral small molecule",
+    "phase": "Phase 2",
+    "origin": "internal (已授权 Rhythm 全球)",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261103/lg-chem-revises-licensing-deal-with-us-firm-for-obesity-drug"
+   }
+  ],
+  "strategy_summary": "LG Chem 在肥胖领域是授权方(bivamelagon→Rhythm,2026-11 修订至 8.55 亿美元总额),面向罕见肥胖而非大众市场。没有证据表明其寻求大众肥胖资产的引进。",
+  "why_buy": [
+   "有肥胖药物开发经验并与美国伙伴合作",
+   "可能作为韩国/亚洲区域伙伴(未证实)"
+  ],
+  "why_not": [
+   "肥胖业务聚焦罕见肥胖和授出",
+   "未找到大众肥胖引进需求证据"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-03",
+    "signal": "修订 Rhythm 授权,总额升至 8.55 亿美元",
+    "strength": "medium",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261103/lg-chem-revises-licensing-deal-with-us-firm-for-obesity-drug"
+   }
+  ],
+  "historical_deals": [
+   "2026-11 Rhythm<-LG Chem bivamelagon(LG Chem 为授权方,修订)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "不明确;LG Chem 更像授出方",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "有罕见肥胖资产并持续推进,但无大众肥胖/引进兴趣声明,属偶发。",
+    "evidence": [
+     {
+      "claim": "2026-11-03 LG Chem 修订与 Rhythm 的 bivamelagon(口服 MC4R 激动剂,罕见肥胖相关疾病)授权:合同总额由 3.05 亿升至 8.55 亿美元,已收 1 亿美元,另有 3.5 亿美元首付分期至 2029 年(LG Chem 为授权方)。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261103/lg-chem-revises-licensing-deal-with-us-firm-for-obesity-drug",
+      "title": "LG Chem revises licensing deal with US firm for obesity drug",
+      "source_type": "trade_media",
+      "date": "2026-11-03",
+      "strength": "medium"
+     },
+     {
+      "claim": "LG Chem 的口服罕见肥胖药在 2025 年显示进入 III 期的积极信号(仅标题可见)。",
+      "url": "https://www.asiae.co.kr/en/article/2025071013370052024",
+      "title": "LG Chem's Oral Rare Obesity Drug Shows Positive Signal for Phase 3",
+      "source_type": "trade_media",
+      "date": "2025-07-10",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "肥胖业务以授出和罕见病为主,无大众市场引进动向",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2026-11-03 LG Chem 修订与 Rhythm 的 bivamelagon(口服 MC4R 激动剂,罕见肥胖相关疾病)授权:合同总额由 3.05 亿升至 8.55 亿美元,已收 1 亿美元,另有 3.5 亿美元首付分期至 2029 年(LG Chem 为授权方)。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261103/lg-chem-revises-licensing-deal-with-us-firm-for-obesity-drug",
+      "title": "LG Chem revises licensing deal with US firm for obesity drug",
+      "source_type": "trade_media",
+      "date": "2026-11-03",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Cipla",
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "tirzepatide (Yurpeak)",
+    "mechanism": "GIP/GLP-1 双受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "licensed from Eli Lilly (印度推广/分销)",
+    "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak"
+   }
+  ],
+  "strategy_summary": "Cipla 把肥胖视为'塑造市场'的增长点:已通过 Lilly 获得 tirzepatide 在印度的推广权(Yurpeak),并提及仿制司美格鲁肽与 liraglutide。它已是外部肥胖资产的区域引进方,但与 Lilly 的独家合作可能约束其引进竞品。",
+  "why_buy": [
+   "已有 Lilly 区域合作先例,说明愿为肥胖引进区域权益",
+   "印度肥胖商业化基础(Yurpeak)与基层渠道",
+   "将肥胖视为增长驱动"
+  ],
+  "why_not": [
+   "Yurpeak(tirzepatide)是强势基准产品,引进差异化不足的资产会与之竞争",
+   "与 Lilly 的独家合作可能带来排他或利益冲突",
+   "印度仿制司美格鲁肽价格战"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2025-10-23",
+    "signal": "获 Lilly tirzepatide 印度推广权(Yurpeak)",
+    "strength": "strong",
+    "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak"
+   }
+  ],
+  "historical_deals": [
+   "2025-10 Cipla<-Eli Lilly tirzepatide (Yurpeak,印度推广/分销)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "印度区域独家许可或联合推广",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖被表述为增长驱动并已有实质投入(Yurpeak、仿制司美格鲁肽),但未公开声明寻求新资产。",
+    "evidence": [
+     {
+      "claim": "2025-10-23 Lilly 与 Cipla 合作,由 Lilly 生产、Cipla 在印度以 Yurpeak 品牌推广 tirzepatide(肥胖与糖尿病),价格与 Mounjaro 相同。",
+      "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak",
+      "title": "Eli Lilly partners with Cipla for Yurpeak",
+      "source_type": "trade_media",
+      "date": "2025-10-23",
+      "strength": "strong"
+     },
+     {
+      "claim": "Cipla 将肥胖称为'塑造市场的机会',通过与 Lilly 的独家合作推广 Yurpeak,并称已推出仿制司美格鲁肽;预计美国仿制 liraglutide 将在未来一年上市。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/cipla-leans-into-chronic-and-obesity-therapies-as-key-growth-drivers-500352-2025-10-31",
+      "title": "Cipla leans into chronic and obesity therapies",
+      "source_type": "trade_media",
+      "date": "2025-10-31",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "主要依赖 Lilly 授权产品和仿制药,未见自有新型肥胖资产(检索范围内)。",
+    "evidence": [
+     {
+      "claim": "2025-10-23 Lilly 与 Cipla 合作,由 Lilly 生产、Cipla 在印度以 Yurpeak 品牌推广 tirzepatide(肥胖与糖尿病),价格与 Mounjaro 相同。",
+      "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak",
+      "title": "Eli Lilly partners with Cipla for Yurpeak",
+      "source_type": "trade_media",
+      "date": "2025-10-23",
+      "strength": "strong"
+     },
+     {
+      "claim": "Cipla 将肥胖称为'塑造市场的机会',通过与 Lilly 的独家合作推广 Yurpeak,并称已推出仿制司美格鲁肽;预计美国仿制 liraglutide 将在未来一年上市。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/cipla-leans-into-chronic-and-obesity-therapies-as-key-growth-drivers-500352-2025-10-31",
+      "title": "Cipla leans into chronic and obesity therapies",
+      "source_type": "trade_media",
+      "date": "2025-10-31",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近 3 年有 1 笔肥胖区域引进/推广交易(2025-10 Lilly tirzepatide 印度)。",
+    "evidence": [
+     {
+      "claim": "2025-10-23 Lilly 与 Cipla 合作,由 Lilly 生产、Cipla 在印度以 Yurpeak 品牌推广 tirzepatide(肥胖与糖尿病),价格与 Mounjaro 相同。",
+      "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak",
+      "title": "Eli Lilly partners with Cipla for Yurpeak",
+      "source_type": "trade_media",
+      "date": "2025-10-23",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等信号(2025-10 将肥胖列为增长驱动并启动 Yurpeak);该交易已超过 12 个月。",
+    "evidence": [
+     {
+      "claim": "2025-10-23 Lilly 与 Cipla 合作,由 Lilly 生产、Cipla 在印度以 Yurpeak 品牌推广 tirzepatide(肥胖与糖尿病),价格与 Mounjaro 相同。",
+      "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak",
+      "title": "Eli Lilly partners with Cipla for Yurpeak",
+      "source_type": "trade_media",
+      "date": "2025-10-23",
+      "strength": "strong"
+     },
+     {
+      "claim": "Cipla 将肥胖称为'塑造市场的机会',通过与 Lilly 的独家合作推广 Yurpeak,并称已推出仿制司美格鲁肽;预计美国仿制 liraglutide 将在未来一年上市。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/cipla-leans-into-chronic-and-obesity-therapies-as-key-growth-drivers-500352-2025-10-31",
+      "title": "Cipla leans into chronic and obesity therapies",
+      "source_type": "trade_media",
+      "date": "2025-10-31",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "印度区域领先企业,Yurpeak 与慢病产品线覆盖基层。",
+    "evidence": [
+     {
+      "claim": "2025-10-23 Lilly 与 Cipla 合作,由 Lilly 生产、Cipla 在印度以 Yurpeak 品牌推广 tirzepatide(肥胖与糖尿病),价格与 Mounjaro 相同。",
+      "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak",
+      "title": "Eli Lilly partners with Cipla for Yurpeak",
+      "source_type": "trade_media",
+      "date": "2025-10-23",
+      "strength": "strong"
+     },
+     {
+      "claim": "Cipla 将肥胖称为'塑造市场的机会',通过与 Lilly 的独家合作推广 Yurpeak,并称已推出仿制司美格鲁肽;预计美国仿制 liraglutide 将在未来一年上市。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/cipla-leans-into-chronic-and-obesity-therapies-as-key-growth-drivers-500352-2025-10-31",
+      "title": "Cipla leans into chronic and obesity therapies",
+      "source_type": "trade_media",
+      "date": "2025-10-31",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "已与 Lilly 签署 tirzepatide 印度独家合作,同时引进另一肥胖药存在利益冲突/饱和",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2025-10-23 Lilly 与 Cipla 合作,由 Lilly 生产、Cipla 在印度以 Yurpeak 品牌推广 tirzepatide(肥胖与糖尿病),价格与 Mounjaro 相同。",
+      "url": "https://www.outlookbusiness.com/corporate/us-pharma-firm-eli-lilly-partners-with-cipla-to-sell-weight-loss-drug-in-india-under-brand-name-yurpeak",
+      "title": "Eli Lilly partners with Cipla for Yurpeak",
+      "source_type": "trade_media",
+      "date": "2025-10-23",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "brand_distribution",
+  "evidence_basis_note": "证据来自对原研已上市品牌的区域分销/共同推广授权，说明其有区域引进行为，但对象是已上市产品。"
+ },
+ {
+  "company": "Zydus Lifesciences",
+  "country": "IN",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "semaglutide 仿制 (SEMAGLYN)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (仿制药;向 Lupin、Torrent 授出/供应)",
+    "url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Zydus-plans-to-launch-innovative-Semaglutide-Injection-in-India-on-Day-1-of-patent-expiry--expanding-patient-access-to-GLP-1-therapy.pdf"
+   }
+  ],
+  "strategy_summary": "Zydus 是印度仿制司美格鲁肽的供应枢纽:自有品牌上市并向 Lupin、Torrent 授权/供应,强调专有复用笔。其定位是低成本、差异化给药装置,而非引进新药。",
+  "why_buy": [
+   "有强大的印度渠道及合作伙伴网络(Lupin、Torrent)",
+   "注重给药便利与依从性,可能欣赏便利性资产"
+  ],
+  "why_not": [
+   "已把司美格鲁肽作为自有及多伙伴品类,新药与其低价策略不一致",
+   "本次交易方向为授出而非引进",
+   "未见新型肥胖药引进意向"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-03-17",
+    "signal": "向 Lupin 授出司美格鲁肽印度联合营销权",
+    "strength": "medium",
+    "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india"
+   },
+   {
+    "date": "2026-02-25",
+    "signal": "宣布首日上市并拥有专有复用笔",
+    "strength": "medium",
+    "url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Zydus-plans-to-launch-innovative-Semaglutide-Injection-in-India-on-Day-1-of-patent-expiry--expanding-patient-access-to-GLP-1-therapy.pdf"
+   }
+  ],
+  "historical_deals": [
+   "2026-03 Lupin<-Zydus 司美格鲁肽印度联合营销(Zydus 为授权方)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "印度联合推广/区域许可(其可能更适合作为生产与渠道伙伴)",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "已为肥胖投入实质资源(品牌上市、装置专有权、伙伴网络),但战略是仿制/装置差异化。",
+    "evidence": [
+     {
+      "claim": "Zydus 2026-02-25 宣布专利到期首日在印度上市司美格鲁肽(品牌 SEMAGLYN/MASHEMA/ALTERME),DCGI 已批准糖尿病与肥胖,并拥有可调剂量复用笔的独家权利。",
+      "url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Zydus-plans-to-launch-innovative-Semaglutide-Injection-in-India-on-Day-1-of-patent-expiry--expanding-patient-access-to-GLP-1-therapy.pdf",
+      "title": "Zydus plans to launch innovative Semaglutide Injection in India",
+      "source_type": "company_press_release",
+      "date": "2026-02-25",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-03-17 Lupin 与 Zydus 签署许可供应协议:Lupin 获印度半独家联合营销权(品牌 Semanext、Livarise),含首付与里程碑(金额未披露)。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement for co-marketing semaglutide",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "在已查证来源中未见自有新型肥胖资产,仅有仿制司美格鲁肽。",
+    "evidence": [
+     {
+      "claim": "Zydus 2026-02-25 宣布专利到期首日在印度上市司美格鲁肽(品牌 SEMAGLYN/MASHEMA/ALTERME),DCGI 已批准糖尿病与肥胖,并拥有可调剂量复用笔的独家权利。",
+      "url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Zydus-plans-to-launch-innovative-Semaglutide-Injection-in-India-on-Day-1-of-patent-expiry--expanding-patient-access-to-GLP-1-therapy.pdf",
+      "title": "Zydus plans to launch innovative Semaglutide Injection in India",
+      "source_type": "company_press_release",
+      "date": "2026-02-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "Zydus 的相关交易为向 Lupin/Torrent 授出,未找到引进肥胖资产的证据。",
+    "evidence": [
+     {
+      "claim": "2026-03-17 Lupin 与 Zydus 签署许可供应协议:Lupin 获印度半独家联合营销权(品牌 Semanext、Livarise),含首付与里程碑(金额未披露)。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement for co-marketing semaglutide",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     },
+     {
+      "claim": "Zydus 同时与 Torrent 就司美格鲁肽有合作,并作为印度上市的制造与供应枢纽。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个以上中等信号(2026-02/03 上市与授出),但均为仿制药及授出,非寻求引进。",
+    "evidence": [
+     {
+      "claim": "Zydus 2026-02-25 宣布专利到期首日在印度上市司美格鲁肽(品牌 SEMAGLYN/MASHEMA/ALTERME),DCGI 已批准糖尿病与肥胖,并拥有可调剂量复用笔的独家权利。",
+      "url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Zydus-plans-to-launch-innovative-Semaglutide-Injection-in-India-on-Day-1-of-patent-expiry--expanding-patient-access-to-GLP-1-therapy.pdf",
+      "title": "Zydus plans to launch innovative Semaglutide Injection in India",
+      "source_type": "company_press_release",
+      "date": "2026-02-25",
+      "strength": "medium"
+     },
+     {
+      "claim": "2026-03-17 Lupin 与 Zydus 签署许可供应协议:Lupin 获印度半独家联合营销权(品牌 Semanext、Livarise),含首付与里程碑(金额未披露)。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement for co-marketing semaglutide",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "印度区域领先,拥有多伙伴分销网络。",
+    "evidence": [
+     {
+      "claim": "2026-03-17 Lupin 与 Zydus 签署许可供应协议:Lupin 获印度半独家联合营销权(品牌 Semanext、Livarise),含首付与里程碑(金额未披露)。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement for co-marketing semaglutide",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     },
+     {
+      "claim": "Zydus 同时与 Torrent 就司美格鲁肽有合作,并作为印度上市的制造与供应枢纽。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "已承诺司美格鲁肽仿制+多伙伴分销,对高价新药的兴趣未经证实",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Zydus 2026-02-25 宣布专利到期首日在印度上市司美格鲁肽(品牌 SEMAGLYN/MASHEMA/ALTERME),DCGI 已批准糖尿病与肥胖,并拥有可调剂量复用笔的独家权利。",
+      "url": "https://www.zyduslife.com/investor/admin/uploads/21/83/Zydus-plans-to-launch-innovative-Semaglutide-Injection-in-India-on-Day-1-of-patent-expiry--expanding-patient-access-to-GLP-1-therapy.pdf",
+      "title": "Zydus plans to launch innovative Semaglutide Injection in India",
+      "source_type": "company_press_release",
+      "date": "2026-02-25",
+      "strength": "medium"
+     },
+     {
+      "claim": "Zydus 同时与 Torrent 就司美格鲁肽有合作,并作为印度上市的制造与供应枢纽。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Lupin",
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "semaglutide (Semanext/Livarise)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "licensed from Zydus Lifesciences (印度半独家联合营销)",
+    "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india"
+   }
+  ],
+  "strategy_summary": "Lupin 在印度通过与 Zydus 的许可供应协议进入肥胖/糖尿病 GLP-1 市场,自带心内科和内分泌渠道。其做法是引进现成的仿制产品来补充渠道,说明愿意为肥胖引进区域权益。",
+  "why_buy": [
+   "已展现为肥胖引进区域权益的意愿(Zydus 许可)",
+   "心内科/内分泌处方医生基础适合肥胖/代谢产品"
+  ],
+  "why_not": [
+   "当前引进的是低价仿制品,可能对高价新药预算有限",
+   "已有一个在售司美格鲁肽品牌,新资产需差异化",
+   "未见资金规模与新药引进意向证据"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-03-17",
+    "signal": "获 Zydus 司美格鲁肽印度联合营销许可",
+    "strength": "medium",
+    "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india"
+   }
+  ],
+  "historical_deals": [
+   "2026-03 Lupin<-Zydus 司美格鲁肽(印度,半独家联合营销)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "印度区域许可(类似其与 Zydus 的架构)",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "心内科/内分泌渠道与司美格鲁肽联合营销显示相邻代谢兴趣,但无肥胖优先级声明。",
+    "evidence": [
+     {
+      "claim": "Lupin 2026-03-17 取得 Zydus 司美格鲁肽印度半独家联合营销权(Semanext、Livarise),含首付与里程碑,适应症含糖尿病与慢性体重管理;其心内科和内分泌医生渠道是价值所在。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     },
+     {
+      "claim": "Lupin 带来心脏病学与内分泌学处方医生基础,并与 Zydus 的制造能力互补。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有引进的司美格鲁肽,未见自有新型肥胖资产(检索范围内)。",
+    "evidence": [
+     {
+      "claim": "Lupin 2026-03-17 取得 Zydus 司美格鲁肽印度半独家联合营销权(Semanext、Livarise),含首付与里程碑,适应症含糖尿病与慢性体重管理;其心内科和内分泌医生渠道是价值所在。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近 3 年有 1 笔肥胖/糖尿病引进(2026-03 Zydus 司美格鲁肽印度权益)。",
+    "evidence": [
+     {
+      "claim": "Lupin 2026-03-17 取得 Zydus 司美格鲁肽印度半独家联合营销权(Semanext、Livarise),含首付与里程碑,适应症含糖尿病与慢性体重管理;其心内科和内分泌医生渠道是价值所在。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等信号(2026-03 引进司美格鲁肽)。",
+    "evidence": [
+     {
+      "claim": "Lupin 2026-03-17 取得 Zydus 司美格鲁肽印度半独家联合营销权(Semanext、Livarise),含首付与里程碑,适应症含糖尿病与慢性体重管理;其心内科和内分泌医生渠道是价值所在。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     },
+     {
+      "claim": "Lupin 带来心脏病学与内分泌学处方医生基础,并与 Zydus 的制造能力互补。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "印度心脏/内分泌渠道强,区域领先。",
+    "evidence": [
+     {
+      "claim": "Lupin 带来心脏病学与内分泌学处方医生基础,并与 Zydus 的制造能力互补。",
+      "url": "https://www.businesstoday.in/amp/industry/pharma/story/pharma-firms-opt-for-partnerships-as-indias-semaglutide-market-opens-post-patent-expiry-521341-2026-03-19",
+      "title": "Pharma firms opt for partnerships",
+      "source_type": "trade_media",
+      "date": "2026-03-19"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "引进品类为低价仿制品,对高价新药的预算意愿未证实",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Lupin 2026-03-17 取得 Zydus 司美格鲁肽印度半独家联合营销权(Semanext、Livarise),含首付与里程碑,适应症含糖尿病与慢性体重管理;其心内科和内分泌医生渠道是价值所在。",
+      "url": "https://www.lupin.com/media/press-releases/lupin-and-zydus-sign-licensing-agreement-for-co-marketing-innovative-semaglutide-injection-in-india",
+      "title": "Lupin and Zydus sign licensing agreement",
+      "source_type": "company_press_release",
+      "date": "2026-03-17",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Biocon",
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "liraglutide (gVictoza/gSaxenda)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (仿制药)",
+    "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08"
+   },
+   {
+    "asset": "semaglutide 仿制",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "filed",
+    "origin": "internal (仿制药,多国申报)",
+    "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08"
+   }
+  ],
+  "strategy_summary": "Biocon 把 GLP-1(liraglutide、司美格鲁肽)作为与胰岛素并列的下一阶段增长点,侧重全球/新兴市场而非印度价格战。其路径是仿制和生物类似药,未见引进新药的表态。",
+  "why_buy": [
+   "把 GLP-1 与胰岛素组合作为长期增长方向,有制造一体化",
+   "国际(欧洲、美国、新兴市场)分销可为新资产提供多区域选项",
+   "印度可能采用合作路径(分析师观点)"
+  ],
+  "why_not": [
+   "仿制路线,成本导向,对新型高价资产的需求未证实",
+   "当前印度不是上市重点,区域独家许可价值有限",
+   "未找到引进肥胖资产的先例"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-04-08",
+    "signal": "聚焦全球 GLP-1 上市,放弃印度价格战优先级",
+    "strength": "medium",
+    "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "新兴市场/全球区域许可(其可能更适合作为生产与分销伙伴)",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "GLP-1/肥胖被明确列为下一增长波的投入方向(与胰岛素并列),但路径为仿制。",
+    "evidence": [
+     {
+      "claim": "Biocon 主要在全球市场推进 GLP-1:司美格鲁肽已在加拿大、巴西、沙特、土耳其申报,印度尚未列入近期;liraglutide 已在欧洲上市并于 2026-03 获 FDA 批准;分析师称印度可能采用合作路径。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08",
+      "title": "Biocon bets on global markets as rivals fight India's semaglutide price war",
+      "source_type": "trade_media",
+      "date": "2026-04-08",
+      "strength": "medium"
+     },
+     {
+      "claim": "Biocon FY26 总收入 17,270 crore 卢比(约 1727 亿卢比,+14%);生物类似药占 60% 以上;CEO 称将成为同时拥有胰岛素和 GLP-1 组合的公司,并准备在新兴市场推出司美格鲁肽。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/as-kiran-mazumdar-shaw-plans-succession-biocon-bets-on-biosimilars-and-obesity-drugs-for-next-growth-wave-530554-2026-05-08",
+      "title": "Biocon bets on biosimilars and obesity drugs for next growth wave",
+      "source_type": "trade_media",
+      "date": "2026-05-08",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有仿制 GLP-1,未见新型肥胖资产(检索范围内)。",
+    "evidence": [
+     {
+      "claim": "Biocon 主要在全球市场推进 GLP-1:司美格鲁肽已在加拿大、巴西、沙特、土耳其申报,印度尚未列入近期;liraglutide 已在欧洲上市并于 2026-03 获 FDA 批准;分析师称印度可能采用合作路径。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08",
+      "title": "Biocon bets on global markets as rivals fight India's semaglutide price war",
+      "source_type": "trade_media",
+      "date": "2026-04-08",
+      "strength": "medium"
+     },
+     {
+      "claim": "Biocon FY26 总收入 17,270 crore 卢比(约 1727 亿卢比,+14%);生物类似药占 60% 以上;CEO 称将成为同时拥有胰岛素和 GLP-1 组合的公司,并准备在新兴市场推出司美格鲁肽。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/as-kiran-mazumdar-shaw-plans-succession-biocon-bets-on-biosimilars-and-obesity-drugs-for-next-growth-wave-530554-2026-05-08",
+      "title": "Biocon bets on biosimilars and obesity drugs for next growth wave",
+      "source_type": "trade_media",
+      "date": "2026-05-08",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等信号(2026 liraglutide FDA 批准及司美格鲁肽多国申报),属仿制承诺。",
+    "evidence": [
+     {
+      "claim": "Biocon 主要在全球市场推进 GLP-1:司美格鲁肽已在加拿大、巴西、沙特、土耳其申报,印度尚未列入近期;liraglutide 已在欧洲上市并于 2026-03 获 FDA 批准;分析师称印度可能采用合作路径。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08",
+      "title": "Biocon bets on global markets as rivals fight India's semaglutide price war",
+      "source_type": "trade_media",
+      "date": "2026-04-08",
+      "strength": "medium"
+     },
+     {
+      "claim": "Biocon FY26 总收入 17,270 crore 卢比(约 1727 亿卢比,+14%);生物类似药占 60% 以上;CEO 称将成为同时拥有胰岛素和 GLP-1 组合的公司,并准备在新兴市场推出司美格鲁肽。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/as-kiran-mazumdar-shaw-plans-succession-biocon-bets-on-biosimilars-and-obesity-drugs-for-next-growth-wave-530554-2026-05-08",
+      "title": "Biocon bets on biosimilars and obesity drugs for next growth wave",
+      "source_type": "trade_media",
+      "date": "2026-05-08",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "仿制路线、成本导向,对新型资产需求未经证实",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Biocon 主要在全球市场推进 GLP-1:司美格鲁肽已在加拿大、巴西、沙特、土耳其申报,印度尚未列入近期;liraglutide 已在欧洲上市并于 2026-03 获 FDA 批准;分析师称印度可能采用合作路径。",
+      "url": "https://www.businesstoday.in/industry/pharma/story/biocon-bets-on-global-markets-as-rivals-fight-indias-semaglutide-price-war-524648-2026-04-08",
+      "title": "Biocon bets on global markets as rivals fight India's semaglutide price war",
+      "source_type": "trade_media",
+      "date": "2026-04-08",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 2.0,
+  "revenue_year": 2026,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Torrent Pharmaceuticals",
+  "country": "IN",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "semaglutide 口服 (Sembolic) 与注射 (Semalix)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal / Zydus 合作 (仿制药)",
+    "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22"
+   }
+  ],
+  "strategy_summary": "Torrent 在印度仿制司美格鲁肽市场(口服+注射)取得约 38% 份额,并并购 JB Pharma 以扩大心血管、糖尿病、胃肠道布局。它在印度慢病渠道强,但路径是仿制。",
+  "why_buy": [
+   "印度心血管/糖尿病慢病渠道强,仿制司美格鲁肽份额领先",
+   "已有口服及注射两种 GLP-1 产品,具备整合新资产的商业化平台"
+  ],
+  "why_not": [
+   "仿制司美格鲁肽已是核心,新资产需有明显差异",
+   "未找到新药引进先例或表态",
+   "印度价格战压缩利润"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-05-22",
+    "signal": "仿制司美格鲁肽取得 38% 份额",
+    "strength": "medium",
+    "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "印度区域许可/联合推广",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "心血管/糖尿病慢病聚焦,司美格鲁肽增强业务,属相邻代谢并有投入,但未表态寻求新药。",
+    "evidence": [
+     {
+      "claim": "Torrent 于 2026-03 在印度推出口服司美格鲁肽 Sembolic 和注射剂 Semalix,2026-04 占仿制司美格鲁肽市场 38%;起价 3999 卢比/月;印度业务 Q 同比+43%(含 JB Pharma 并表),约 75% 印度收入来自慢性/亚慢性疗法。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22",
+      "title": "How semaglutide is helping Torrent Pharmaceuticals",
+      "source_type": "trade_media",
+      "date": "2026-05-22",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "未见自有新型肥胖资产(检索范围内),以仿制司美格鲁肽为主。",
+    "evidence": [
+     {
+      "claim": "Torrent 于 2026-03 在印度推出口服司美格鲁肽 Sembolic 和注射剂 Semalix,2026-04 占仿制司美格鲁肽市场 38%;起价 3999 卢比/月;印度业务 Q 同比+43%(含 JB Pharma 并表),约 75% 印度收入来自慢性/亚慢性疗法。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22",
+      "title": "How semaglutide is helping Torrent Pharmaceuticals",
+      "source_type": "trade_media",
+      "date": "2026-05-22",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "与 Zydus 的司美格鲁肽合作条款未披露,无法确认为引进;并购 JB Pharma 属心血管/糖尿病方向(非肥胖),不足以评分。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等信号(2026-03 上市口服+注射司美格鲁肽)。",
+    "evidence": [
+     {
+      "claim": "Torrent 于 2026-03 在印度推出口服司美格鲁肽 Sembolic 和注射剂 Semalix,2026-04 占仿制司美格鲁肽市场 38%;起价 3999 卢比/月;印度业务 Q 同比+43%(含 JB Pharma 并表),约 75% 印度收入来自慢性/亚慢性疗法。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22",
+      "title": "How semaglutide is helping Torrent Pharmaceuticals",
+      "source_type": "trade_media",
+      "date": "2026-05-22",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "印度慢病领域强势(约 75% 印度收入来自慢性/亚慢性),区域领先。",
+    "evidence": [
+     {
+      "claim": "Torrent 于 2026-03 在印度推出口服司美格鲁肽 Sembolic 和注射剂 Semalix,2026-04 占仿制司美格鲁肽市场 38%;起价 3999 卢比/月;印度业务 Q 同比+43%(含 JB Pharma 并表),约 75% 印度收入来自慢性/亚慢性疗法。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22",
+      "title": "How semaglutide is helping Torrent Pharmaceuticals",
+      "source_type": "trade_media",
+      "date": "2026-05-22",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "仿制司美格鲁肽已占主导,新药引进动机有限",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Torrent 于 2026-03 在印度推出口服司美格鲁肽 Sembolic 和注射剂 Semalix,2026-04 占仿制司美格鲁肽市场 38%;起价 3999 卢比/月;印度业务 Q 同比+43%(含 JB Pharma 并表),约 75% 印度收入来自慢性/亚慢性疗法。",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22",
+      "title": "How semaglutide is helping Torrent Pharmaceuticals",
+      "source_type": "trade_media",
+      "date": "2026-05-22",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Eurofarma",
+  "country": "BR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "Poviztra (semaglutide, 与 Wegovy 相同)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "licensed from Novo Nordisk (巴西分销,Novo 生产)",
+    "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/"
+   }
+  ],
+  "strategy_summary": "Eurofarma 与 Novo Nordisk 在巴西合作销售 Novo 生产的两款司美格鲁肽笔,并放弃自有注册路径。它展示了拉美基层渠道和与外部大药企合作的意愿,但已被 Novo 的合作绑定。",
+  "why_buy": [
+   "已有为肥胖引进/分销外部产品的先例(Novo Nordisk)",
+   "巴西与拉美商业化网络,EuroCuida 项目显示零售与患者计划能力"
+  ],
+  "why_not": [
+   "与 Novo Nordisk 的合作可能限制再引进竞品(合同条款未披露)",
+   "已把自有司美格鲁肽注册转让,说明偏好合作而非自研"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-04-20",
+    "signal": "Poviztra/Extensior 通过 EuroCuida 项目降价销售",
+    "strength": "medium",
+    "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/"
+   },
+   {
+    "date": "2025-10-01",
+    "signal": "宣布与 Novo Nordisk 合作分销",
+    "strength": "medium",
+    "url": "https://mercadoeconsumo.com.br/01/10/2025/economia/eurofarma-e-novo-nordisk-firmam-parceira-para-distribuicao-de-novas-canetas-para-obesidade/"
+   }
+  ],
+  "historical_deals": [
+   "2025-10 Eurofarma<-Novo Nordisk 司美格鲁肽笔(巴西分销)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "巴西/拉美区域独家许可或联合推广",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "已为肥胖投入(Novo 合作、患者项目),但未公开声明寻求外部新药。",
+    "evidence": [
+     {
+      "claim": "Eurofarma 销售由 Novo Nordisk 生产的两款司美格鲁肽笔 Poviztra(与 Wegovy 相同)与 Extensior,价格低于原研;放弃自有司美格鲁肽注册并把资料转给 Ávita Care。",
+      "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/",
+      "title": "A dobradinha da Eurofarma e Novo Nordisk",
+      "source_type": "trade_media",
+      "date": "2026-04-20",
+      "strength": "medium"
+     },
+     {
+      "claim": "Eurofarma 与 Novo Nordisk 在 2025-10 宣布合作分销新型减重笔。",
+      "url": "https://mercadoeconsumo.com.br/01/10/2025/economia/eurofarma-e-novo-nordisk-firmam-parceira-para-distribuicao-de-novas-canetas-para-obesidade/",
+      "title": "Eurofarma e Novo Nordisk firmam parceria",
+      "source_type": "trade_media",
+      "date": "2025-10-01",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "没有自有新型肥胖资产(检索范围内),仅有 Novo 供应产品。",
+    "evidence": [
+     {
+      "claim": "Eurofarma 销售由 Novo Nordisk 生产的两款司美格鲁肽笔 Poviztra(与 Wegovy 相同)与 Extensior,价格低于原研;放弃自有司美格鲁肽注册并把资料转给 Ávita Care。",
+      "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/",
+      "title": "A dobradinha da Eurofarma e Novo Nordisk",
+      "source_type": "trade_media",
+      "date": "2026-04-20",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近 3 年有 1 笔肥胖区域引进/分销交易(2025-10 Novo Nordisk 司美格鲁肽笔,巴西)。",
+    "evidence": [
+     {
+      "claim": "Eurofarma 销售由 Novo Nordisk 生产的两款司美格鲁肽笔 Poviztra(与 Wegovy 相同)与 Extensior,价格低于原研;放弃自有司美格鲁肽注册并把资料转给 Ávita Care。",
+      "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/",
+      "title": "A dobradinha da Eurofarma e Novo Nordisk",
+      "source_type": "trade_media",
+      "date": "2026-04-20",
+      "strength": "medium"
+     },
+     {
+      "claim": "Eurofarma 与 Novo Nordisk 在 2025-10 宣布合作分销新型减重笔。",
+      "url": "https://mercadoeconsumo.com.br/01/10/2025/economia/eurofarma-e-novo-nordisk-firmam-parceira-para-distribuicao-de-novas-canetas-para-obesidade/",
+      "title": "Eurofarma e Novo Nordisk firmam parceria",
+      "source_type": "trade_media",
+      "date": "2025-10-01",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "一个中等信号(2025-10/2026-04 的 Novo 合作与降价项目)。",
+    "evidence": [
+     {
+      "claim": "Eurofarma 销售由 Novo Nordisk 生产的两款司美格鲁肽笔 Poviztra(与 Wegovy 相同)与 Extensior,价格低于原研;放弃自有司美格鲁肽注册并把资料转给 Ávita Care。",
+      "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/",
+      "title": "A dobradinha da Eurofarma e Novo Nordisk",
+      "source_type": "trade_media",
+      "date": "2026-04-20",
+      "strength": "medium"
+     },
+     {
+      "claim": "Eurofarma 与 Novo Nordisk 在 2025-10 宣布合作分销新型减重笔。",
+      "url": "https://mercadoeconsumo.com.br/01/10/2025/economia/eurofarma-e-novo-nordisk-firmam-parceira-para-distribuicao-de-novas-canetas-para-obesidade/",
+      "title": "Eurofarma e Novo Nordisk firmam parceria",
+      "source_type": "trade_media",
+      "date": "2025-10-01",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "巴西本土区域领先企业,零售与医生渠道广泛(未单独核实规模)。",
+    "evidence": [
+     {
+      "claim": "Eurofarma 销售由 Novo Nordisk 生产的两款司美格鲁肽笔 Poviztra(与 Wegovy 相同)与 Extensior,价格低于原研;放弃自有司美格鲁肽注册并把资料转给 Ávita Care。",
+      "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/",
+      "title": "A dobradinha da Eurofarma e Novo Nordisk",
+      "source_type": "trade_media",
+      "date": "2026-04-20",
+      "strength": "medium"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "已与 Novo Nordisk 就司美格鲁肽笔建立合作,可能限制引进竞品",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Eurofarma 销售由 Novo Nordisk 生产的两款司美格鲁肽笔 Poviztra(与 Wegovy 相同)与 Extensior,价格低于原研;放弃自有司美格鲁肽注册并把资料转给 Ávita Care。",
+      "url": "https://neofeed.com.br/negocios/a-dobradinha-da-eurofarma-e-novo-nordisk-para-a-guerra-das-canetas-emagrecedoras/",
+      "title": "A dobradinha da Eurofarma e Novo Nordisk",
+      "source_type": "trade_media",
+      "date": "2026-04-20",
+      "strength": "medium"
+     },
+     {
+      "claim": "Eurofarma 与 Novo Nordisk 在 2025-10 宣布合作分销新型减重笔。",
+      "url": "https://mercadoeconsumo.com.br/01/10/2025/economia/eurofarma-e-novo-nordisk-firmam-parceira-para-distribuicao-de-novas-canetas-para-obesidade/",
+      "title": "Eurofarma e Novo Nordisk firmam parceria",
+      "source_type": "trade_media",
+      "date": "2025-10-01",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "brand_distribution",
+  "evidence_basis_note": "证据来自对原研已上市品牌的区域分销/共同推广授权，说明其有区域引进行为，但对象是已上市产品。"
+ },
+ {
+  "company": "EMS",
+  "country": "BR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "liraglutide (Olire)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (仿制药)",
+    "url": "https://neofeed.com.br/negocios/ems-sai-na-frente-e-lanca-primeira-caneta-para-emagrecer-generica-do-brasil/"
+   },
+   {
+    "asset": "semaglutide (Ozivy)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (国产/仿制,正文未核实)",
+    "url": "https://www.meioemensagem.com.br/marketing/com-ozivy-ems-sai-na-frente-na-corrida-da-caneta-nacional"
+   }
+  ],
+  "strategy_summary": "EMS 是巴西国产 GLP-1 竞赛的领先者:liraglutide(Olire)2026-08 起销售,并以 Ozivy 抢先进入司美格鲁肽国产笔市场(标题级证据)。其路径是低价仿制,未找到新药引进信号。",
+  "why_buy": [
+   "巴西国产 GLP-1 领先企业,具备本土渠道和药房网络",
+   "已为肥胖投入产能和品牌,说明对该品类的承诺"
+  ],
+  "why_not": [
+   "仿制低价路线与高价新药定位不一致",
+   "已有 liraglutide 与司美格鲁肽产品,新资产需差异化",
+   "未找到引进肥胖新药的先例"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-06",
+    "signal": "以 Ozivy 抢先进入国产司美格鲁肽笔市场(标题)",
+    "strength": "weak",
+    "url": "https://www.meioemensagem.com.br/marketing/com-ozivy-ems-sai-na-frente-na-corrida-da-caneta-nacional"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "巴西区域许可/联合推广",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "为肥胖投入明确(两款 GLP-1 产品),但无公开寻求新药引进的表述。",
+    "evidence": [
+     {
+      "claim": "EMS 2026-08 起销售 liraglutide(肥胖用 Olire),预计比 Saxenda 便宜约 20%;并计划 2026 下半年巴西专利到期后推出仿制司美格鲁肽;Biomm 和 Cimed 也有意生产。",
+      "url": "https://neofeed.com.br/negocios/ems-sai-na-frente-e-lanca-primeira-caneta-para-emagrecer-generica-do-brasil/",
+      "title": "EMS sai na frente e lança primeira caneta para emagrecer genérica do Brasil",
+      "source_type": "trade_media",
+      "date": "2026-07",
+      "strength": "medium"
+     },
+     {
+      "claim": "标题报道:EMS 以 Ozivy 抢先进入巴西国产减重笔竞赛(正文未读取)。",
+      "url": "https://www.meioemensagem.com.br/marketing/com-ozivy-ems-sai-na-frente-na-corrida-da-caneta-nacional",
+      "title": "Com Ozivy, EMS sai na frente na corrida da caneta nacional",
+      "source_type": "trade_media",
+      "date": "2026-06",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "未见自有新型肥胖资产(检索范围内),以仿制 GLP-1 为主。",
+    "evidence": [
+     {
+      "claim": "EMS 2026-08 起销售 liraglutide(肥胖用 Olire),预计比 Saxenda 便宜约 20%;并计划 2026 下半年巴西专利到期后推出仿制司美格鲁肽;Biomm 和 Cimed 也有意生产。",
+      "url": "https://neofeed.com.br/negocios/ems-sai-na-frente-e-lanca-primeira-caneta-para-emagrecer-generica-do-brasil/",
+      "title": "EMS sai na frente e lança primeira caneta para emagrecer genérica do Brasil",
+      "source_type": "trade_media",
+      "date": "2026-07",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "主要为较弱/标题级信号,另有上市承诺;无寻求引进的信号。",
+    "evidence": [
+     {
+      "claim": "EMS 2026-08 起销售 liraglutide(肥胖用 Olire),预计比 Saxenda 便宜约 20%;并计划 2026 下半年巴西专利到期后推出仿制司美格鲁肽;Biomm 和 Cimed 也有意生产。",
+      "url": "https://neofeed.com.br/negocios/ems-sai-na-frente-e-lanca-primeira-caneta-para-emagrecer-generica-do-brasil/",
+      "title": "EMS sai na frente e lança primeira caneta para emagrecer genérica do Brasil",
+      "source_type": "trade_media",
+      "date": "2026-07",
+      "strength": "medium"
+     },
+     {
+      "claim": "标题报道:EMS 以 Ozivy 抢先进入巴西国产减重笔竞赛(正文未读取)。",
+      "url": "https://www.meioemensagem.com.br/marketing/com-ozivy-ems-sai-na-frente-na-corrida-da-caneta-nacional",
+      "title": "Com Ozivy, EMS sai na frente na corrida da caneta nacional",
+      "source_type": "trade_media",
+      "date": "2026-06",
+      "strength": "weak"
+     },
+     {
+      "claim": "标题报道:Anvisa 于 2026-08 授权巴西首个司美格鲁肽仿制药笔(正文未读取)。",
+      "url": "https://forbes.com.br/forbes-saude/2026/08/anvisa-autoriza-primeiro-generico-de-semaglutida-em-caneta-no-brasil/",
+      "title": "Anvisa autoriza primeiro genérico de semaglutida em caneta no Brasil",
+      "source_type": "trade_media",
+      "date": "2026-08",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "低价仿制路径与新药不匹配",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "EMS 2026-08 起销售 liraglutide(肥胖用 Olire),预计比 Saxenda 便宜约 20%;并计划 2026 下半年巴西专利到期后推出仿制司美格鲁肽;Biomm 和 Cimed 也有意生产。",
+      "url": "https://neofeed.com.br/negocios/ems-sai-na-frente-e-lanca-primeira-caneta-para-emagrecer-generica-do-brasil/",
+      "title": "EMS sai na frente e lança primeira caneta para emagrecer genérica do Brasil",
+      "source_type": "trade_media",
+      "date": "2026-07",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Hypera Pharma",
+  "country": "BR",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "Semavy (semaglutide)",
+    "mechanism": "GLP-1 受体激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal (仿制/国产,Mantecorp 品牌)",
+    "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/"
+   }
+  ],
+  "strategy_summary": "Hypera 把司美格鲁肽列为 2026 年主要增长押注,Semavy 已获 Anvisa 注册。它是巴西主要处方药/OTC 公司,但战略聚焦仿制 GLP-1,没有新药引进的公开信号。",
+  "why_buy": [
+   "把肥胖/GLP-1 作为 2026 主要增长押注",
+   "巴西医生与药房渠道广泛(OTC 与处方药)"
+  ],
+  "why_not": [
+   "核心是仿制司美格鲁肽,对新药引进兴趣未证实",
+   "已有产品占用资源,与新资产可能内部竞争"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-07-29",
+    "signal": "Semavy 获 Anvisa 注册",
+    "strength": "medium",
+    "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/"
+   },
+   {
+    "date": "2026-03-13",
+    "signal": "CEO 称司美格鲁肽是 2026 年主要押注",
+    "strength": "medium",
+    "url": "https://forbes.com.br/forbes-saude/2026/03/hypera-projeta-aceleracao-forte-de-vendas-e-tem-semaglutida-como-principal-aposta-em-2026/"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "巴西区域许可/联合推广",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "司美格鲁肽被点名为 2026 年主要押注,有实质投入;未明确寻求外部资产。",
+    "evidence": [
+     {
+      "claim": "Hypera CEO(2026-03-13):司美格鲁肽是 2026 年主要押注,认为巴西司美格鲁肽市场每年不低于 50 亿雷亚尔。",
+      "url": "https://forbes.com.br/forbes-saude/2026/03/hypera-projeta-aceleracao-forte-de-vendas-e-tem-semaglutida-como-principal-aposta-em-2026/",
+      "title": "Hypera projeta aceleração forte de vendas e tem semaglutida como principal aposta em 2026",
+      "source_type": "trade_media",
+      "date": "2026-03-13",
+      "strength": "medium"
+     },
+     {
+      "claim": "Hypera 的 Semavy(司美格鲁肽笔,Mantecorp 品牌)获 Anvisa 注册,预计约两个月内上架;未提及外部合作方或生产方。",
+      "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/",
+      "title": "Hypera lança Semavy",
+      "source_type": "trade_media",
+      "date": "2026-07-29",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "未见自有新型肥胖资产(检索范围内),仅有国产 GLP-1。",
+    "evidence": [
+     {
+      "claim": "Hypera 的 Semavy(司美格鲁肽笔,Mantecorp 品牌)获 Anvisa 注册,预计约两个月内上架;未提及外部合作方或生产方。",
+      "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/",
+      "title": "Hypera lança Semavy",
+      "source_type": "trade_media",
+      "date": "2026-07-29",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在给定情景并有需求标签证据时由脚本计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "两个中等信号(2026-03 战略押注、2026-07 获批)但均属仿制承诺,按量表为 3 偏保守;未寻求新药引进。",
+    "evidence": [
+     {
+      "claim": "Hypera CEO(2026-03-13):司美格鲁肽是 2026 年主要押注,认为巴西司美格鲁肽市场每年不低于 50 亿雷亚尔。",
+      "url": "https://forbes.com.br/forbes-saude/2026/03/hypera-projeta-aceleracao-forte-de-vendas-e-tem-semaglutida-como-principal-aposta-em-2026/",
+      "title": "Hypera projeta aceleração forte de vendas e tem semaglutida como principal aposta em 2026",
+      "source_type": "trade_media",
+      "date": "2026-03-13",
+      "strength": "medium"
+     },
+     {
+      "claim": "Hypera 的 Semavy(司美格鲁肽笔,Mantecorp 品牌)获 Anvisa 注册,预计约两个月内上架;未提及外部合作方或生产方。",
+      "url": "https://investidor10.com.br/amp/noticias/hypera-hype3-lanca-semavy-e-passa-a-atuar-no-mercado-de-glp-1-veja-121714/",
+      "title": "Hypera lança Semavy",
+      "source_type": "trade_media",
+      "date": "2026-07-29",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未找到可核实证据,记为未知",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "仿制 GLP-1 路线,对新药引进兴趣未证实",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Hypera CEO(2026-03-13):司美格鲁肽是 2026 年主要押注,认为巴西司美格鲁肽市场每年不低于 50 亿雷亚尔。",
+      "url": "https://forbes.com.br/forbes-saude/2026/03/hypera-projeta-aceleracao-forte-de-vendas-e-tem-semaglutida-como-principal-aposta-em-2026/",
+      "title": "Hypera projeta aceleração forte de vendas e tem semaglutida como principal aposta em 2026",
+      "source_type": "trade_media",
+      "date": "2026-03-13",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ }
+]

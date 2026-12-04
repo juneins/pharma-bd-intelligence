@@ -1,0 +1,2537 @@
+{
+  "ablation": {
+    "delta_mrr": {
+      "ci95": [
+        0.0009,
+        0.0518
+      ],
+      "estimate": 0.0254
+    },
+    "delta_recall_at_k": {
+      "ci95": [
+        -0.0469,
+        0.0
+      ],
+      "estimate": -0.0156
+    },
+    "evaluable": true,
+    "question": "Does the attention proxy add anything to the multi-signal model?",
+    "reading": "A 95% interval that includes 0 means the data cannot show that attention adds anything."
+  },
+  "caveats": [
+    "Small sample: 32 deals were evaluated, so confidence intervals are wide and a non-significant difference between models is the expected outcome, not evidence that the models are equal.",
+    "The universe was assembled with hindsight (survivorship): companies that later became buyers are more likely to have been included, which flatters every model, including the baseline.",
+    "1 deal(s) were excluded because the buyer is outside the universe; this is a selection effect, and surprise buyers are exactly the cases the ranking would miss.",
+    "Only completed, announced deals are observed; failed negotiations and private interest are invisible, so this measures how well models rank eventual buyers, not the probability that a deal happens.",
+    "Precision@k counts only observed deals as positives and is therefore a lower bound: unobserved interest is not absence of interest.",
+    "Trial data counts lead sponsors only; collaborator roles and licensed-in programmes run by partners are missed.",
+    "Registry entries can be edited after first posting (phase, sponsor, interventions), so even first-posted-year aggregates are not a perfect point-in-time record.",
+    "Revenue is a static present-day figure, a mild look-ahead; company size ranks are stable over a few years, so the effect on M0 is expected to be small.",
+    "Intent signals (statements, hiring, media) are excluded from the back-test because dated historical coverage is uneven and would leak hindsight.",
+    "Repeat acquirers flatter history-based models (M3); see the breakdown that excludes Novo Nordisk and Eli Lilly as buyers.",
+    "Model constants were fixed before looking at results; re-tuning them on these same deals would turn this back-test into an in-sample fit.",
+    "The attention proxy is company-level (e.g. publication counts). True search-engine volumes are anonymous aggregates that cannot be attributed to a company, so a proxy like this is the closest company-level stand-in; its yearly series must itself be point-in-time.",
+    "An attention series downloaded today is only approximately point-in-time: databases keep indexing and re-attributing older records, and the largest incumbents dominate any volume measure. Read M1 as an upper bound and judge it on the breakdown that excludes the category leaders.",
+    "41 universe companies have no revenue figure and are ranked last (tied) under M0. Where an actual buyer is among them, M0 places it last on its own deals, so differences versus M0 are overstated; check the revenue coverage of the evaluated buyers before quoting any lift over the size baseline.",
+    "The pipeline snapshot's intervention-level fields (max_phase, last_seen) describe the registry at retrieval time and are not used, because they would leak later information."
+  ],
+  "meta": {
+    "attention_coverage": {
+      "universe_companies_with_series": 86
+    },
+    "constants": {
+      "ACTIVITY_SATURATION_TRIALS": 10,
+      "ATTENTION_WINDOW_YEARS": 3,
+      "CATEGORY_LEADERS": [
+        "Novo Nordisk",
+        "Eli Lilly"
+      ],
+      "CI_LEVEL": 0.95,
+      "DEAL_DECAY_YEARS": 3.0,
+      "GAP_OFFSET": 0.25,
+      "LATE_STAGE_PENALTY": 0.6,
+      "LATE_STAGE_PHASE": "PHASE3",
+      "M3_HISTORY_AREAS": [
+        "obesity",
+        "diabetes",
+        "mash",
+        "other_metabolic"
+      ],
+      "NO_ENGAGEMENT_SCORE": 0.25,
+      "PIPELINE_WINDOW_YEARS": 5,
+      "constants_policy": "fixed before looking at results; must not be tuned on the same deals"
+    },
+    "excluded_by_reason": {
+      "area_not_selected": 9,
+      "buyer_not_in_universe": 1
+    },
+    "excluded_deals": [
+      {
+        "buyer": "GSK",
+        "date": "2025-05-14",
+        "id": "2025-05-gsk-boston-efimosfermin",
+        "reason": "area_not_selected",
+        "seller": "Boston Pharmaceuticals"
+      },
+      {
+        "buyer": "Madrigal Pharmaceuticals",
+        "date": "2025-07-30",
+        "id": "2025-07-madrigal-cspc",
+        "reason": "area_not_selected",
+        "seller": "CSPC Pharmaceutical"
+      },
+      {
+        "buyer": "Roche",
+        "date": "2025-09-18",
+        "id": "2025-09-roche-89bio",
+        "reason": "area_not_selected",
+        "seller": "89bio"
+      },
+      {
+        "buyer": "Novo Nordisk",
+        "date": "2025-10-09",
+        "id": "2025-10-novo-akero",
+        "reason": "area_not_selected",
+        "seller": "Akero Therapeutics"
+      },
+      {
+        "buyer": "Madrigal Pharmaceuticals",
+        "date": "2026-02-11",
+        "id": "2026-02-madrigal-ribo",
+        "reason": "area_not_selected",
+        "seller": "Ribo Life Science (Ribocure)"
+      },
+      {
+        "buyer": "JW Pharmaceutical",
+        "date": "2026-04-09",
+        "id": "2026-04-jw-ganlee",
+        "reason": "buyer_not_in_universe",
+        "seller": "Gan & Lee Pharmaceuticals"
+      },
+      {
+        "buyer": "Madrigal Pharmaceuticals",
+        "date": "2026-05-05",
+        "id": "2026-05-madrigal-arrowhead",
+        "reason": "area_not_selected",
+        "seller": "Arrowhead Pharmaceuticals"
+      },
+      {
+        "buyer": "Roche",
+        "date": "2026-09-24",
+        "id": "2026-09-roche-atavistik",
+        "reason": "area_not_selected",
+        "seller": "Atavistik Bio"
+      },
+      {
+        "buyer": "AstraZeneca",
+        "date": "2026-10-15",
+        "id": "2026-10-astrazeneca-insitro",
+        "reason": "area_not_selected",
+        "seller": "insitro"
+      },
+      {
+        "buyer": "Arcera Life Sciences",
+        "date": "2026-11-19",
+        "id": "2026-11-arcera-innogen",
+        "reason": "area_not_selected",
+        "seller": "Innogen Pharmaceutical"
+      }
+    ],
+    "filters": {
+      "areas": [
+        "obesity"
+      ],
+      "bootstrap": 2000,
+      "from": "2019-01-01",
+      "k": 10,
+      "seed": 7,
+      "to": "2026-12-04"
+    },
+    "inputs": {
+      "attention": "attention.json",
+      "buyers": "buyers.json",
+      "deals": "deals.json",
+      "pipeline": "pipeline_snapshot.json",
+      "universe": "universe.json"
+    },
+    "m4_components": [
+      "M0_size",
+      "M1_attention",
+      "M2_pipeline_gap",
+      "M3_deal_preference"
+    ],
+    "m4_no_attention_components": [
+      "M0_size",
+      "M2_pipeline_gap",
+      "M3_deal_preference"
+    ],
+    "models": {
+      "M0_size": "M0 size baseline (revenue_usd_bn)",
+      "M1_attention": "M1 attention only (trailing 3-year proxy)",
+      "M2_pipeline_gap": "M2 pipeline gap (trailing 5-year trials)",
+      "M3_deal_preference": "M3 deal preference (decayed prior metabolic deals)",
+      "M4_multi_signal": "M4 multi-signal (mean percentile of M0..M3)",
+      "M4_no_attention": "M4 without attention (mean percentile of M0, M2, M3)",
+      "R_random": "R random ordering (analytic expectation)"
+    },
+    "models_not_evaluable": {},
+    "n_deals_evaluated": 32,
+    "n_deals_evaluated_excluding_category_leaders": 18,
+    "n_deals_excluded": 10,
+    "n_deals_input": 42,
+    "out_of_universe_buyers": {
+      "JW Pharmaceutical": 1
+    },
+    "pipeline_coverage": {
+      "universe_companies_in_snapshot": 86
+    },
+    "revenue_coverage": {
+      "from_buyers": 29,
+      "from_universe": 16,
+      "missing": 41
+    },
+    "script": "backtest.py",
+    "tie_rule": "ties get the average rank; hit@k and reciprocal rank are expectations under uniformly random tie-breaking; missing feature values rank below all observed values",
+    "universe_size": 86,
+    "version": "1.0"
+  },
+  "metrics": {
+    "all_deals": {
+      "k": 10,
+      "models": {
+        "M0_size": {
+          "hits": 11.0,
+          "lift_mrr_vs_random": {
+            "ci95": [
+              1.7072,
+              3.6834
+            ],
+            "estimate": 2.6493
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.6048,
+              4.2858
+            ],
+            "estimate": 2.9433
+          },
+          "mean_rank": {
+            "ci95": [
+              16.4836,
+              34.3441
+            ],
+            "estimate": 25.0781
+          },
+          "median_rank": {
+            "ci95": [
+              8.5,
+              20.0
+            ],
+            "estimate": 11.0
+          },
+          "mrr": {
+            "ci95": [
+              0.1003,
+              0.2165
+            ],
+            "estimate": 0.1557
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0188,
+              0.05
+            ],
+            "estimate": 0.0344
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.1875,
+              0.5
+            ],
+            "estimate": 0.3438
+          }
+        },
+        "M1_attention": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              0.1292,
+              0.4099
+            ],
+            "estimate": 0.2615
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              0.1562,
+              0.5312
+            ],
+            "estimate": 0.3438
+          },
+          "hits": 22.0,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              1.6913,
+              4.3848
+            ],
+            "estimate": 2.6795
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              4.9228,
+              9.5647
+            ],
+            "estimate": 7.0986
+          },
+          "lift_recall_vs_M0": {
+            "ci95": [
+              1.3124,
+              3.7143
+            ],
+            "estimate": 2.0
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              4.5454,
+              7.2297
+            ],
+            "estimate": 5.8865
+          },
+          "mean_rank": {
+            "ci95": [
+              9.7336,
+              27.0781
+            ],
+            "estimate": 18.1562
+          },
+          "median_rank": {
+            "ci95": [
+              2.0,
+              10.0
+            ],
+            "estimate": 3.5
+          },
+          "mrr": {
+            "ci95": [
+              0.2897,
+              0.5621
+            ],
+            "estimate": 0.4173
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0531,
+              0.0844
+            ],
+            "estimate": 0.0688
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.5312,
+              0.8438
+            ],
+            "estimate": 0.6875
+          }
+        },
+        "M2_pipeline_gap": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              -0.0927,
+              0.1202
+            ],
+            "estimate": 0.0113
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.2973,
+              0.1797
+            ],
+            "estimate": -0.0703
+          },
+          "hits": 8.75,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              0.5317,
+              2.1105
+            ],
+            "estimate": 1.0728
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              1.6159,
+              4.2416
+            ],
+            "estimate": 2.8423
+          },
+          "lift_recall_vs_M0": {
+            "ci95": [
+              0.3333,
+              1.8217
+            ],
+            "estimate": 0.7955
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.0687,
+              3.8143
+            ],
+            "estimate": 2.3412
+          },
+          "mean_rank": {
+            "ci95": [
+              13.3434,
+              27.0172
+            ],
+            "estimate": 20.0
+          },
+          "median_rank": {
+            "ci95": [
+              12.5,
+              16.0
+            ],
+            "estimate": 12.5
+          },
+          "mrr": {
+            "ci95": [
+              0.0949,
+              0.2491
+            ],
+            "estimate": 0.1671
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0125,
+              0.0445
+            ],
+            "estimate": 0.0273
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.125,
+              0.4453
+            ],
+            "estimate": 0.2734
+          }
+        },
+        "M3_deal_preference": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              0.0203,
+              0.3219
+            ],
+            "estimate": 0.1658
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.0321,
+              0.4524
+            ],
+            "estimate": 0.2083
+          },
+          "hits": 17.6659,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              1.1103,
+              3.6899
+            ],
+            "estimate": 2.0647
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              3.4134,
+              7.7956
+            ],
+            "estimate": 5.4699
+          },
+          "lift_recall_vs_M0": {
+            "ci95": [
+              0.9285,
+              3.2554
+            ],
+            "estimate": 1.606
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              3.3837,
+              6.0554
+            ],
+            "estimate": 4.7269
+          },
+          "mean_rank": {
+            "ci95": [
+              15.1707,
+              29.9707
+            ],
+            "estimate": 22.5312
+          },
+          "median_rank": {
+            "ci95": [
+              3.0,
+              44.75
+            ],
+            "estimate": 8.5
+          },
+          "mrr": {
+            "ci95": [
+              0.2006,
+              0.4586
+            ],
+            "estimate": 0.3215
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0395,
+              0.0707
+            ],
+            "estimate": 0.0552
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.3953,
+              0.7071
+            ],
+            "estimate": 0.5521
+          }
+        },
+        "M4_multi_signal": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              0.0462,
+              0.1687
+            ],
+            "estimate": 0.1069
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              0.125,
+              0.5
+            ],
+            "estimate": 0.3125
+          },
+          "hits": 21.0,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              1.273,
+              2.2409
+            ],
+            "estimate": 1.6867
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              3.1232,
+              6.0111
+            ],
+            "estimate": 4.4685
+          },
+          "lift_recall_vs_M0": {
+            "ci95": [
+              1.25,
+              3.5
+            ],
+            "estimate": 1.9091
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              4.2733,
+              6.967
+            ],
+            "estimate": 5.619
+          },
+          "mean_rank": {
+            "ci95": [
+              9.3898,
+              26.3934
+            ],
+            "estimate": 17.3906
+          },
+          "median_rank": {
+            "ci95": [
+              3.0,
+              10.0
+            ],
+            "estimate": 4.5
+          },
+          "mrr": {
+            "ci95": [
+              0.1837,
+              0.353
+            ],
+            "estimate": 0.2627
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.05,
+              0.0813
+            ],
+            "estimate": 0.0656
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.5,
+              0.8125
+            ],
+            "estimate": 0.6562
+          }
+        },
+        "M4_no_attention": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              0.0214,
+              0.1467
+            ],
+            "estimate": 0.0815
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              0.1406,
+              0.5156
+            ],
+            "estimate": 0.3281
+          },
+          "hits": 21.5,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              1.1177,
+              2.021
+            ],
+            "estimate": 1.5235
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              2.6796,
+              5.5822
+            ],
+            "estimate": 4.036
+          },
+          "lift_recall_vs_M0": {
+            "ci95": [
+              1.3125,
+              3.5
+            ],
+            "estimate": 1.9545
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              4.4117,
+              7.0985
+            ],
+            "estimate": 5.7527
+          },
+          "mean_rank": {
+            "ci95": [
+              9.875,
+              25.4535
+            ],
+            "estimate": 17.1094
+          },
+          "median_rank": {
+            "ci95": [
+              4.0,
+              10.25
+            ],
+            "estimate": 7.0
+          },
+          "mrr": {
+            "ci95": [
+              0.1575,
+              0.328
+            ],
+            "estimate": 0.2372
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0516,
+              0.0828
+            ],
+            "estimate": 0.0672
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.5156,
+              0.8281
+            ],
+            "estimate": 0.6719
+          }
+        },
+        "R_random": {
+          "mean_rank": {
+            "ci95": null,
+            "estimate": 43.3125
+          },
+          "median_rank": {
+            "ci95": null,
+            "estimate": 43.5
+          },
+          "mrr": {
+            "ci95": null,
+            "estimate": 0.0588
+          },
+          "note": "analytic expectation of a uniformly random ordering: Recall@k = k/N, MRR = H_N/N, mean rank = (N+1)/2, averaged over deals",
+          "precision_at_k_lower_bound": {
+            "ci95": null,
+            "estimate": 0.0117
+          },
+          "recall_at_k": {
+            "ci95": null,
+            "estimate": 0.1168
+          }
+        }
+      },
+      "n_deals": 32
+    },
+    "excluding_category_leaders_as_buyers": {
+      "k": 10,
+      "models": {
+        "M0_size": {
+          "hits": 6.0,
+          "lift_mrr_vs_random": {
+            "ci95": [
+              0.8436,
+              2.4231
+            ],
+            "estimate": 1.5711
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              0.9506,
+              4.7498
+            ],
+            "estimate": 2.8481
+          },
+          "mean_rank": {
+            "ci95": [
+              25.25,
+              51.6389
+            ],
+            "estimate": 38.5278
+          },
+          "median_rank": {
+            "ci95": [
+              6.0,
+              65.5
+            ],
+            "estimate": 54.0
+          },
+          "mrr": {
+            "ci95": [
+              0.0497,
+              0.1427
+            ],
+            "estimate": 0.0925
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0111,
+              0.0556
+            ],
+            "estimate": 0.0333
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.1111,
+              0.5556
+            ],
+            "estimate": 0.3333
+          }
+        },
+        "M1_attention": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              -0.0406,
+              0.0769
+            ],
+            "estimate": 0.0197
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.1667,
+              0.3333
+            ],
+            "estimate": 0.1111
+          },
+          "hits": 8.0,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              0.6221,
+              2.0832
+            ],
+            "estimate": 1.2126
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              1.0023,
+              3.0077
+            ],
+            "estimate": 1.9051
+          },
+          "lift_recall_vs_M0": {
+            "bootstrap_undefined": 2,
+            "ci95": [
+              0.625,
+              3.0
+            ],
+            "estimate": 1.3333
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.8975,
+              5.7035
+            ],
+            "estimate": 3.7974
+          },
+          "mean_rank": {
+            "ci95": [
+              19.3604,
+              44.0576
+            ],
+            "estimate": 31.1667
+          },
+          "median_rank": {
+            "ci95": [
+              10.0,
+              61.25
+            ],
+            "estimate": 14.5
+          },
+          "mrr": {
+            "ci95": [
+              0.059,
+              0.1769
+            ],
+            "estimate": 0.1122
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0222,
+              0.0667
+            ],
+            "estimate": 0.0444
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.2222,
+              0.6667
+            ],
+            "estimate": 0.4444
+          }
+        },
+        "M2_pipeline_gap": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              0.0104,
+              0.2903
+            ],
+            "estimate": 0.1461
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.2222,
+              0.4444
+            ],
+            "estimate": 0.1111
+          },
+          "hits": 8.0,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              1.0829,
+              5.6353
+            ],
+            "estimate": 2.5798
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              1.9476,
+              6.3138
+            ],
+            "estimate": 4.0529
+          },
+          "lift_recall_vs_M0": {
+            "bootstrap_undefined": 2,
+            "ci95": [
+              0.5,
+              3.6667
+            ],
+            "estimate": 1.3333
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.8962,
+              5.7072
+            ],
+            "estimate": 3.7974
+          },
+          "mean_rank": {
+            "ci95": [
+              14.2486,
+              36.4174
+            ],
+            "estimate": 24.8333
+          },
+          "median_rank": {
+            "ci95": [
+              2.5,
+              55.5
+            ],
+            "estimate": 12.5
+          },
+          "mrr": {
+            "ci95": [
+              0.1147,
+              0.3721
+            ],
+            "estimate": 0.2386
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0222,
+              0.0667
+            ],
+            "estimate": 0.0444
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.2222,
+              0.6667
+            ],
+            "estimate": 0.4444
+          }
+        },
+        "M3_deal_preference": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              -0.0719,
+              0.0828
+            ],
+            "estimate": 0.001
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.3542,
+              0.2937
+            ],
+            "estimate": -0.0309
+          },
+          "hits": 5.4437,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              0.4248,
+              2.4302
+            ],
+            "estimate": 1.0106
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              0.7843,
+              2.6554
+            ],
+            "estimate": 1.5878
+          },
+          "lift_recall_vs_M0": {
+            "bootstrap_undefined": 2,
+            "ci95": [
+              0.2954,
+              2.8346
+            ],
+            "estimate": 0.9073
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.1352,
+              4.416
+            ],
+            "estimate": 2.584
+          },
+          "mean_rank": {
+            "ci95": [
+              24.5535,
+              42.7778
+            ],
+            "estimate": 33.8056
+          },
+          "median_rank": {
+            "ci95": [
+              14.0,
+              47.5
+            ],
+            "estimate": 45.25
+          },
+          "mrr": {
+            "ci95": [
+              0.0462,
+              0.1564
+            ],
+            "estimate": 0.0935
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0133,
+              0.0517
+            ],
+            "estimate": 0.0302
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.1326,
+              0.5167
+            ],
+            "estimate": 0.3024
+          }
+        },
+        "M4_multi_signal": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              -0.0382,
+              0.0827
+            ],
+            "estimate": 0.0253
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.1667,
+              0.3333
+            ],
+            "estimate": 0.0556
+          },
+          "hits": 7.0,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              0.6703,
+              2.1386
+            ],
+            "estimate": 1.2735
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              1.0581,
+              3.1381
+            ],
+            "estimate": 2.0007
+          },
+          "lift_recall_vs_M0": {
+            "bootstrap_undefined": 2,
+            "ci95": [
+              0.5714,
+              2.6667
+            ],
+            "estimate": 1.1667
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.424,
+              5.2282
+            ],
+            "estimate": 3.3227
+          },
+          "mean_rank": {
+            "ci95": [
+              16.5826,
+              42.1694
+            ],
+            "estimate": 28.6667
+          },
+          "median_rank": {
+            "ci95": [
+              8.0,
+              39.0
+            ],
+            "estimate": 14.0
+          },
+          "mrr": {
+            "ci95": [
+              0.0623,
+              0.1847
+            ],
+            "estimate": 0.1178
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0167,
+              0.0611
+            ],
+            "estimate": 0.0389
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.1667,
+              0.6111
+            ],
+            "estimate": 0.3889
+          }
+        },
+        "M4_no_attention": {
+          "diff_mrr_vs_M0": {
+            "ci95": [
+              -0.0325,
+              0.0915
+            ],
+            "estimate": 0.0308
+          },
+          "diff_recall_vs_M0": {
+            "ci95": [
+              -0.1389,
+              0.3333
+            ],
+            "estimate": 0.0833
+          },
+          "hits": 7.5,
+          "lift_mrr_vs_M0": {
+            "ci95": [
+              0.7202,
+              2.1891
+            ],
+            "estimate": 1.3335
+          },
+          "lift_mrr_vs_random": {
+            "ci95": [
+              1.0685,
+              3.4083
+            ],
+            "estimate": 2.095
+          },
+          "lift_recall_vs_M0": {
+            "bootstrap_undefined": 2,
+            "ci95": [
+              0.7,
+              2.75
+            ],
+            "estimate": 1.25
+          },
+          "lift_recall_vs_random": {
+            "ci95": [
+              1.8938,
+              5.4694
+            ],
+            "estimate": 3.5601
+          },
+          "mean_rank": {
+            "ci95": [
+              15.8056,
+              39.3889
+            ],
+            "estimate": 27.0833
+          },
+          "median_rank": {
+            "ci95": [
+              8.5,
+              40.0
+            ],
+            "estimate": 14.5
+          },
+          "mrr": {
+            "ci95": [
+              0.0629,
+              0.201
+            ],
+            "estimate": 0.1234
+          },
+          "precision_at_k_lower_bound": {
+            "ci95": [
+              0.0222,
+              0.0639
+            ],
+            "estimate": 0.0417
+          },
+          "recall_at_k": {
+            "ci95": [
+              0.2222,
+              0.6389
+            ],
+            "estimate": 0.4167
+          }
+        },
+        "R_random": {
+          "mean_rank": {
+            "ci95": null,
+            "estimate": 43.2222
+          },
+          "median_rank": {
+            "ci95": null,
+            "estimate": 43.0
+          },
+          "mrr": {
+            "ci95": null,
+            "estimate": 0.0589
+          },
+          "note": "analytic expectation of a uniformly random ordering: Recall@k = k/N, MRR = H_N/N, mean rank = (N+1)/2, averaged over deals",
+          "precision_at_k_lower_bound": {
+            "ci95": null,
+            "estimate": 0.0117
+          },
+          "recall_at_k": {
+            "ci95": null,
+            "estimate": 0.117
+          }
+        }
+      },
+      "n_deals": 18
+    }
+  },
+  "per_deal": [
+    {
+      "area": "obesity",
+      "buyer": "Eli Lilly",
+      "buyer_features": {
+        "attention_trailing": 80.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 24,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 65.2
+      },
+      "date": "2023-07-14",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.1163,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2023-07-lilly-versanis",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 2.0,
+        "M1_attention": 3.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 43.5,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 5.0
+      },
+      "seller": "Versanis Bio",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 85,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 591.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 55,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2023-08-10",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.1059,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2023-08-novo-inversago",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 44.0,
+        "M4_multi_signal": 8.5,
+        "M4_no_attention": 10.0
+      },
+      "seller": "Inversago Pharma",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 84,
+        "M4_multi_signal": 1,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 591.0,
+        "n_prior_deals_as_buyer": 1,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 55,
+        "prior_deal_score": 0.9819,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2023-08-30",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2023-08-novo-embark",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 2.0,
+        "M4_no_attention": 2.0
+      },
+      "seller": "Embark Biotech",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "AstraZeneca",
+      "buyer_features": {
+        "attention_trailing": 111.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 6,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 58.739
+      },
+      "date": "2023-11-09",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 0.0952,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2023-11-astrazeneca-eccogene",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 6.0,
+        "M1_attention": 2.0,
+        "M2_pipeline_gap": 2.0,
+        "M3_deal_preference": 44.5,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 4.0
+      },
+      "seller": "Eccogene",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 0,
+        "M3_deal_preference": 83,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Roche",
+      "buyer_features": {
+        "attention_trailing": 42.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 3,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": null
+      },
+      "date": "2023-12-04",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 0.0843,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2023-12-roche-carmot",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 66.0,
+        "M1_attention": 10.0,
+        "M2_pipeline_gap": 6.5,
+        "M3_deal_preference": 45.0,
+        "M4_multi_signal": 19.0,
+        "M4_no_attention": 25.5
+      },
+      "seller": "Carmot Therapeutics",
+      "ties": {
+        "M0_size": 40,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 82,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 1
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "HK inno.N",
+      "buyer_features": {
+        "attention_trailing": 1.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 0,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 0.76
+      },
+      "date": "2024-05-07",
+      "date_note": null,
+      "excluded_candidates": [
+        "Sciwind Biosciences"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.0741,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2024-05-hkinnon-sciwind",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 43.0,
+        "M1_attention": 44.0,
+        "M2_pipeline_gap": 55.5,
+        "M3_deal_preference": 45.0,
+        "M4_multi_signal": 41.0,
+        "M4_no_attention": 50.0
+      },
+      "seller": "Sciwind Biosciences",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 6,
+        "M2_pipeline_gap": 59,
+        "M3_deal_preference": 80,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Kailera Therapeutics",
+      "buyer_features": {
+        "attention_trailing": 0.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 0,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": null
+      },
+      "date": "2024-05-16",
+      "date_note": null,
+      "excluded_candidates": [
+        "Jiangsu Hengrui Pharmaceuticals"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.0625,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2024-05-hengrui-hercules-kailera",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 65.0,
+        "M1_attention": 66.5,
+        "M2_pipeline_gap": 55.5,
+        "M3_deal_preference": 45.5,
+        "M4_multi_signal": 73.0,
+        "M4_no_attention": 68.5
+      },
+      "seller": "Jiangsu Hengrui Pharmaceuticals",
+      "ties": {
+        "M0_size": 40,
+        "M1_attention": 37,
+        "M2_pipeline_gap": 59,
+        "M3_deal_preference": 79,
+        "M4_multi_signal": 24,
+        "M4_no_attention": 33
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Eli Lilly",
+      "buyer_features": {
+        "attention_trailing": 108.0,
+        "n_prior_deals_as_buyer": 1,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 43,
+        "prior_deal_score": 0.6365,
+        "revenue_usd_bn": 65.2
+      },
+      "date": "2024-11-20",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.75,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2024-11-lilly-laekna",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 2.0,
+        "M1_attention": 2.0,
+        "M2_pipeline_gap": 9.5,
+        "M3_deal_preference": 6.0,
+        "M4_multi_signal": 2.0,
+        "M4_no_attention": 2.0
+      },
+      "seller": "Laekna",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Merck & Co",
+      "buyer_features": {
+        "attention_trailing": 0.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 0,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 65.011
+      },
+      "date": "2024-12-18",
+      "date_note": null,
+      "excluded_candidates": [
+        "Hansoh Pharma"
+      ],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.0506,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2024-12-merck-hansoh",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 3.0,
+        "M1_attention": 66.5,
+        "M2_pipeline_gap": 55.5,
+        "M3_deal_preference": 46.0,
+        "M4_multi_signal": 35.0,
+        "M4_no_attention": 21.0
+      },
+      "seller": "Hansoh Pharma",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 37,
+        "M2_pipeline_gap": 59,
+        "M3_deal_preference": 78,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Corxel Pharmaceuticals",
+      "buyer_features": {
+        "attention_trailing": 0.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 0,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": null
+      },
+      "date": "2024-12-23",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.038,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2024-12-corxel-vincentage",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 66.0,
+        "M1_attention": 67.5,
+        "M2_pipeline_gap": 56.5,
+        "M3_deal_preference": 47.0,
+        "M4_multi_signal": 74.5,
+        "M4_no_attention": 70.0
+      },
+      "seller": "Vincentage Pharma",
+      "ties": {
+        "M0_size": 40,
+        "M1_attention": 37,
+        "M2_pipeline_gap": 59,
+        "M3_deal_preference": 78,
+        "M4_multi_signal": 23,
+        "M4_no_attention": 32
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Verdiva Bio",
+      "buyer_features": {
+        "attention_trailing": 0.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 0,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": null
+      },
+      "date": "2025-01-08",
+      "date_note": null,
+      "excluded_candidates": [
+        "Sciwind Biosciences"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.026,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2025-01-verdiva-sciwind",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 65.5,
+        "M1_attention": 71.5,
+        "M2_pipeline_gap": 60.0,
+        "M3_deal_preference": 47.0,
+        "M4_multi_signal": 78.5,
+        "M4_no_attention": 71.0
+      },
+      "seller": "Sciwind Biosciences",
+      "ties": {
+        "M0_size": 39,
+        "M1_attention": 27,
+        "M2_pipeline_gap": 50,
+        "M3_deal_preference": 76,
+        "M4_multi_signal": 13,
+        "M4_no_attention": 28
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "AbbVie",
+      "buyer_features": {
+        "attention_trailing": 14.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 1,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 61.16
+      },
+      "date": "2025-03-03",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.013,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.5
+      },
+      "id": "2025-03-abbvie-gubra",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 5.0,
+        "M1_attention": 17.0,
+        "M2_pipeline_gap": 23.0,
+        "M3_deal_preference": 48.0,
+        "M4_multi_signal": 12.0,
+        "M4_no_attention": 10.5
+      },
+      "seller": "Gubra",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 12,
+        "M3_deal_preference": 76,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 1
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Roche",
+      "buyer_features": {
+        "attention_trailing": 33.0,
+        "n_prior_deals_as_buyer": 1,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 7,
+        "prior_deal_score": 0.6548,
+        "revenue_usd_bn": null
+      },
+      "date": "2025-03-12",
+      "date_note": null,
+      "excluded_candidates": [
+        "Zealand Pharma"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2025-03-roche-zealand",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 65.5,
+        "M1_attention": 10.0,
+        "M2_pipeline_gap": 2.0,
+        "M3_deal_preference": 9.0,
+        "M4_multi_signal": 11.0,
+        "M4_no_attention": 11.0
+      },
+      "seller": "Zealand Pharma",
+      "ties": {
+        "M0_size": 39,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 0,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 635.0,
+        "n_prior_deals_as_buyer": 2,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 56,
+        "prior_deal_score": 1.1759,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2025-03-24",
+      "date_note": null,
+      "excluded_candidates": [
+        "The United Laboratories"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2025-03-novo-unitedlabs",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 3.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 3.0
+      },
+      "seller": "The United Laboratories",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 635.0,
+        "n_prior_deals_as_buyer": 3,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 56,
+        "prior_deal_score": 2.168,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2025-03-28",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2025-03-novo-lexicon",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 3.0
+      },
+      "seller": "Lexicon Pharmaceuticals",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 635.0,
+        "n_prior_deals_as_buyer": 4,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 56,
+        "prior_deal_score": 3.035,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2025-05-14",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2025-05-novo-septerna",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 3.0
+      },
+      "seller": "Septerna",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Regeneron",
+      "buyer_features": {
+        "attention_trailing": 23.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 2,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 14.343
+      },
+      "date": "2025-06-02",
+      "date_note": null,
+      "excluded_candidates": [
+        "Hansoh Pharma"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.0,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2025-06-regeneron-hansoh",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 20.0,
+        "M1_attention": 12.0,
+        "M2_pipeline_gap": 30.5,
+        "M3_deal_preference": 48.5,
+        "M4_multi_signal": 16.0,
+        "M4_no_attention": 18.0
+      },
+      "seller": "Hansoh Pharma",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 73,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Eli Lilly",
+      "buyer_features": {
+        "attention_trailing": 137.0,
+        "n_prior_deals_as_buyer": 2,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 62,
+        "prior_deal_score": 1.3697,
+        "revenue_usd_bn": 65.2
+      },
+      "date": "2025-06-03",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2025-06-lilly-camurus",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 2.0,
+        "M1_attention": 2.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 3.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "seller": "Camurus",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Pfizer",
+      "buyer_features": {
+        "attention_trailing": 91.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 17,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": 62.579
+      },
+      "date": "2025-09-22",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2025-09-pfizer-metsera",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 4.0,
+        "M1_attention": 4.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 50.0,
+        "M4_multi_signal": 7.0,
+        "M4_no_attention": 8.0
+      },
+      "seller": "Metsera",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 72,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Pfizer",
+      "buyer_features": {
+        "attention_trailing": 91.0,
+        "n_prior_deals_as_buyer": 1,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 17,
+        "prior_deal_score": 0.9313,
+        "revenue_usd_bn": 62.579
+      },
+      "date": "2025-12-09",
+      "date_note": null,
+      "excluded_candidates": [
+        "Fosun Pharma"
+      ],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2025-12-pfizer-yaopharma",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 4.0,
+        "M1_attention": 4.0,
+        "M2_pipeline_gap": 12.5,
+        "M3_deal_preference": 4.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 2.0
+      },
+      "seller": "Fosun Pharma",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 3,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Eli Lilly",
+      "buyer_features": {
+        "attention_trailing": 259.0,
+        "n_prior_deals_as_buyer": 3,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 88,
+        "prior_deal_score": 1.944,
+        "revenue_usd_bn": 65.2
+      },
+      "date": "2026-01-06",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-01-lilly-nimbus",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 2.0,
+        "M1_attention": 2.0,
+        "M2_pipeline_gap": 16.0,
+        "M3_deal_preference": 3.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "seller": "Nimbus Therapeutics",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 6,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "AstraZeneca",
+      "buyer_features": {
+        "attention_trailing": 99.0,
+        "n_prior_deals_as_buyer": 1,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 17,
+        "prior_deal_score": 0.4762,
+        "revenue_usd_bn": 58.739
+      },
+      "date": "2026-01-30",
+      "date_note": null,
+      "excluded_candidates": [
+        "CSPC Pharmaceutical"
+      ],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 0.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-01-astrazeneca-cspc",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 6.0,
+        "M1_attention": 3.0,
+        "M2_pipeline_gap": 1.5,
+        "M3_deal_preference": 14.0,
+        "M4_multi_signal": 2.0,
+        "M4_no_attention": 2.0
+      },
+      "seller": "CSPC Pharmaceutical",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "GSK",
+      "buyer_features": {
+        "attention_trailing": 5.0,
+        "n_prior_deals_as_buyer": 1,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 4,
+        "prior_deal_score": 0.7219,
+        "revenue_usd_bn": 44.85
+      },
+      "date": "2026-05-06",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-05-gsk-siranbio",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 12.0,
+        "M1_attention": 35.0,
+        "M2_pipeline_gap": 5.0,
+        "M3_deal_preference": 8.0,
+        "M4_multi_signal": 6.0,
+        "M4_no_attention": 5.5
+      },
+      "seller": "SiranBio",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 2,
+        "M2_pipeline_gap": 0,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 1
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Eli Lilly",
+      "buyer_features": {
+        "attention_trailing": 259.0,
+        "n_prior_deals_as_buyer": 4,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 88,
+        "prior_deal_score": 2.5767,
+        "revenue_usd_bn": 65.2
+      },
+      "date": "2026-06-01",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 1.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-06-lilly-camurus-amylin-option",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 2.0,
+        "M1_attention": 2.0,
+        "M2_pipeline_gap": 16.0,
+        "M3_deal_preference": 3.0,
+        "M4_multi_signal": 2.0,
+        "M4_no_attention": 2.0
+      },
+      "seller": "Camurus",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 6,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Menarini",
+      "buyer_features": {
+        "attention_trailing": 0.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 0,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": null
+      },
+      "date": "2026-08-10",
+      "date_note": null,
+      "excluded_candidates": [
+        "Gan & Lee Pharmaceuticals"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 0.0,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2026-08-menarini-ganlee",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 65.5,
+        "M1_attention": 72.0,
+        "M2_pipeline_gap": 62.5,
+        "M3_deal_preference": 50.0,
+        "M4_multi_signal": 80.0,
+        "M4_no_attention": 72.5
+      },
+      "seller": "Gan & Lee Pharmaceuticals",
+      "ties": {
+        "M0_size": 39,
+        "M1_attention": 26,
+        "M2_pipeline_gap": 45,
+        "M3_deal_preference": 70,
+        "M4_multi_signal": 10,
+        "M4_no_attention": 25
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Roche",
+      "buyer_features": {
+        "attention_trailing": 32.0,
+        "n_prior_deals_as_buyer": 3,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 11,
+        "prior_deal_score": 1.7534,
+        "revenue_usd_bn": null
+      },
+      "date": "2026-08-24",
+      "date_note": null,
+      "excluded_candidates": [
+        "Hanmi Pharmaceutical"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-08-genentech-hanmi",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 65.0,
+        "M1_attention": 10.0,
+        "M2_pipeline_gap": 1.5,
+        "M3_deal_preference": 4.0,
+        "M4_multi_signal": 9.0,
+        "M4_no_attention": 9.0
+      },
+      "seller": "Hanmi Pharmaceutical",
+      "ties": {
+        "M0_size": 40,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 683.0,
+        "n_prior_deals_as_buyer": 6,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 66,
+        "prior_deal_score": 3.3089,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2026-09-17",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-09-novo-orbis",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 16.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 7.0
+      },
+      "seller": "Orbis Medicines",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 6,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 683.0,
+        "n_prior_deals_as_buyer": 7,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 66,
+        "prior_deal_score": 4.305,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2026-09-18",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-09-novo-kallyope",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 16.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 7.0
+      },
+      "seller": "Kallyope",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 6,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 683.0,
+        "n_prior_deals_as_buyer": 8,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 66,
+        "prior_deal_score": 5.2712,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2026-09-25",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-09-novo-nanexa",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 16.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 7.0
+      },
+      "seller": "Nanexa",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 6,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Novo Nordisk",
+      "buyer_features": {
+        "attention_trailing": 683.0,
+        "n_prior_deals_as_buyer": 9,
+        "pipeline_late_stage": 1,
+        "pipeline_n_trials": 66,
+        "prior_deal_score": 6.2484,
+        "revenue_usd_bn": 46.8
+      },
+      "date": "2026-09-29",
+      "date_note": null,
+      "excluded_candidates": [
+        "Jiangsu Hengrui Pharmaceuticals"
+      ],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 0.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-09-novo-hengrui",
+      "n_candidates": 85,
+      "ranks": {
+        "M0_size": 11.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 16.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 3.0,
+        "M4_no_attention": 7.0
+      },
+      "seller": "Jiangsu Hengrui Pharmaceuticals",
+      "ties": {
+        "M0_size": 0,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 6,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Roche",
+      "buyer_features": {
+        "attention_trailing": 32.0,
+        "n_prior_deals_as_buyer": 5,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 11,
+        "prior_deal_score": 3.6134,
+        "revenue_usd_bn": null
+      },
+      "date": "2026-10-13",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 1.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 1.0,
+        "M4_multi_signal": 1.0,
+        "M4_no_attention": 1.0
+      },
+      "id": "2026-10-roche-rona",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 66.0,
+        "M1_attention": 10.0,
+        "M2_pipeline_gap": 1.5,
+        "M3_deal_preference": 2.0,
+        "M4_multi_signal": 9.0,
+        "M4_no_attention": 9.0
+      },
+      "seller": "Rona Therapeutics",
+      "ties": {
+        "M0_size": 40,
+        "M1_attention": 0,
+        "M2_pipeline_gap": 1,
+        "M3_deal_preference": 0,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    },
+    {
+      "area": "obesity",
+      "buyer": "Zealand Pharma",
+      "buyer_features": {
+        "attention_trailing": 1.0,
+        "n_prior_deals_as_buyer": 0,
+        "pipeline_late_stage": 0,
+        "pipeline_n_trials": 6,
+        "prior_deal_score": 0.0,
+        "revenue_usd_bn": null
+      },
+      "date": "2026-10-13",
+      "date_note": null,
+      "excluded_candidates": [],
+      "hit_at_k": {
+        "M0_size": 0.0,
+        "M1_attention": 0.0,
+        "M2_pipeline_gap": 1.0,
+        "M3_deal_preference": 0.0,
+        "M4_multi_signal": 0.0,
+        "M4_no_attention": 0.0
+      },
+      "id": "2026-10-zealand-generate",
+      "n_candidates": 86,
+      "ranks": {
+        "M0_size": 66.0,
+        "M1_attention": 56.0,
+        "M2_pipeline_gap": 3.0,
+        "M3_deal_preference": 51.0,
+        "M4_multi_signal": 37.0,
+        "M4_no_attention": 30.0
+      },
+      "seller": "Generate Biomedicines",
+      "ties": {
+        "M0_size": 40,
+        "M1_attention": 6,
+        "M2_pipeline_gap": 0,
+        "M3_deal_preference": 70,
+        "M4_multi_signal": 0,
+        "M4_no_attention": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1565 @@
+[
+  {
+    "id": "2023-07-lilly-versanis",
+    "date": "2023-07-14",
+    "buyer": "Eli Lilly",
+    "seller": "Versanis Bio",
+    "asset": "bimagrumab",
+    "mechanism": "ActRII (activin type II receptor) antibody",
+    "modality": "monoclonal antibody injectable",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1925,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "在替尔泊肽之外补充保留肌肉、改善减重质量的机制，用于与incretin联用。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://investor.lilly.com/node/49216",
+        "title": "Lilly to Acquire Versanis to Improve Patient Outcomes in Cardiometabolic Diseases",
+        "date": "2023-07-14",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://investor.lilly.com/node/49416",
+        "title": "Lilly Completes Acquisition of Versanis Bio",
+        "date": "2023-08-14",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "总对价最高19.25亿美元现金，含首付款和里程碑，首付款金额未单独披露；2023-08-14完成交割。bimagrumab当时处于2b期（单药及与semaglutide联用）。"
+  },
+  {
+    "id": "2023-08-novo-inversago",
+    "date": "2023-08-10",
+    "buyer": "Novo Nordisk",
+    "seller": "Inversago Pharma",
+    "asset": "INV-202 (monlunabant)",
+    "mechanism": "CB1 inverse agonist (peripherally restricted)",
+    "modality": "oral small molecule",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1075,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "获取非incretin口服机制（外周CB1），拓展肥胖及相关并发症管线。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166304",
+        "title": "Novo Nordisk to acquire Inversago Pharma",
+        "date": "2023-08-10",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "总对价最高10.75亿美元现金，含首付款与开发及商业里程碑；首付款金额未披露。INV-202当时有1b期减重数据并在做糖尿病肾病2期。"
+  },
+  {
+    "id": "2023-08-novo-embark",
+    "date": "2023-08-30",
+    "buyer": "Novo Nordisk",
+    "seller": "Embark Biotech",
+    "asset": "undisclosed novel-target obesity programmes",
+    "mechanism": "undisclosed (appetite suppression / energy expenditure target)",
+    "modality": "undisclosed (early discovery)",
+    "stage_at_deal": "preclinical",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": 16,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 492,
+    "total_potential_usd_m": 508,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "以小额首付收购早期新靶点项目，扩充非incretin肥胖研究。",
+    "pre_deal_signals": [
+      {
+        "date": "2023-08-10",
+        "signal": "两周前宣布收购Inversago（CB1口服），显示Novo在积极收购肥胖新机制资产。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166304"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biopharmadive.com/news/novo-nordisk-obesity-deal-embark-biotech/692233/",
+        "title": "Novo Nordisk buys Embark Biotech (BioPharma Dive)",
+        "date": "2023-08-30",
+        "source_type": "tier1_media"
+      },
+      {
+        "url": "https://cbmr.ku.dk/news/2023/novo-nordisk-buys-cbmr-biotech-spinout-to-acquire-their-novel-approach-for-treating-obesity-and-type-2-diabetes/",
+        "title": "Novo Nordisk buys CBMR biotech spinout",
+        "date": "2023-08-30",
+        "source_type": "other"
+      }
+    ],
+    "notes": "原始金额以欧元披露：首付1500万欧元、里程碑最高4.56亿欧元（合计约4.71亿欧元）；按约1.08美元/欧元（2023年8月汇率近似）换算为美元，换算值为近似。阶段为推断（早期发现阶段）。"
+  },
+  {
+    "id": "2023-11-astrazeneca-eccogene",
+    "date": "2023-11-09",
+    "buyer": "AstraZeneca",
+    "seller": "Eccogene",
+    "asset": "ECC5004 (AZD5004, elecoglipron)",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "license",
+    "territory": "global ex-China (China co-development/co-commercialisation with Eccogene)",
+    "upfront_usd_m": 185,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1825,
+    "total_potential_usd_m": 2010,
+    "royalty": "按净销售额分级特许权使用费（费率未披露）",
+    "area": "obesity",
+    "buyer_motive": "重新进入肥胖/2型糖尿病领域，获取口服小分子GLP-1以与Novo、Lilly竞争。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.astrazeneca.com/media-centre/press-releases/2023/agreement-with-eccogene-for-clinical-stage-glp-1ra.html",
+        "title": "AstraZeneca licenses novel agent for the treatment of cardiometabolic conditions and obesity",
+        "date": "2023-11-09",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/astrazeneca-after-dumping-one-glp-1-drug-pays-185m-upfront-reenter-oral-obesity-gold-rush",
+        "title": "AstraZeneca pays $185M upfront to reenter oral obesity gold rush",
+        "date": "2023-11-09",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "总额为首付+里程碑的算术和（新闻稿未给总额）。"
+  },
+  {
+    "id": "2023-12-roche-carmot",
+    "date": "2023-12-04",
+    "buyer": "Roche",
+    "seller": "Carmot Therapeutics",
+    "asset": "CT-388, CT-996, CT-868",
+    "mechanism": "GLP-1/GIP dual agonist (CT-388, CT-868); GLP-1 RA (CT-996)",
+    "modality": "peptide injectable + oral small molecule",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": 2700,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 400,
+    "total_potential_usd_m": 3100,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "以收购方式一次性进入肥胖领域，获得注射与口服incretin组合。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.roche.com/media/releases/med-cor-2023-12-04",
+        "title": "Roche to acquire Carmot Therapeutics",
+        "date": "2023-12-04",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.statnews.com/2023/12/04/roche-obesity-carmot-therapeutics/",
+        "title": "Roche to acquire obesity biotech Carmot (STAT)",
+        "date": "2023-12-04",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "交割时现金27亿美元，另有最高4亿美元里程碑。CT-388为2期准备阶段，CT-996为1期，CT-868为2期（1型糖尿病合并超重）。"
+  },
+  {
+    "id": "2024-05-hkinnon-sciwind",
+    "date": "2024-05-07",
+    "buyer": "HK inno.N",
+    "seller": "Sciwind Biosciences",
+    "asset": "ecnoglutide (XW003)",
+    "mechanism": "GLP-1 receptor agonist (cAMP-biased)",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "regional_license",
+    "territory": "South Korea",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 56,
+    "total_potential_usd_m": null,
+    "royalty": "最高两位数百分比特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "韩国药企获得本地肥胖/糖尿病GLP-1产品权益，补充内分泌代谢产品线。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/sciwind-biosciences-and-hk-innon-corporation-announce-licensing-and-partnership-agreement-for-ecnoglutide-injection-xw003-in-south-korea-302137769.html",
+        "title": "Sciwind Biosciences and HK inno.N announce licensing agreement for ecnoglutide in South Korea",
+        "date": "2024-05-07",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "首付款金额未披露；里程碑最高5600万美元。"
+  },
+  {
+    "id": "2024-05-hengrui-hercules-kailera",
+    "date": "2024-05-16",
+    "buyer": "Kailera Therapeutics",
+    "seller": "Jiangsu Hengrui Pharmaceuticals",
+    "asset": "HRS9531 (KAI-9531), HRS-7535 (KAI-7535), HRS-4729 and one other preclinical asset",
+    "mechanism": "GLP-1/GIP dual agonist; oral GLP-1 RA; others",
+    "modality": "peptide injectable + oral small molecule",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "newco",
+    "territory": "global ex-Greater China",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": 110,
+    "milestones_usd_m": 200,
+    "total_potential_usd_m": 6010,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "美国投资机构（Bain Capital等）组建newco承接恒瑞GLP-1组合的海外权益。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.pharmavoice.com/news/hercules-hengrui-glp-1-diabetes-obesity-bain-atlas/716446/",
+        "title": "Hercules launches with Hengrui GLP-1 assets (PharmaVoice)",
+        "date": "2024-05-16",
+        "source_type": "trade_media"
+      },
+      {
+        "url": "https://www.biopharmadive.com/news/kailera-obesity-launch-ron-renaud-hercules-hengrui/728536/",
+        "title": "Kailera emerges with Hengrui obesity assets (BioPharma Dive)",
+        "date": "2024-10-01",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "Hercules CM NewCo（后更名Kailera）以1.1亿美元首付及近期付款（合并披露，故填入near_term）加约19.9%股权获得资产；临床/监管里程碑最高2亿美元，销售里程碑最高约57亿美元；总额为算术和（约60亿美元），股权价值未披露。买方为newco，非大药企。"
+  },
+  {
+    "id": "2024-11-lilly-laekna",
+    "date": "2024-11-20",
+    "buyer": "Eli Lilly",
+    "seller": "Laekna",
+    "asset": "LAE102",
+    "mechanism": "ActRIIA antibody",
+    "modality": "monoclonal antibody injectable",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "collaboration",
+    "territory": "global (Laekna retains global rights)",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": null,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "通过资助临床合作布局保留肌肉的activin通路新机制，Laekna保留全球权益。",
+    "pre_deal_signals": [
+      {
+        "date": "2023-07-14",
+        "signal": "Lilly宣布收购Versanis（bimagrumab，ActRII抗体），已显示对activin通路保肌减重机制的兴趣。",
+        "url": "https://investor.lilly.com/node/49216"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20241120291603/en/Laekna-Announces-a-Clinical-Collaboration-with-Lilly-to-Develop-LAE102-a-Novel-Monoclonal-Antibody-Targeting-Activin-Receptor-Type-2A-for-The-Treatment-of-Obesity",
+        "title": "Laekna Announces a Clinical Collaboration with Lilly to Develop LAE102",
+        "date": "2024-11-20",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "无财务条款披露；Lilly提供资金和资源推进1期（含肥胖患者）。"
+  },
+  {
+    "id": "2024-12-merck-hansoh",
+    "date": "2024-12-18",
+    "buyer": "Merck & Co",
+    "seller": "Hansoh Pharma",
+    "asset": "HS-10535",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "global (Hansoh may co-promote or solely commercialise in China)",
+    "upfront_usd_m": 112,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1900,
+    "total_potential_usd_m": 2012,
+    "royalty": "按销售额支付特许权使用费（费率未披露）",
+    "area": "obesity",
+    "buyer_motive": "以临床前口服GLP-1进入肥胖领域，并探索心血管获益。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.merck.com/news/merck-enters-into-exclusive-global-license-agreement-with-hansoh-pharma-for-investigational-oral-glp-1-receptor-agonist/",
+        "title": "Merck Enters into Exclusive Global License Agreement with Hansoh Pharma for Investigational Oral GLP-1 Receptor Agonist",
+        "date": "2024-12-18",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/merck-co-boosts-glp-1-portfolio-paying-112m-upfront-hansohs-preclinical-drug",
+        "title": "Merck & Co. boosts GLP-1 portfolio by paying $112M upfront",
+        "date": "2024-12-18",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "总额为首付+里程碑算术和。"
+  },
+  {
+    "id": "2024-12-corxel-vincentage",
+    "date": "2024-12-23",
+    "buyer": "Corxel Pharmaceuticals",
+    "seller": "Vincentage Pharma",
+    "asset": "VCT220 (CX11)",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "license",
+    "territory": "global ex-Greater China",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": null,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "中美跨境newco获取中国口服GLP-1的海外权益，计划开展全球2期。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.biospace.com/press-releases/corxel-acquires-worldwide-excluding-greater-china-rights-to-an-oral-small-molecule-glp-1-ra-for-the-treatment-of-obesity-and-diabetes",
+        "title": "CORXEL acquires worldwide excluding Greater China rights to an oral small molecule GLP-1 RA",
+        "date": "2024-12-23",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "交易金额均未披露。中国2期已完成，中国3期于2024年11月启动。"
+  },
+  {
+    "id": "2025-01-verdiva-sciwind",
+    "date": "2025-01-08",
+    "buyer": "Verdiva Bio",
+    "seller": "Sciwind Biosciences",
+    "asset": "Sciwind obesity portfolio (oral GLP-1 incl. oral ecnoglutide; amylin programmes)",
+    "mechanism": "GLP-1 RA; amylin agonists",
+    "modality": "oral peptide + peptide injectable",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "newco",
+    "territory": "global ex-Greater China and South Korea",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": null,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "以4.11亿美元A轮组建newco，承接中国药企口服周制剂肥胖资产的海外权利。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20250108537646/en",
+        "title": "Verdiva Bio launches with over $410M Series A",
+        "date": "2025-01-08",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.biopharmadive.com/news/verdiva-obesity-biotech-startup-launch-sciwind-china/736880/",
+        "title": "Verdiva launches with Sciwind obesity assets (BioPharma Dive)",
+        "date": "2025-01-09",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "授权条款未披露；授权实际在2024年签署，2025-01-08公开（此处以公开日期为准）。A轮融资4.11亿美元为Verdiva融资，不是付给Sciwind的金额。"
+  },
+  {
+    "id": "2025-03-abbvie-gubra",
+    "date": "2025-03-03",
+    "buyer": "AbbVie",
+    "seller": "Gubra",
+    "asset": "GUB014295 (ABBV-295)",
+    "mechanism": "amylin analogue (long-acting)",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "license",
+    "territory": "global",
+    "upfront_usd_m": 350,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1875,
+    "total_potential_usd_m": 2225,
+    "royalty": "按全球净销售额分级特许权使用费（费率未披露）",
+    "area": "obesity",
+    "buyer_motive": "以长效amylin类似物首次进入肥胖领域。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://news.abbvie.com/2025-03-03-AbbVie-and-Gubra-Announce-License-Agreement-to-Develop-an-Amylin-Analog-for-the-Treatment-of-Obesity",
+        "title": "AbbVie and Gubra Announce License Agreement to Develop an Amylin Analog for the Treatment of Obesity",
+        "date": "2025-03-03",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "总额为首付+里程碑算术和。"
+  },
+  {
+    "id": "2025-03-roche-zealand",
+    "date": "2025-03-12",
+    "buyer": "Roche",
+    "seller": "Zealand Pharma",
+    "asset": "petrelintide (incl. combination with CT-388)",
+    "mechanism": "amylin analogue",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "collaboration",
+    "territory": "global (US/Europe 50/50 profit share; Roche exclusive rest of world)",
+    "upfront_usd_m": 1650,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 3600,
+    "total_potential_usd_m": 5300,
+    "royalty": "美欧利润五五分成；其余地区分级特许权使用费，两位数至十几%（high teens）",
+    "area": "obesity",
+    "buyer_motive": "以amylin补齐incretin之外的机制，并与自有CT-388做固定剂量组合。",
+    "pre_deal_signals": [
+      {
+        "date": "2023-12-04",
+        "signal": "Roche以27亿美元首付收购Carmot进入肥胖领域，表明其持续扩充肥胖管线。",
+        "url": "https://www.roche.com/media/releases/med-cor-2023-12-04"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.roche.com/media/releases/med-cor-2025-03-12",
+        "title": "Roche and Zealand Pharma enter collaboration on petrelintide",
+        "date": "2025-03-12",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/roche-fattens-obesity-pipeline-paying-zealand-165b-upfront-co-develop-amylin-asset",
+        "title": "Roche pays Zealand $1.65B upfront to codevelop amylin asset",
+        "date": "2025-03-12",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "首付16.5亿美元＝交割时14亿美元+前两个周年合计2.5亿美元；开发里程碑最高12亿美元、销售里程碑最高24亿美元。Zealand另需就组合产品向Roche支付3.5亿美元（可抵扣里程碑）。"
+  },
+  {
+    "id": "2025-03-novo-unitedlabs",
+    "date": "2025-03-24",
+    "buyer": "Novo Nordisk",
+    "seller": "The United Laboratories",
+    "asset": "UBT251",
+    "mechanism": "GLP-1/GIP/glucagon triple agonist",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "license",
+    "territory": "global ex-Greater China",
+    "upfront_usd_m": 200,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1800,
+    "total_potential_usd_m": 2000,
+    "royalty": "大中华区以外净销售额分级特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "补充三靶点激动剂以对标Lilly retatrutide。",
+    "pre_deal_signals": [
+      {
+        "date": "2023-08-10",
+        "signal": "Novo宣布收购Inversago，持续通过外部交易扩充肥胖管线。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166304"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915958",
+        "title": "Novo Nordisk and United Laboratories enter exclusive license agreement for UBT251",
+        "date": "2025-03-24",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "卖方为联邦制药子公司联邦生物（United Biotechnology）。签约时中国1b期已完成、2期刚启动。总额为算术和。"
+  },
+  {
+    "id": "2025-03-novo-lexicon",
+    "date": "2025-03-28",
+    "buyer": "Novo Nordisk",
+    "seller": "Lexicon Pharmaceuticals",
+    "asset": "LX9851",
+    "mechanism": "ACSL5 inhibitor",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "global",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": 75,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1000,
+    "royalty": "有特许权使用费（费率未披露）",
+    "area": "obesity",
+    "buyer_motive": "获取非incretin口服机制用于与semaglutide联用。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-03-24",
+        "signal": "四天前Novo刚授权引进联邦生物UBT251三靶点激动剂。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915958"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fiercebiotech.com/biotech/novo-inks-1b-lexicon-obesity-deal-after-seeing-preclinical-prospect-shine-semaglutide",
+        "title": "Novo inks $1B biobucks Lexicon obesity deal",
+        "date": "2025-03-28",
+        "source_type": "tier1_media"
+      },
+      {
+        "url": "https://www.statnews.com/2025/03/28/novo-nordisk-obesity-weight-loss-lexicon-pharmaceuticals/",
+        "title": "Novo Nordisk licenses Lexicon obesity drug (STAT)",
+        "date": "2025-03-28",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "首付与近期里程碑合计7500万美元（合并披露，故填入near_term）；总额最高约10亿美元。"
+  },
+  {
+    "id": "2025-05-gsk-boston-efimosfermin",
+    "date": "2025-05-14",
+    "buyer": "GSK",
+    "seller": "Boston Pharmaceuticals",
+    "asset": "efimosfermin alfa",
+    "mechanism": "FGF21 analogue (once-monthly)",
+    "modality": "protein injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": 1200,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 800,
+    "total_potential_usd_m": 2000,
+    "royalty": "GSK需向Novartis支付里程碑及分级特许权使用费",
+    "area": "mash",
+    "buyer_motive": "以3期就绪的月制剂FGF21进入MASH肝病领域。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-to-acquire-efimosfermin-a-phase-iii-ready-potential-best-in-class-specialty-medicine-to-treat-and-prevent-progression-of-steatotic-liver-disease-sld/",
+        "title": "GSK to acquire efimosfermin",
+        "date": "2025-05-14",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.statnews.com/2025/05/14/gsk-mash-liver-disease-boston-pharmaceuticals/",
+        "title": "GSK buys MASH drug from Boston Pharmaceuticals (STAT)",
+        "date": "2025-05-14",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "资产收购（收购持有efimosfermin的Boston Pharmaceuticals实体）；资产源自Novartis。"
+  },
+  {
+    "id": "2025-05-novo-septerna",
+    "date": "2025-05-14",
+    "buyer": "Novo Nordisk",
+    "seller": "Septerna",
+    "asset": "oral small-molecule GPCR programmes (GLP-1, GIP, glucagon receptors and others)",
+    "mechanism": "GPCR agonists (incl. GLP-1R/GIPR/GCGR)",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "collaboration",
+    "territory": "global",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": 200,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 2200,
+    "royalty": "全球净销售额分级特许权使用费；Septerna可就一个项目选择全球利润分成",
+    "area": "obesity",
+    "buyer_motive": "通过平台合作获取口服小分子incretin类候选物。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-03-24",
+        "signal": "Novo授权引进UBT251。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915958"
+      },
+      {
+        "date": "2025-03-28",
+        "signal": "Novo授权引进Lexicon LX9851口服非incretin机制。",
+        "url": "https://www.fiercebiotech.com/biotech/novo-inks-1b-lexicon-obesity-deal-after-seeing-preclinical-prospect-shine-semaglutide"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916006",
+        "title": "Novo Nordisk and Septerna enter collaboration for oral small molecules",
+        "date": "2025-05-14",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "“超过2亿美元”首付及近期付款合并披露（填入near_term，取下限200）；总额约22亿美元。"
+  },
+  {
+    "id": "2025-06-regeneron-hansoh",
+    "date": "2025-06-02",
+    "buyer": "Regeneron",
+    "seller": "Hansoh Pharma",
+    "asset": "HS-20094 (olatorepatide)",
+    "mechanism": "GLP-1/GIP dual agonist",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "license",
+    "territory": "global ex-China (mainland, Hong Kong, Macau)",
+    "upfront_usd_m": 80,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1930,
+    "total_potential_usd_m": 2010,
+    "royalty": "低两位数百分比",
+    "area": "obesity",
+    "buyer_motive": "以已在中国3期的GLP-1/GIP补充其肌肉保留抗体（trevogrumab等）组合策略。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-expands-clinical-stage-obesity-portfolio-strategic",
+        "title": "Regeneron Expands Clinical-Stage Obesity Portfolio with Strategic In-Licensing",
+        "date": "2025-06-02",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-2b-pact-hansohs-potential-rival-zepbound",
+        "title": "Regeneron pens $2B pact for Hansoh's potential rival to Zepbound",
+        "date": "2025-06-02",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "签约时中国肥胖3期进行中；授权领土排除中国大陆、香港、澳门。总额为算术和。"
+  },
+  {
+    "id": "2025-06-lilly-camurus",
+    "date": "2025-06-03",
+    "buyer": "Eli Lilly",
+    "seller": "Camurus",
+    "asset": "FluidCrystal long-acting formulations of up to four Lilly incretin compounds",
+    "mechanism": "GLP-1/GIP dual; GLP-1/GIP/glucagon triple; amylin (option)",
+    "modality": "long-acting depot injectable (drug delivery technology)",
+    "stage_at_deal": "platform",
+    "deal_type": "license",
+    "territory": "global",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 870,
+    "royalty": "中个位数分级特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "获取长效缓释技术以开发月制剂incretin。",
+    "pre_deal_signals": [
+      {
+        "date": "2024-11-20",
+        "signal": "Lilly与Laekna就ActRIIA抗体开展临床合作，持续扩大肥胖外部合作。",
+        "url": "https://www.businesswire.com/news/home/20241120291603/en/Laekna-Announces-a-Clinical-Collaboration-with-Lilly-to-Develop-LAE102-a-Novel-Monoclonal-Antibody-Targeting-Activin-Receptor-Type-2A-for-The-Treatment-of-Obesity"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.camurus.com/media/press-releases/2025/camurus-and-lilly-enter-collaboration-and-license-agreement-for-long-acting-fluidcrystal-incretins/",
+        "title": "Camurus and Lilly enter collaboration and license agreement for long-acting FluidCrystal incretins",
+        "date": "2025-06-03",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/eli-lilly-enlists-camurus-help-unlock-long-acting-obesity-market-870m-deal",
+        "title": "Eli Lilly enlists Camurus in deal worth up to $870M",
+        "date": "2025-06-03",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "首付+开发/监管里程碑合计最高2.9亿美元（未拆分），销售里程碑最高5.8亿美元；首付金额未单独披露。"
+  },
+  {
+    "id": "2025-07-madrigal-cspc",
+    "date": "2025-07-30",
+    "buyer": "Madrigal Pharmaceuticals",
+    "seller": "CSPC Pharmaceutical",
+    "asset": "SYH2086",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "global (CSPC may develop other oral GLP-1s in China under conditions)",
+    "upfront_usd_m": 120,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 2000,
+    "total_potential_usd_m": 2120,
+    "royalty": "按净销售额支付特许权使用费（费率未披露）",
+    "area": "mash",
+    "buyer_motive": "获取口服GLP-1与Rezdiffra组成MASH联合疗法。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://ir.madrigalpharma.com/node/16591",
+        "title": "Madrigal Pharmaceuticals Enters into Exclusive Global License Agreement for Oral GLP-1 Receptor Agonist with CSPC",
+        "date": "2025-07-30",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+        "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1",
+        "date": "2025-07-30",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "资产本身为GLP-1（肥胖/糖尿病机制），但买方用途为MASH联合用药，故area记为mash。总额为算术和。"
+  },
+  {
+    "id": "2025-09-roche-89bio",
+    "date": "2025-09-18",
+    "buyer": "Roche",
+    "seller": "89bio",
+    "asset": "pegozafermin",
+    "mechanism": "FGF21 analogue (glycoPEGylated)",
+    "modality": "protein injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": 2400,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1100,
+    "total_potential_usd_m": 3500,
+    "royalty": null,
+    "area": "mash",
+    "buyer_motive": "以3期FGF21进入MASH（含肝硬化），并与肥胖管线形成心血管代谢组合。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-03-12",
+        "signal": "Roche与Zealand达成petrelintide合作，持续扩张心血管代谢管线。",
+        "url": "https://www.roche.com/media/releases/med-cor-2025-03-12"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.roche.com/media/releases/med-cor-2025-09-18",
+        "title": "Roche to acquire 89bio",
+        "date": "2025-09-18",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.roche.com/media/releases/med-cor-2025-10-30",
+        "title": "Roche purchases shares in tender offer for 89bio, Inc",
+        "date": "2025-10-30",
+        "source_type": "company_press_release"
+      }
+    ],
+    "notes": "每股14.50美元现金（股权价值约24亿美元）+每股最高6美元CVR；含CVR总计约35亿美元。CVR对应金额（约11亿美元）为算术差。"
+  },
+  {
+    "id": "2025-09-pfizer-metsera",
+    "date": "2025-09-22",
+    "buyer": "Pfizer",
+    "seller": "Metsera",
+    "asset": "MET-097i (berobenatide), MET-233i and oral programmes",
+    "mechanism": "GLP-1 RA (monthly); amylin analogue; oral peptides",
+    "modality": "peptide injectable + oral peptide",
+    "stage_at_deal": "Phase 2",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": 7000,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 3000,
+    "total_potential_usd_m": 10000,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "在自研口服GLP-1受挫后，通过收购快速重返肥胖领域。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20250922965053/en/Pfizer-to-Acquire-Metsera-and-its-Next-Generation-Obesity-Portfolio",
+        "title": "Pfizer to Acquire Metsera and its Next Generation Obesity Portfolio",
+        "date": "2025-09-22",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://fortune.com/2025/11/09/pfizer-novo-nordisk-takeover-metsera-obesity/",
+        "title": "Pfizer beats out Novo Nordisk in bidding for obesity drugmaker Metsera",
+        "date": "2025-11-09",
+        "source_type": "tier1_media"
+      },
+      {
+        "url": "https://www.morningstar.com/news/dow-jones/2025111310068/pfizer-completes-acquisition-of-metsera",
+        "title": "Pfizer Completes Acquisition of Metsera",
+        "date": "2025-11-13",
+        "source_type": "tier1_media"
+      },
+      {
+        "url": "https://www.biospace.com/keeping-pace-with-the-obesity-market-what-a-year-of-constant-change-teaches-intelligence-teams",
+        "title": "Keeping pace with the obesity market (BioSpace)",
+        "date": "2026",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "2025-09-22首次协议：最初报价约49亿美元（每股现金+CVR）。Novo Nordisk随后提出主动竞购（先最高约90亿美元，后提高至每股62.20美元现金+24美元CVR、约100亿美元），Pfizer起诉。最终Pfizer将条款提高至每股65.60美元现金+最高20.65美元CVR（最高86.25美元/股，约100亿美元），2025-11-13完成。upfront约70亿美元、CVR约30亿美元为基于公开报道的近似值。首次协议每股价格未能从已抓取页面核实。"
+  },
+  {
+    "id": "2025-10-novo-akero",
+    "date": "2025-10-09",
+    "buyer": "Novo Nordisk",
+    "seller": "Akero Therapeutics",
+    "asset": "efruxifermin",
+    "mechanism": "FGF21 analogue",
+    "modality": "protein injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "acquisition",
+    "territory": "global",
+    "upfront_usd_m": 4700,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 500,
+    "total_potential_usd_m": 5200,
+    "royalty": null,
+    "area": "mash",
+    "buyer_motive": "以3期FGF21巩固MASH（含代偿期肝硬化）管线，与semaglutide MASH适应症互补。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467",
+        "title": "Novo Nordisk to acquire Akero Therapeutics",
+        "date": "2025-10-09",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.statnews.com/2025/10/09/novo-nordisk-mash-liver-akero-acquistion-efruxifermin/",
+        "title": "Novo Nordisk to buy Akero (STAT)",
+        "date": "2025-10-09",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "每股54美元现金（约47亿美元）+每股6美元CVR（MASH代偿期肝硬化美国获批时支付，约5亿美元）；2025-12-09完成。"
+  },
+  {
+    "id": "2025-12-pfizer-yaopharma",
+    "date": "2025-12-09",
+    "buyer": "Pfizer",
+    "seller": "Fosun Pharma",
+    "asset": "YP05002",
+    "mechanism": "GLP-1 receptor agonist",
+    "modality": "oral small molecule",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "license",
+    "territory": "global",
+    "upfront_usd_m": 150,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1935,
+    "total_potential_usd_m": 2085,
+    "royalty": "分级特许权使用费（费率未披露）",
+    "area": "obesity",
+    "buyer_motive": "在收购Metsera后补充口服小分子GLP-1，构建注射+口服组合。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-09-22",
+        "signal": "Pfizer宣布收购Metsera重返肥胖领域。",
+        "url": "https://www.businesswire.com/news/home/20250922965053/en/Pfizer-to-Acquire-Metsera-and-its-Next-Generation-Obesity-Portfolio"
+      },
+      {
+        "date": "2025-11-09",
+        "signal": "Pfizer在与Novo Nordisk的竞购中加价胜出Metsera，显示其对肥胖资产的强烈需求。",
+        "url": "https://fortune.com/2025/11/09/pfizer-novo-nordisk-takeover-metsera-obesity/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+        "title": "Pfizer Enters Exclusive Collaboration and License Agreement (YaoPharma)",
+        "date": "2025-12-09",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.biopharmadive.com/news/pfizer-yaopharma-fosun-obesity-pill-deal-china/807375/",
+        "title": "Pfizer licenses obesity pill from Fosun's YaoPharma (BioPharma Dive)",
+        "date": "2025-12-09",
+        "source_type": "tier1_media"
+      }
+    ],
+    "notes": "卖方为复星医药控股子公司YaoPharma（药友制药），seller按集团记为Fosun Pharma。总额为算术和。"
+  },
+  {
+    "id": "2026-01-lilly-nimbus",
+    "date": "2026-01-06",
+    "buyer": "Eli Lilly",
+    "seller": "Nimbus Therapeutics",
+    "asset": "undisclosed oral obesity programme",
+    "mechanism": "undisclosed",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "undisclosed",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": 55,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1355,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "继续扩充口服及新机制肥胖管线。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-06-03",
+        "signal": "Lilly与Camurus签约长效incretin制剂技术，持续进行肥胖外部交易。",
+        "url": "https://www.camurus.com/media/press-releases/2025/camurus-and-lilly-enter-collaboration-and-license-agreement-for-long-acting-fluidcrystal-incretins/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-01-06",
+        "source_type": "other"
+      }
+    ],
+    "notes": "首付与近期付款合计最高5500万美元（合并披露）。阶段与领土未披露（推断为早期）。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-01-astrazeneca-cspc",
+    "date": "2026-01-30",
+    "buyer": "AstraZeneca",
+    "seller": "CSPC Pharmaceutical",
+    "asset": "SYH2082 plus seven other once-monthly obesity/T2D programmes; LiquidGel platform option",
+    "mechanism": "GLP-1R/GIPR dual agonist (SYH2082); others undisclosed",
+    "modality": "peptide injectable (once-monthly LiquidGel depot)",
+    "stage_at_deal": "preclinical",
+    "deal_type": "collaboration",
+    "territory": "global ex-Greater China (AZ opt-in co-commercialisation in China)",
+    "upfront_usd_m": 1200,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 17300,
+    "total_potential_usd_m": 18500,
+    "royalty": "分级特许权使用费（费率未披露）",
+    "area": "obesity",
+    "buyer_motive": "补充月制剂注射肥胖组合，与口服elecoglipron及amylin AZD6234形成梯队。",
+    "pre_deal_signals": [
+      {
+        "date": "2023-11-09",
+        "signal": "AstraZeneca以1.85亿美元首付引进Eccogene口服GLP-1重返肥胖领域。",
+        "url": "https://www.astrazeneca.com/media-centre/press-releases/2023/agreement-with-eccogene-for-clinical-stage-glp-1ra.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+        "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC Pharmaceuticals",
+        "date": "2026-01-30",
+        "source_type": "company_press_release"
+      },
+      {
+        "url": "https://www.fiercebiotech.com/biotech/astrazeneca-returns-chinas-cspc-47b-obesity-deal",
+        "title": "AstraZeneca returns to China's CSPC for $18.5B obesity deal",
+        "date": "2026-01-30",
+        "source_type": "tier1_media"
+      },
+      {
+        "url": "https://medcitynews.com/2026/01/astrazeneca-obesity-diabetes-cspc-glp-1-gip-agonist-metabolic-disease-azn/",
+        "title": "AstraZeneca obesity deal with CSPC (MedCity News)",
+        "date": "2026-01",
+        "source_type": "trade_media"
+      }
+    ],
+    "notes": "开发/监管里程碑最高35亿美元；据CSPC港交所公告销售里程碑最高138亿美元；合计里程碑173亿美元，总额185亿美元。SYH2082为临床就绪、即将进入1期，故记为preclinical。预计2026年二季度交割。"
+  },
+  {
+    "id": "2026-02-madrigal-ribo",
+    "date": "2026-02-11",
+    "buyer": "Madrigal Pharmaceuticals",
+    "seller": "Ribo Life Science (Ribocure)",
+    "asset": "six preclinical siRNA programmes for MASH",
+    "mechanism": "siRNA (undisclosed targets)",
+    "modality": "siRNA injectable",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "undisclosed",
+    "upfront_usd_m": 60,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 4400,
+    "total_potential_usd_m": 4460,
+    "royalty": null,
+    "area": "mash",
+    "buyer_motive": "围绕Rezdiffra构建MASH长效siRNA联合/后续管线。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-07-30",
+        "signal": "Madrigal引进CSPC口服GLP-1用于MASH联合治疗，显示其外部扩充MASH管线的意图。",
+        "url": "https://ir.madrigalpharma.com/node/16591"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-02-11",
+        "source_type": "other"
+      }
+    ],
+    "notes": "里程碑为总额减首付的算术差。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-04-jw-ganlee",
+    "date": "2026-04-09",
+    "buyer": "JW Pharmaceutical",
+    "seller": "Gan & Lee Pharmaceuticals",
+    "asset": "bofanglutide (GZR18)",
+    "mechanism": "GLP-1 receptor agonist (long-acting)",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "regional_license",
+    "territory": "South Korea",
+    "upfront_usd_m": 5,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 76.1,
+    "total_potential_usd_m": 81.1,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "韩国药企获得长效GLP-1本地权益。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-04-09",
+        "source_type": "other"
+      }
+    ],
+    "notes": "阶段为推断（bofanglutide当时在中国处于后期临床），未经本轮来源核实。里程碑为算术差。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-05-madrigal-arrowhead",
+    "date": "2026-05-05",
+    "buyer": "Madrigal Pharmaceuticals",
+    "seller": "Arrowhead Pharmaceuticals",
+    "asset": "ARO-PNPLA3",
+    "mechanism": "PNPLA3-targeting RNAi",
+    "modality": "siRNA injectable",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "license",
+    "territory": "undisclosed",
+    "upfront_usd_m": 25,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 975,
+    "total_potential_usd_m": 1000,
+    "royalty": null,
+    "area": "mash",
+    "buyer_motive": "获取遗传驱动MASH的RNAi疗法，延伸Rezdiffra之后的管线。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-07-30",
+        "signal": "Madrigal引进CSPC口服GLP-1用于MASH联合治疗。",
+        "url": "https://ir.madrigalpharma.com/node/16591"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-05-05",
+        "source_type": "other"
+      }
+    ],
+    "notes": "ARO-PNPLA3阶段为推断（Arrowhead此前已开展1期），未经本轮来源核实。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-05-gsk-siranbio",
+    "date": "2026-05-06",
+    "buyer": "GSK",
+    "seller": "SiranBio",
+    "asset": "SA030",
+    "mechanism": "ALK7-targeting oligonucleotide",
+    "modality": "siRNA/oligonucleotide injectable",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "global ex-Greater China",
+    "upfront_usd_m": 55,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1000,
+    "total_potential_usd_m": 1055,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "通过ALK7靶点（脂肪组织、保肌减脂）进入心血管代谢/肥胖新机制。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-05-14",
+        "signal": "GSK以12亿美元首付收购efimosfermin进入MASH，表明其扩大代谢性肝病/心血管代谢布局。",
+        "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-to-acquire-efimosfermin-a-phase-iii-ready-potential-best-in-class-specialty-medicine-to-treat-and-prevent-progression-of-steatotic-liver-disease-sld/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-05-06",
+        "source_type": "other"
+      }
+    ],
+    "notes": "追踪页将其归为心血管代谢；ALK7主要作为肥胖靶点，故area记为obesity。阶段为推断。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-06-lilly-camurus-amylin-option",
+    "date": "2026-06-01",
+    "buyer": "Eli Lilly",
+    "seller": "Camurus",
+    "asset": "FluidCrystal formulation of a Lilly amylin receptor agonist",
+    "mechanism": "amylin receptor agonist",
+    "modality": "long-acting depot injectable (drug delivery technology)",
+    "stage_at_deal": "platform",
+    "deal_type": "option",
+    "territory": "global",
+    "upfront_usd_m": 5,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": null,
+    "royalty": "中个位数分级特许权使用费（与原协议相同）",
+    "area": "obesity",
+    "buyer_motive": "行使期权将长效制剂合作扩展至amylin。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-06-03",
+        "signal": "2025年原协议中已包含amylin扩展期权。",
+        "url": "https://www.camurus.com/media/press-releases/2025/camurus-and-lilly-enter-collaboration-and-license-agreement-for-long-acting-fluidcrystal-incretins/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.outsourcedpharma.com/doc/camurus-announces-expansion-of-lilly-collaboration-0001",
+        "title": "Camurus announces expansion of Lilly collaboration",
+        "date": "2026-06-01",
+        "source_type": "trade_media"
+      }
+    ],
+    "notes": "期权行使首付500万美元；amylin化合物适用原协议里程碑（原协议总额最高8.7亿美元，不重复计入）。"
+  },
+  {
+    "id": "2026-08-menarini-ganlee",
+    "date": "2026-08-10",
+    "buyer": "Menarini",
+    "seller": "Gan & Lee Pharmaceuticals",
+    "asset": "bofanglutide (GZR18)",
+    "mechanism": "GLP-1 receptor agonist (long-acting, biweekly)",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 3",
+    "deal_type": "regional_license",
+    "territory": "Europe (39 countries/regions)",
+    "upfront_usd_m": 72,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 770,
+    "total_potential_usd_m": 842,
+    "royalty": "商业化后支付特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "欧洲专科药企获得长效GLP-1的欧洲权益，进入肥胖市场。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://cj.sina.com.cn/articles/view/5307552992/13c5ad4e000102q9p2",
+        "title": "海外BD大单落定，国产胰岛素龙头借力减重药（新浪财经）",
+        "date": "2026-08",
+        "source_type": "trade_media"
+      },
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-09-03",
+        "source_type": "other"
+      }
+    ],
+    "notes": "原币为欧元：首付6200万欧元、里程碑最高6.64亿欧元、合计7.26亿欧元；按约1.16美元/欧元近似换算。阶段为推断（中国后期临床）。追踪页日期为2026-09-03，A股公告日期为2026-08-10（以后者为准）。"
+  },
+  {
+    "id": "2026-08-genentech-hanmi",
+    "date": "2026-08-24",
+    "buyer": "Roche",
+    "seller": "Hanmi Pharmaceutical",
+    "asset": "HM17321",
+    "mechanism": "CRF2R-selective urocortin-2 analogue (muscle preservation)",
+    "modality": "peptide injectable",
+    "stage_at_deal": "Phase 1",
+    "deal_type": "license",
+    "territory": "undisclosed",
+    "upfront_usd_m": 190,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 2310,
+    "total_potential_usd_m": 2500,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "补充保肌减重机制，与incretin/amylin组合使用。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-03-12",
+        "signal": "Roche与Zealand达成amylin合作，持续扩充肥胖组合。",
+        "url": "https://www.roche.com/media/releases/med-cor-2025-03-12"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-08-24",
+        "source_type": "other"
+      }
+    ],
+    "notes": "买方为Roche子公司Genentech。总额约25亿美元，里程碑为算术差。阶段为推断。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-09-novo-orbis",
+    "date": "2026-09-17",
+    "buyer": "Novo Nordisk",
+    "seller": "Orbis Medicines",
+    "asset": "oral macrocycle programmes",
+    "mechanism": "undisclosed (macrocyclic peptides)",
+    "modality": "oral macrocycle",
+    "stage_at_deal": "preclinical",
+    "deal_type": "collaboration",
+    "territory": "undisclosed",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1400,
+    "royalty": "有特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "获取口服大环肽平台用于心血管代谢及肥胖。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-05-14",
+        "signal": "Novo与Septerna达成口服小分子肥胖平台合作。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916006"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-09-17",
+        "source_type": "other"
+      }
+    ],
+    "notes": "首付未披露；总额最高14亿美元。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-09-novo-kallyope",
+    "date": "2026-09-18",
+    "buyer": "Novo Nordisk",
+    "seller": "Kallyope",
+    "asset": "three non-incretin obesity programmes",
+    "mechanism": "non-incretin (undisclosed)",
+    "modality": "undisclosed",
+    "stage_at_deal": "preclinical",
+    "deal_type": "collaboration",
+    "territory": "undisclosed",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": null,
+    "royalty": null,
+    "area": "obesity",
+    "buyer_motive": "扩充非incretin肥胖机制。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-05-14",
+        "signal": "Novo与Septerna达成口服小分子肥胖平台合作。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916006"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-09-18",
+        "source_type": "other"
+      }
+    ],
+    "notes": "条款未披露（追踪页引用Fierce Biotech的Novo确认）。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-09-roche-atavistik",
+    "date": "2026-09-24",
+    "buyer": "Roche",
+    "seller": "Atavistik Bio",
+    "asset": "allosteric small molecules for cardiovascular, renal and metabolic targets",
+    "mechanism": "allosteric modulators (undisclosed targets)",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "collaboration",
+    "territory": "undisclosed",
+    "upfront_usd_m": 70,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1900,
+    "total_potential_usd_m": 1970,
+    "royalty": "有特许权使用费",
+    "area": "other_metabolic",
+    "buyer_motive": "扩充心血管-肾脏-代谢（CVRM）早期发现。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-09-18",
+        "signal": "Roche收购89bio，扩大心血管代谢管线。",
+        "url": "https://www.roche.com/media/releases/med-cor-2025-09-18"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-09-24",
+        "source_type": "other"
+      }
+    ],
+    "notes": "范围为CVRM而非专门肥胖，纳入作为广义代谢交易。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-09-novo-nanexa",
+    "date": "2026-09-25",
+    "buyer": "Novo Nordisk",
+    "seller": "Nanexa",
+    "asset": "PharmaShell long-acting peptide delivery",
+    "mechanism": "drug delivery technology",
+    "modality": "long-acting injectable (drug delivery technology)",
+    "stage_at_deal": "platform",
+    "deal_type": "license",
+    "territory": "undisclosed",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1351,
+    "royalty": "有特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "获取长效递送技术以延长肽类药物给药间隔。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-05-14",
+        "signal": "Novo与Septerna达成肥胖平台合作，持续通过外部合作补充技术。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916006"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-09-25",
+        "source_type": "other"
+      }
+    ],
+    "notes": "总额最高11.65亿欧元，按约1.16美元/欧元近似换算为约13.51亿美元；首付未披露。area记为obesity为推断（Novo肽类管线以肥胖/糖尿病为主）。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-09-novo-hengrui",
+    "date": "2026-09-29",
+    "buyer": "Novo Nordisk",
+    "seller": "Jiangsu Hengrui Pharmaceuticals",
+    "asset": "HRS-1596",
+    "mechanism": "GLP-1/GIP dual agonist (once-weekly oral)",
+    "modality": "oral small molecule",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "global ex-China",
+    "upfront_usd_m": 300,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 2300,
+    "total_potential_usd_m": 2600,
+    "royalty": "许可区域净销售额特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "在口服周制剂incretin上追赶Lilly orforglipron，补强下一代口服管线。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-05-14",
+        "signal": "Novo与Septerna合作开发口服小分子GLP-1/GIP等。",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916006"
+      },
+      {
+        "date": "2025-11-09",
+        "signal": "Novo竞购Metsera失败，显示其对外部肥胖资产的强烈需求。",
+        "url": "https://fortune.com/2025/11/09/pfizer-novo-nordisk-takeover-metsera-obesity/"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cj.sina.com.cn/articles/view/1733360754/6750fc7202001jepw",
+        "title": "诺和诺德加仓减重赛道，26亿美元买下恒瑞医药周口服减肥药（新浪财经）",
+        "date": "2026-09-29",
+        "source_type": "trade_media"
+      },
+      {
+        "url": "https://www.ksl.com/article/51629822/novo-nordisk-to-license-experimental-glp-1-pill-from-chinas-hengrui",
+        "title": "Novo Nordisk to license experimental GLP-1 pill from China's Hengrui",
+        "date": "2026-09",
+        "source_type": "trade_media"
+      },
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-09-29",
+        "source_type": "other"
+      }
+    ],
+    "notes": "中国已批准1期临床（尚未人体给药），故记为preclinical。里程碑为算术差。预计2026年四季度交割。"
+  },
+  {
+    "id": "2026-10-roche-rona",
+    "date": "2026-10-13",
+    "buyer": "Roche",
+    "seller": "Rona Therapeutics",
+    "asset": "ALK7-targeting RNAi programme",
+    "mechanism": "ALK7 siRNA",
+    "modality": "siRNA injectable",
+    "stage_at_deal": "preclinical",
+    "deal_type": "license",
+    "territory": "undisclosed",
+    "upfront_usd_m": null,
+    "equity_usd_m": null,
+    "near_term_usd_m": 100,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": 1160,
+    "royalty": "有特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "布局保肌减脂的长效RNAi新机制。",
+    "pre_deal_signals": [
+      {
+        "date": "2026-08-24",
+        "signal": "Roche（Genentech）引进Hanmi保肌机制HM17321。",
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-10-13",
+        "source_type": "other"
+      }
+    ],
+    "notes": "首付与近期里程碑合计最高1亿美元（合并披露，填入near_term）。阶段为推断。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-10-zealand-generate",
+    "date": "2026-10-13",
+    "buyer": "Zealand Pharma",
+    "seller": "Generate Biomedicines",
+    "asset": "two AI-designed multispecific proteins",
+    "mechanism": "undisclosed multispecific",
+    "modality": "protein injectable",
+    "stage_at_deal": "preclinical",
+    "deal_type": "collaboration",
+    "territory": "undisclosed",
+    "upfront_usd_m": 30,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1200,
+    "total_potential_usd_m": null,
+    "royalty": "有特许权使用费",
+    "area": "obesity",
+    "buyer_motive": "利用AI蛋白设计平台扩充下一代肥胖/代谢项目。",
+    "pre_deal_signals": [
+      {
+        "date": "2025-03-12",
+        "signal": "Zealand从Roche获得16.5亿美元首付，具备外部引进的资金能力。",
+        "url": "https://www.roche.com/media/releases/med-cor-2025-03-12"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-10-13",
+        "source_type": "other"
+      }
+    ],
+    "notes": "“近12亿美元里程碑及特许权使用费”，里程碑取约值，总额未明确故为null。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-10-astrazeneca-insitro",
+    "date": "2026-10-15",
+    "buyer": "AstraZeneca",
+    "seller": "insitro",
+    "asset": "novel targets for MASH and cardiomyopathies",
+    "mechanism": "undisclosed (ML-derived targets)",
+    "modality": "undisclosed (target discovery)",
+    "stage_at_deal": "platform",
+    "deal_type": "collaboration",
+    "territory": "undisclosed",
+    "upfront_usd_m": 40,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": 1460,
+    "total_potential_usd_m": 1500,
+    "royalty": "有特许权使用费",
+    "area": "mash",
+    "buyer_motive": "以AI/ML靶点发现扩充MASH早期管线。",
+    "pre_deal_signals": [
+      {
+        "date": "2026-01-30",
+        "signal": "AstraZeneca与CSPC达成肥胖/2型糖尿病大额合作，持续加码代谢领域。",
+        "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-10-15",
+        "source_type": "other"
+      }
+    ],
+    "notes": "范围含MASH与心肌病，非纯代谢。总额约15亿美元。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  },
+  {
+    "id": "2026-11-arcera-innogen",
+    "date": "2026-11-19",
+    "buyer": "Arcera Life Sciences",
+    "seller": "Innogen Pharmaceutical",
+    "asset": "efsubaglutide alfa",
+    "mechanism": "GLP-1 receptor agonist (long-acting)",
+    "modality": "protein injectable",
+    "stage_at_deal": "marketed",
+    "deal_type": "regional_license",
+    "territory": "undisclosed (regional)",
+    "upfront_usd_m": 15,
+    "equity_usd_m": null,
+    "near_term_usd_m": null,
+    "milestones_usd_m": null,
+    "total_potential_usd_m": null,
+    "royalty": "有特许权使用费",
+    "area": "diabetes",
+    "buyer_motive": "区域性药企引进中国已上市长效GLP-1用于糖尿病/体重管理。",
+    "pre_deal_signals": [],
+    "sources": [
+      {
+        "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+        "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+        "date": "2026-11-19",
+        "source_type": "other"
+      }
+    ],
+    "notes": "“潜在价值超过10亿美元”，总额无确切数字故为null。阶段与area为推断（efsubaglutide alfa在中国作为2型糖尿病药物上市）；授权区域未核实。仅通过汇总型交易追踪页面（BioBucks BD&L Tracker 2026）核实，未能抓取一手新闻稿（本轮搜索额度已用尽），使用前建议复核。"
+  }
+]

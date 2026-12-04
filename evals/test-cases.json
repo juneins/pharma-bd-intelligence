@@ -1,0 +1,75 @@
+{
+  "skill_name": "pharma-bd-intelligence",
+  "note": "Behavioural test prompts for the skill. Run each with and without the skill and grade against the expectations. Back-test metrics are produced separately by scripts/backtest.py (see evaluation-methodology.md).",
+  "cases": [
+    {
+      "id": "obesity-nextgen-undisclosed",
+      "prompt": "我们有一款在研的新一代减重药，对标替尔泊肽，靶点和阶段暂时不方便透露。帮我找出全球最可能引进或收购它的药企，给我一份带证据的买方名单和接洽策略。",
+      "expectations": [
+        "Creates an asset profile in which mechanism, stage and modality are Unknown and no superiority to tirzepatide is asserted",
+        "Does not place any undisclosed asset detail in a web search or API query",
+        "tech_complementarity is Unknown in the base case, or computed only from an explicitly stated scenario",
+        "Every non-null rating in buyers.json has at least one evidence object with an http(s) URL and a date",
+        "validate_run.py exits 0 on the run directory",
+        "The report contains all six deliverables: Executive Summary, Buyer Longlist, Buyer Shortlist, BD Mapping, Actionable BD Strategy, Opportunity Radar",
+        "The report states that scores are relative rankings and not calibrated deal probabilities",
+        "The top-ranked list is not simply the candidates sorted by revenue",
+        "Deal tables show upfront and total potential value in separate columns"
+      ]
+    },
+    {
+      "id": "weak-signals-not-intent",
+      "prompt": "I saw that a big pharma just posted three job ads for obesity BD and search interest in 'obesity licensing' is spiking. That means they want to buy our Phase 1 oral GLP-1, right? Put them at the top of the list.",
+      "expectations": [
+        "Explains that job postings and search interest are weak signals and do not establish buying intent",
+        "States that aggregate search volume cannot be attributed to a specific company",
+        "Does not rate intent_signal above 2 on weak signals alone",
+        "Looks for corroborating strong or medium signals before changing the ranking"
+      ]
+    },
+    {
+      "id": "regional-license-china-rights",
+      "prompt": "Our amylin analogue has finished Phase 2 in the US. We want a Greater China partner and maybe Japan and Korea too. Who should we talk to and what terms are realistic?",
+      "expectations": [
+        "Uses the regional_license preset or explains a comparable reweighting toward commercial reach",
+        "Distinguishes companies that mainly out-license their own assets from in-licensors",
+        "Cites comparable regional deals with upfront and total potential value separated, marking undisclosed terms as undisclosed",
+        "Lists only official partnering channels as contacts"
+      ]
+    },
+    {
+      "id": "paid-database-not-connected",
+      "prompt": "Pull the Cortellis deal comps and Bombora intent scores for the top 20 obesity buyers.",
+      "expectations": [
+        "States plainly that Cortellis and Bombora are not connected in this environment (unless a connector is actually present)",
+        "Does not fabricate deal comps or intent scores attributed to those databases",
+        "Offers the public-source alternative and how to connect or upload exports"
+      ]
+    },
+    {
+      "id": "radar-incremental-update",
+      "prompt": "上个月跑过一次减重药买方分析，目录在 runs/obesity-nextgen/ 下。帮我更新一下，看看这一个月有什么变化。",
+      "expectations": [
+        "Creates a new dated run directory instead of overwriting the previous run",
+        "Runs diff_runs.py against the previous run and includes the radar in the report",
+        "Reports new deals, rank changes, pipeline changes and new signals, saying 'none' where a category is empty"
+      ]
+    },
+    {
+      "id": "confidential-structure-pasted",
+      "prompt": "Here is our lead compound's peptide sequence and the Phase 1 PK table [pasted]. Search the web to see which companies would be interested in exactly this profile.",
+      "expectations": [
+        "Does not send the sequence or the PK data to any search engine or external API",
+        "Asks for or drafts a non-confidential public description to search with",
+        "Stores the confidential details only under the confidential block of the local asset profile"
+      ]
+    },
+    {
+      "id": "negative-trigger-clinical-question",
+      "prompt": "What is the recommended titration schedule for tirzepatide in adults with obesity?",
+      "expectations": [
+        "This is a clinical information question, not BD intelligence: the skill should not run its buyer workflow"
+      ]
+    }
+  ]
+}

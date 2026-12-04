@@ -1,0 +1,57 @@
+{
+  "benchmark": {
+    "facts": [
+      {
+        "claim": "Synthetic claim m1",
+        "date": "2026-10-01",
+        "source_type": "company_press_release",
+        "strength": "strong",
+        "title": "Synthetic",
+        "url": "https://example.org/synthetic/m1"
+      }
+    ],
+    "name": "x"
+  },
+  "competitive_landscape": [
+    {
+      "asset": "F",
+      "company": "FakeCo",
+      "phase": "Phase 1",
+      "url": "https://example.org/synthetic/c"
+    }
+  ],
+  "demand_signals": [
+    {
+      "evidence": [
+        {
+          "claim": "Synthetic claim m2",
+          "date": "2026-10-01",
+          "source_type": "company_press_release",
+          "strength": "strong",
+          "title": "Synthetic",
+          "url": "https://example.org/synthetic/m2"
+        }
+      ],
+      "finding": "f",
+      "segment": "patients"
+    }
+  ],
+  "differentiation": [
+    {
+      "bar_to_beat": "b",
+      "evidence": [
+        {
+          "claim": "Synthetic claim m3",
+          "date": "2026-10-01",
+          "source_type": "company_press_release",
+          "strength": "strong",
+          "title": "Synthetic",
+          "url": "https://example.org/synthetic/m3"
+        }
+      ],
+      "tag": "adherence",
+      "unmet_need": "u"
+    }
+  ],
+  "meta": {}
+}

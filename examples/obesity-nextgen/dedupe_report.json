@@ -1,0 +1,206 @@
+{
+  "duplicates_removed": 13,
+  "evidence_in": 720,
+  "evidence_malformed": 0,
+  "evidence_missing_date": 36,
+  "evidence_missing_url": 0,
+  "evidence_out": 707,
+  "input_files": [
+    "parts/buyers_g1.json",
+    "parts/buyers_g2.json",
+    "parts/buyers_g3.json",
+    "parts/buyers_g4.json",
+    "parts/buyers_g5.json",
+    "parts/buyers_seed_from_deals.json"
+  ],
+  "merged_companies": [],
+  "missing_date_items": [
+    {
+      "claim": "endpoints报道bayer高管在讨论裁员、管线空白时涉及肥胖话题(正文付费,具体立场未能核实)。",
+      "company": "Bayer",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "endpoints报道bayer高管在讨论裁员、管线空白时涉及肥胖话题(正文付费,具体立场未能核实)。",
+      "company": "Bayer",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "石药英文官网“交流与合作”页面称其积极寻求各类合作机会,仅列出通用联系方式cspc@cspc.cn,无专门bd邮箱。",
+      "company": "CSPC Pharmaceutical",
+      "dimension": "financial_capacity"
+    },
+    {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向:glp-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "company": "Eli Lilly",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向:glp-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "company": "Eli Lilly",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向:glp-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "company": "Eli Lilly",
+      "dimension": "need_tags"
+    },
+    {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向:glp-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "company": "Eli Lilly",
+      "dimension": "need_tags"
+    },
+    {
+      "claim": "礼来官方合作页面在心血管代谢领域列出寻求的方向:glp-1/肠促胰素口服或注射的联用疗法、保留瘦体重、能量消耗、线粒体健康及体重维持/设定点调节。",
+      "company": "Eli Lilly",
+      "dimension": "need_tags"
+    },
+    {
+      "claim": "gsk官网合作兴趣领域列出呼吸、hiv、疫苗、全球健康和肿瘤,未提及代谢或肥胖。",
+      "company": "GSK",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "gsk官网合作兴趣领域列出呼吸、hiv、疫苗、全球健康和肿瘤,未提及代谢或肥胖。",
+      "company": "GSK",
+      "dimension": "negative_factors"
+    },
+    {
+      "claim": "hdm1002片剂中国超重/肥胖成人iii期(nct06885021)由华东医药(中美华东)申办。",
+      "company": "Huadong Medicine",
+      "dimension": "pipeline_gap"
+    },
+    {
+      "claim": "hdm1005注射液非糖尿病肥胖成人ii期(nct06886126)由华东医药申办,正在招募。",
+      "company": "Huadong Medicine",
+      "dimension": "pipeline_gap"
+    },
+    {
+      "claim": "hdm1002片剂中国超重/肥胖成人iii期(nct06885021)由华东医药(中美华东)申办。",
+      "company": "Huadong Medicine",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "fierce称恒瑞主要是授权方(bms、gsk、novo、kailera),并采用newco模式;该文未讨论恒瑞的引进交易。",
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "dimension": "commercial_reach"
+    },
+    {
+      "claim": "fierce称恒瑞主要是授权方(bms、gsk、novo、kailera),并采用newco模式;该文未讨论恒瑞的引进交易。",
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "dimension": "deal_history"
+    },
+    {
+      "claim": "口服glp-1小分子hrs-7535在中国两项iii期(肥胖、2型糖尿病)均达主要终点,肥胖组最高减重约10.9%;恒瑞保留大中华区权益。",
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "dimension": "pipeline_gap"
+    },
+    {
+      "claim": "口服glp-1小分子hrs-7535在中国两项iii期(肥胖、2型糖尿病)均达主要终点,肥胖组最高减重约10.9%;恒瑞保留大中华区权益。",
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "口服glp-1小分子hrs-7535在中国两项iii期(肥胖、2型糖尿病)均达主要终点,肥胖组最高减重约10.9%;恒瑞保留大中华区权益。",
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "dimension": "negative_factors"
+    },
+    {
+      "claim": "fierce称恒瑞主要是授权方(bms、gsk、novo、kailera),并采用newco模式;该文未讨论恒瑞的引进交易。",
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "dimension": "negative_factors"
+    },
+    {
+      "claim": "卖方研究(new street)认为sanofi凭借心血管代谢开发经验、美国以外代谢业务和生产能力,可能用现金获取amylin类肥胖资产(分析师观点,非公司表态",
+      "company": "Sanofi",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "shionogi 官网合作亮点页面仅列出 eli lilly(始于 1909 年)与 oncotherapy science 两个合作方,没有代谢/肥胖相关交易",
+      "company": "Shionogi",
+      "dimension": "deal_history"
+    },
+    {
+      "claim": "bioworld 报道 shionogi 披露了用于肥胖和糖尿病的新型 glp-1r 激动剂(仅标题可见,正文未能读取)。",
+      "company": "Shionogi",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "scrip 报道标题指出 shionogi 正在补强管线(正文未能读取)。",
+      "company": "Shionogi",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "shionogi 官网合作亮点页面仅列出 eli lilly(始于 1909 年)与 oncotherapy science 两个合作方,没有代谢/肥胖相关交易",
+      "company": "Shionogi",
+      "dimension": "pipeline_gap"
+    },
+    {
+      "claim": "bioworld 报道 shionogi 披露了用于肥胖和糖尿病的新型 glp-1r 激动剂(仅标题可见,正文未能读取)。",
+      "company": "Shionogi",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "shionogi 欧洲战略合作页面表示其寻求引进与授出两类合作,全球合作伙伴超过 50 家,但页面未给出具体联系方式。",
+      "company": "Shionogi",
+      "dimension": "strategy_fit"
+    },
+    {
+      "claim": "shionogi 官网合作亮点页面仅列出 eli lilly(始于 1909 年)与 oncotherapy science 两个合作方,没有代谢/肥胖相关交易",
+      "company": "Shionogi",
+      "dimension": "negative_factors"
+    },
+    {
+      "claim": "中国生物制药公告:tqf3250(口服偏向型glp-1受体激动剂)临床试验申请获nmpa及fda批准(据标题)。",
+      "company": "Sino Biopharmaceutical",
+      "dimension": "pipeline_gap"
+    },
+    {
+      "claim": "fierce报道verdiva砍掉入组仅8/120人的glp-1切换维持期2期试验,称其资金雄厚;ceo强调口服药的耐受性和合理疗效是关键,并提到amylin组",
+      "company": "Verdiva Bio",
+      "dimension": "financial_capacity"
+    },
+    {
+      "claim": "fierce报道verdiva砍掉入组仅8/120人的glp-1切换维持期2期试验,称其资金雄厚;ceo强调口服药的耐受性和合理疗效是关键,并提到amylin组",
+      "company": "Verdiva Bio",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "fierce报道verdiva砍掉入组仅8/120人的glp-1切换维持期2期试验,称其资金雄厚;ceo强调口服药的耐受性和合理疗效是关键,并提到amylin组",
+      "company": "Verdiva Bio",
+      "dimension": "need_tags"
+    },
+    {
+      "claim": "fierce报道verdiva砍掉入组仅8/120人的glp-1切换维持期2期试验,称其资金雄厚;ceo强调口服药的耐受性和合理疗效是关键,并提到amylin组",
+      "company": "Verdiva Bio",
+      "dimension": "need_tags"
+    },
+    {
+      "claim": "fierce报道verdiva砍掉入组仅8/120人的glp-1切换维持期2期试验,称其资金雄厚;ceo强调口服药的耐受性和合理疗效是关键,并提到amylin组",
+      "company": "Verdiva Bio",
+      "dimension": "negative_factors"
+    },
+    {
+      "claim": "zealand官网合作页称其寻求全球共同开发与商业化合作,关注领域含肥胖、罕见病、慢性炎症及肽类新靶点,但未列出bd联系邮箱或表单",
+      "company": "Zealand Pharma",
+      "dimension": "commercial_reach"
+    },
+    {
+      "claim": "zealand官网合作页称其寻求全球共同开发与商业化合作,关注领域含肥胖、罕见病、慢性炎症及肽类新靶点,但未列出bd联系邮箱或表单",
+      "company": "Zealand Pharma",
+      "dimension": "intent_signal"
+    },
+    {
+      "claim": "zealand官网合作页称其寻求全球共同开发与商业化合作,关注领域含肥胖、罕见病、慢性炎症及肽类新靶点,但未列出bd联系邮箱或表单",
+      "company": "Zealand Pharma",
+      "dimension": "strategy_fit"
+    }
+  ],
+  "missing_url_items": [],
+  "profiles_in": 86,
+  "profiles_out": 86,
+  "rating_conflicts": [],
+  "renamed": [],
+  "universe_companies_without_profile": [],
+  "unmatched_companies": []
+}

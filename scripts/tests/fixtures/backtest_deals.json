@@ -1,0 +1,7 @@
+[
+  {"id": "d0-a-tinyx", "date": "2018-06-01", "buyer": "ExampleCo A", "seller": "TinyBio X", "area": "obesity"},
+  {"id": "d1-b-e", "date": "2020-03-01", "buyer": "ExampleCo B", "seller": "ExampleCo E", "area": "obesity"},
+  {"id": "d2-a-tinyy", "date": "2021-05-01", "buyer": "ExampleCo A Inc.", "seller": "TinyBio Y", "area": "obesity"},
+  {"id": "d3-outsider", "date": "2021-07-01", "buyer": "Outsider Pharma", "seller": "TinyBio Z", "area": "obesity"},
+  {"id": "d4-c-diabetes", "date": "2022-01-01", "buyer": "ExampleCo C", "seller": "TinyBio W", "area": "diabetes"}
+]

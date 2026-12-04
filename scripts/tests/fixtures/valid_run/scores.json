@@ -1,0 +1,96 @@
+{
+  "buyers": [
+    {
+      "company": "ExampleCo Alpha",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.88,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 10.59,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 18.82,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 85.0,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 70.0,
+        "y_intent": 74.0
+      },
+      "opportunity_score": 67.29,
+      "penalty_points": 8,
+      "rank": 1,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    }
+  ],
+  "meta": {
+    "as_of": "2026-12-04",
+    "config_version": "1.0",
+    "counts": {
+      "buyers": 1,
+      "ranked": 1,
+      "unranked": 0
+    },
+    "disclaimer": "Scores are relative opportunity rankings, not calibrated deal probabilities.",
+    "min_coverage_for_ranking": 0.5,
+    "preset": null,
+    "scenario": null,
+    "weights": {
+      "commercial_reach": 0.05,
+      "deal_history": 0.15,
+      "financial_capacity": 0.1,
+      "intent_signal": 0.15,
+      "pipeline_gap": 0.2,
+      "strategy_fit": 0.2,
+      "tech_complementarity": 0.15
+    },
+    "weights_override": null
+  }
+}

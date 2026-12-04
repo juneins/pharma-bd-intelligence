@@ -1,0 +1,14 @@
+{
+  "competitive_landscape": [
+    {
+      "asset": "Fake-1",
+      "company": "FakeCo X",
+      "phase": "Phase 3"
+    },
+    {
+      "asset": "Fake-3",
+      "company": "FakeCo Z",
+      "phase": "Phase 1"
+    }
+  ]
+}

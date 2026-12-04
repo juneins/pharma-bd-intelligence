@@ -1,0 +1,1226 @@
+{
+ "meta": {
+  "asset_class": "next-generation obesity therapeutics (benchmark: tirzepatide)",
+  "retrieved": "2026-12-04"
+ },
+ "benchmark": {
+  "name": "tirzepatide",
+  "facts": [
+   {
+    "claim": "SURMOUNT-1 (72周，无糖尿病肥胖人群)：替尔泊肽5/10/15 mg平均减重15.0%/19.5%/20.9%，安慰剂3.1%；因不良事件停药率4.3%/7.1%/6.2%，安慰剂2.6%。",
+    "url": "https://acc.org/latest-in-cardiology/clinical-trials/2022/08/04/15/32/surmount-1",
+    "title": "SURMOUNT-1 (ACC clinical trial summary of Jastreboff, NEJM 2022)",
+    "source_type": "peer_reviewed",
+    "date": "2022-08-04",
+    "strength": "strong"
+   },
+   {
+    "claim": "SURMOUNT-5头对头(72周)：替尔泊肽平均减重20.2%，司美格鲁肽13.7%（相对多约47%）；因不良事件停药6.1% vs 8.0%，该试验未针对安全性设计检验效能。",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/zepbound-tirzepatide-showed-superior-weight-loss-over-wegovy",
+    "title": "Zepbound showed superior weight loss over Wegovy (Lilly release)",
+    "source_type": "company_press_release",
+    "date": "2025-05-11",
+    "strength": "strong"
+   },
+   {
+    "claim": "SURMOUNT-5补充：两组恶心发生率均约44%；最大剂量下达到减重25%以上的受试者替尔泊肽32% vs 司美格鲁肽16%（NEJM发表）。",
+    "url": "https://www.eurekalert.org/news-releases/1083501",
+    "title": "SURMOUNT-5 News Release (EurekAlert)",
+    "source_type": "other",
+    "date": "2025-05-12",
+    "strength": "medium"
+   },
+   {
+    "claim": "Zepbound美国说明书(2026年2月修订)：适应症含肥胖/超重合并合并症减重及维持、成人肥胖相关中重度阻塞性睡眠呼吸暂停；起始2.5 mg，减重维持量5/10/15 mg每周一次，最高15 mg。",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.pdf",
+    "title": "ZEPBOUND prescribing information (FDA label, rev. 02/2026)",
+    "source_type": "regulator",
+    "date": "2026-02",
+    "strength": "strong"
+   },
+   {
+    "claim": "说明书合并安全性数据：胃肠道不良反应各剂量均为56%（安慰剂30%）；因胃肠道不良反应停药1.9%/3.3%/4.3%（安慰剂0.5%）。Study 1因任何原因停用研究药物14.3-16.4%，安慰剂26.4%。",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.pdf",
+    "title": "ZEPBOUND prescribing information (FDA label, rev. 02/2026)",
+    "source_type": "regulator",
+    "date": "2026-02",
+    "strength": "strong"
+   },
+   {
+    "claim": "SURMOUNT-1 DXA亚研究：替尔泊肽组体重减轻中约26%为瘦体重（约74%为脂肪），与安慰剂组比例相近；脂肪量下降33.9%，瘦体重下降10.9%。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/",
+    "title": "Body composition changes with tirzepatide in SURMOUNT-1 (Diabetes Obes Metab 2025)",
+    "source_type": "peer_reviewed",
+    "date": "2025-02-25",
+    "strength": "strong"
+   },
+   {
+    "claim": "SURMOUNT-4停药数据（JAMA Intern Med事后分析）：36周后改用安慰剂的受试者在第36至88周体重平均回升15.1%，其中约24%的人回升了75%以上的已减体重。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645400/",
+    "title": "Cardiometabolic parameter change by weight regain on tirzepatide withdrawal (JAMA Intern Med 2025)",
+    "source_type": "peer_reviewed",
+    "date": "2025-11-24",
+    "strength": "strong"
+   },
+   {
+    "claim": "SURMOUNT-MAINTAIN (Lancet 2026-05)：先用替尔泊肽60周后随机，112周时体重较基线下降：最大耐受量21.9%、5 mg为16.6%、安慰剂9.9%；回升至少一半已减体重者分别为8%、25%、67%。",
+    "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2026/05/18/18/10/surmount-maintain",
+    "title": "SURMOUNT-MAINTAIN: Continuing Tirzepatide Maintains Weight Loss (ACC)",
+    "source_type": "peer_reviewed",
+    "date": "2026-05-18",
+    "strength": "strong"
+   },
+   {
+    "claim": "Lilly 2025全年收入：Mounjaro 229.65亿美元、Zepbound 135.42亿美元（合计约365亿美元，为本文相加所得）；2026年初指引收入800-830亿美元。",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-fourth-quarter-2025-financial-results-and-provides",
+    "title": "Lilly Q4 2025 financial results and 2026 guidance",
+    "source_type": "company_filing",
+    "date": "2026-02-04",
+    "strength": "strong"
+   },
+   {
+    "claim": "Lilly 2026年Q3：Mounjaro 107.23亿美元(+65%)、Zepbound 53.52亿美元(+49%)，前九个月分别293.28亿与144.40亿美元；整体销量+53%、实现价格-15%；全年收入指引上调至910-920亿美元。",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+    "title": "Lilly Q3 2026 results (SEC 8-K exhibit)",
+    "source_type": "company_filing",
+    "date": "2026-10-29",
+    "strength": "strong"
+   },
+   {
+    "claim": "美国自费渠道：LillyDirect的Zepbound单剂量瓶装自2025年12月起2.5 mg 299美元/月、5 mg 399美元/月、7.5-15 mg 449美元/月。",
+    "url": "https://www.biospace.com/drug-delivery/lilly-cuts-zepbound-prices-again-when-buying-through-dtc-program",
+    "title": "Lilly cuts Zepbound prices again via DTC program (BioSpace)",
+    "source_type": "tier1_media",
+    "date": "2025-12-01",
+    "strength": "strong"
+   },
+   {
+    "claim": "联邦层面：2025年11月白宫宣布Lilly与Novo定价协议，Medicare价格245美元/月、政府门户约350美元/月；Medicare GLP-1 Bridge自2026-07-01起患者共付50美元，覆盖Zepbound KwikPen、Wegovy及Foundayo，计划延至2027年底。",
+    "url": "https://www.npr.org/2026/05/06/nx-s1-5812662/medicare-bridge-glp1-drugs-copay",
+    "title": "Some Medicare beneficiaries can now get obesity drugs for $50 a month (NPR)",
+    "source_type": "trade_media",
+    "date": "2026-05-06",
+    "strength": "medium"
+   }
+  ]
+ },
+ "demand_signals": [
+  {
+   "segment": "patients",
+   "finding": "Wegovy口服片2026年1月在美国上市，Q3销售额54亿丹麦克朗，累计处方超过800万张；口服剂型已显示出患者需求，且超过Lilly口服药Foundayo的Q3销售（1.84亿美元）。",
+   "evidence": [
+    {
+     "claim": "Novo 2026 Q3：Wegovy片剂贡献54亿丹麦克朗，美国处方累计超过800万张；肥胖业务销售额增长22%。",
+     "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/",
+     "title": "Novo Nordisk Q3 2026 profit beats, raises outlook",
+     "source_type": "trade_media",
+     "date": "2026-11-04",
+     "strength": "medium"
+    },
+    {
+     "claim": "Wegovy口服在美、阿联酋、英、德销售54亿丹麦克朗，高于Lilly Foundayo的1.84亿美元；Ozempic销售下降5%。",
+     "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
+     "title": "Oral Wegovy bolsters Novo in Q3 (pharmaphorum)",
+     "source_type": "trade_media",
+     "date": "2026-11",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "patients",
+   "finding": "真实世界持续用药差：美国30家医疗系统EHR队列中，GLP-1/替尔泊肽用于肥胖者1年停药率53.6%（无糖尿病者64.8%）。",
+   "evidence": [
+    {
+     "claim": "Truveta队列(125,474人，2018-2023)显示1年停药率总体53.6%，无2型糖尿病者64.8%。",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2829779",
+     "title": "Discontinuation of GLP-1 RA/tirzepatide in obesity (JAMA Netw Open 2025)",
+     "source_type": "peer_reviewed",
+     "date": "2025-01-31",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "patients",
+   "finding": "停药原因以费用/保险限制为主，其次为副作用；停药后体重多数回升，说明维持用药与可负担性是未满足需求。",
+   "evidence": [
+    {
+     "claim": "Cleveland Clinic队列(7,938人)：停药者中55%体重再增加，停药主因为费用或保险限制，其次为副作用；27%转用其他药物、20%重新使用原药。",
+     "url": "https://www.eurekalert.org:443/news-releases/1119852",
+     "title": "Cleveland Clinic study on stopping GLP-1 (Diabetes Obes Metab 2026)",
+     "source_type": "peer_reviewed",
+     "date": "2026-03-12",
+     "strength": "strong"
+    },
+    {
+     "claim": "Amgen整理的文献摘要：停药后12个月内58%体重回升；停药者中23%提到副作用（为二手汇总，非原始研究）。",
+     "url": "https://www.amgen.com/obesity/prescription-gap",
+     "title": "Amgen: A reality that's been hard to see",
+     "source_type": "other",
+     "date": "unknown",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
+   "segment": "patients",
+   "finding": "美国自费直销渠道价格下行：Zepbound瓶装299-449美元/月，政府门户约350美元/月，口服药起始剂量149美元/月，价格成为需求放量的主要杠杆。",
+   "evidence": [
+    {
+     "claim": "Lilly将Zepbound单剂量瓶装降至299/399/449美元每月(2025-12)。",
+     "url": "https://www.biospace.com/drug-delivery/lilly-cuts-zepbound-prices-again-when-buying-through-dtc-program",
+     "title": "Lilly cuts Zepbound prices again via DTC program (BioSpace)",
+     "source_type": "tier1_media",
+     "date": "2025-12-01",
+     "strength": "strong"
+    },
+    {
+     "claim": "2025年11月协议：政府门户约350美元/月，口服药起始剂量149美元/月（获批后）。",
+     "url": "https://www.biopharmadive.com/news/lilly-novo-trump-obesity-drug-pricing-deal-zepbound-wegovy/804905/",
+     "title": "Lilly, Novo strike obesity drug pricing deal with Trump (BioPharma Dive)",
+     "source_type": "trade_media",
+     "date": "2025-11-06",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "patients",
+   "finding": "美国Medicare首次覆盖肥胖用药：2026-07-01启动的GLP-1 Bridge共付50美元，需BMI达标并通过CMS集中的事前授权，周处方量约6万张，已延长至2027年底；更长期的BALANCE模型推迟未定。",
+   "evidence": [
+    {
+     "claim": "Bridge运行2026-07-01至2027-12-31，月共付50美元，覆盖Wegovy、Zepbound KwikPen、Foundayo；低收入补贴人群不适用。",
+     "url": "https://www.npr.org/2026/05/06/nx-s1-5812662/medicare-bridge-glp1-drugs-copay",
+     "title": "Medicare bridge GLP-1 copay (NPR)",
+     "source_type": "trade_media",
+     "date": "2026-05-06",
+     "strength": "medium"
+    },
+    {
+     "claim": "CMS宣布Bridge延长至2027年底，BALANCE模型不会按原计划于2027-01-01启动，未给新日期。",
+     "url": "https://www.kff.org/quick-take/cms-extends-medicares-short-term-bridge-program-for-glp-1-obesity-drug-coverage/",
+     "title": "CMS extends Medicare's GLP-1 Bridge (KFF)",
+     "source_type": "trade_media",
+     "date": "2026-04-23",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "clinicians",
+   "finding": "维持与降阶治疗成为临床热点：SURMOUNT-MAINTAIN显示换用5 mg可维持16.6%的减重，而完全停药者回升明显；商业价值在于“更低剂量/更少给药频率仍能维持”。",
+   "evidence": [
+    {
+     "claim": "112周减重：最大耐受量21.9%，5 mg 16.6%，安慰剂9.9%。",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2026/05/18/18/10/surmount-maintain",
+     "title": "SURMOUNT-MAINTAIN (ACC)",
+     "source_type": "peer_reviewed",
+     "date": "2026-05-18",
+     "strength": "strong"
+    },
+    {
+     "claim": "SURMOUNT-4：停药至第88周体重平均回升15.1%。",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645400/",
+     "title": "Tirzepatide withdrawal weight regain (JAMA Intern Med)",
+     "source_type": "peer_reviewed",
+     "date": "2025-11-24",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "clinicians",
+   "finding": "会议主题从“减重幅度”转向肥胖相关并发症终点：ObesityWeek 2026上Lilly口头报告主题为“超越体重秤”，包括阻塞性睡眠呼吸暂停(AHI最多降60.6%)、膝骨关节炎疼痛(最多降73.1%)和青少年BMI降低21.4%。",
+   "evidence": [
+    {
+     "claim": "Lilly ObesityWeek 2026(11月14-17日，华盛顿)：retatrutide在TRIUMPH-1使AHI降60.6%、WOMAC疼痛降73.1%；青少年Zepbound BMI降21.4%。",
+     "url": "https://investor.lilly.com/node/55306",
+     "title": "Lilly ObesityWeek 2026 press release",
+     "source_type": "company_press_release",
+     "date": "2026-11-14",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "clinicians",
+   "finding": "英国NHS分阶段铺开替尔泊肽：NICE预计前三年约22万人受益，英格兰约340万人符合条件，说明公共医保以“限量、按临床需求优先”的方式释放需求。",
+   "evidence": [
+    {
+     "claim": "NICE说明：两阶段推出，首个三年约22万人受益，英格兰约340万人符合资格；最终指南2024-12-23发布。",
+     "url": "https://www.nice.org.uk/news/articles/nice-describes-how-weight-loss-drug-tirzepatide-will-be-rolled-out",
+     "title": "NICE describes how tirzepatide will be rolled out",
+     "source_type": "regulator",
+     "date": "2024-12-23",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "clinicians",
+   "finding": "EASD 2026(米兰，9月28日-10月2日)上的新热点是保肌肉与新机制：trevogrumab+司美格鲁肽使52周瘦体重损失降至4.2%(安慰剂7.3%)；CagriSema的体重差异、脑成像、器官脂肪与骨标志物分析；petrelintide胃肠耐受性。",
+   "evidence": [
+    {
+     "claim": "EASD 2026摘要页：trevogrumab+semaglutide 52周瘦体重损失4.2% vs 7.3%(75 mg)；petrelintide 42周减重8.7-10.7%；retatrutide TRIUMPH-2最高18.8%。",
+     "url": "https://diabetesonthenet.com/diabetes-primary-care/easd-2026/",
+     "title": "EASD 2026 highlights (Diabetes on the Net)",
+     "source_type": "trade_media",
+     "date": "2026-10",
+     "strength": "medium"
+    },
+    {
+     "claim": "CagriSema EASD分析：52周对安慰剂体重差异估计22.4%，同时探索骨重塑标志物（无骨折数据）。",
+     "url": "https://www.patientcareonline.com/view/cagrisema-alters-food-cue-responses-reduces-organ-fat-in-new-analyses",
+     "title": "CagriSema alters food-cue responses (Patient Care)",
+     "source_type": "trade_media",
+     "date": "2026-09-30",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "pharma_rd",
+   "finding": "减重幅度的“基准线”正在被抬高：retatrutide 3期TRIUMPH-1在80周达到28.3%(12 mg)，但12 mg组因不良事件停药11.3%、呕吐25.3%、感觉异常12.5%，说明疗效与耐受性的权衡仍是研发核心。",
+   "evidence": [
+    {
+     "claim": "TRIUMPH-1(n=2,339)：4/9/12 mg减重19.0%/25.9%/28.3%；呕吐10.6/22.8/25.3%，感觉异常5.1/12.3/12.5%。",
+     "url": "https://hcplive.com/view/triumph-1-retatrutide-substantially-lowers-weight-bmi-in-patients-with-obesity-or-overweight",
+     "title": "TRIUMPH-1 retatrutide (HCPLive, ADA 2026)",
+     "source_type": "trade_media",
+     "date": "2026-06-06",
+     "strength": "strong"
+    },
+    {
+     "claim": "ADA 2026综述：retatrutide 12 mg因不良事件停药11.3%；survodutide因胃肠不良事件停药19%（安慰剂2.9%）。",
+     "url": "https://www.pharmaceutical-technology.com/news/ada-2026-conference-obesity-highlights-eli-lilly-boehringer-ingelheim-sciwind-biosciences/",
+     "title": "ADA 2026 conference obesity highlights",
+     "source_type": "trade_media",
+     "date": "2026-06-08",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "pharma_rd",
+   "finding": "胺类(amylin)赛道成为替尔泊肽之后最热的联用方向：Lilly eloralintide+替尔泊肽(EloraTZP) 48周最高减重23.3%（替尔泊肽单药14.8%，糖尿病人群2b期），3期预计2026Q4启动；Novo CagriSema已递交FDA。",
+   "evidence": [
+    {
+     "claim": "EloraTZP 2b期(n=367, 2型糖尿病合并超重/肥胖)：最高23.3% vs 替尔泊肽15 mg 14.8%；因不良事件停药10.8-27.0%（替尔泊肽单药2.9%）。",
+     "url": "https://www.hcplive.com/view/easd-2026-eloratzp-bests-tirzepatide-on-weight-loss-a1c-in-type-2-diabetes",
+     "title": "EASD 2026: EloraTZP vs tirzepatide (HCPLive)",
+     "source_type": "trade_media",
+     "date": "2026-09-30",
+     "strength": "strong"
+    },
+    {
+     "claim": "CagriSema NDA于2025-12-18递交，REDEFINE 1在68周治疗策略估计20.4%。",
+     "url": "https://www.biospace.com/press-releases/novo-nordisk-files-for-fda-approval-of-cagrisema-the-first-once-weekly-combination-of-glp-1-and-amylin-analogues-for-weight-management",
+     "title": "Novo files CagriSema with FDA (BioSpace)",
+     "source_type": "company_press_release",
+     "date": "2025-12-19",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "pharma_rd",
+   "finding": "口服小分子GLP-1进入大规模3期：AstraZeneca elecoglipron 2b期36周减重11.8%（恶心55%），3期EMBOLD/ELUMINATE启动；Structure aleniglipron 36周8-11%，计划2026下半年3期；口服层面的竞争焦点是疗效差距与生产成本。",
+   "evidence": [
+    {
+     "claim": "VISTA(n=310)：75 mg 26周10.5%、36周11.8%；恶心55% vs 20%，便秘41%，呕吐29%。",
+     "url": "https://www.hcplive.com/view/elecoglipron-phase-3-shows-phase-2-weight-loss-glycemic-data",
+     "title": "Elecoglipron phase 3 (HCPLive)",
+     "source_type": "trade_media",
+     "date": "2026-06-09",
+     "strength": "strong"
+    },
+    {
+     "claim": "Structure aleniglipron 2b期36周8-11%，开放扩展约16%(56周)，3期计划2026H2。",
+     "url": "https://www.goodrx.com/hcp/clinical-resources/glp-1-hcp/upcoming-weight-loss-drugs",
+     "title": "10 new weight-loss drugs in development (GoodRx)",
+     "source_type": "other",
+     "date": "2026-11-02",
+     "strength": "weak"
+    }
+   ]
+  },
+  {
+   "segment": "deal_market",
+   "finding": "大药厂持续买入中长期减重资产：Pfizer在竞价后以约100亿美元收购Metsera（此前报价49亿美元），并向复星药业子公司YaoPharma获得口服GLP-1 YP05002许可（首付1.5亿美元，最高19.35亿美元）。",
+   "evidence": [
+    {
+     "claim": "Pfizer与YaoPharma(复星)协议：首付1.5亿美元，总额最高19亿美元；页面称Pfizer以100亿美元赢得Metsera竞价，先前报价49亿美元。",
+     "url": "https://www.biospace.com/deals/after-metsera-battle-pfizer-heads-to-china-for-another-obesity-deal-worth-up-to-1-9b",
+     "title": "Pfizer heads to China for another obesity deal (BioSpace)",
+     "source_type": "tier1_media",
+     "date": "2025-12-09",
+     "strength": "strong"
+    },
+    {
+     "claim": "Pfizer与Sciwind就其已获批GLP-1在中国市场合作，交易最高4.95亿美元（标题信息）。",
+     "url": "https://www.fiercepharma.com/pharma/amid-obesity-push-pfizer-strikes-deal-worth-495m-market-sciwinds-approved-glp-1-china",
+     "title": "Pfizer strikes deal worth up to $495M for Sciwind's GLP-1 in China (Fierce Pharma)",
+     "source_type": "tier1_media",
+     "date": "unknown",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "deal_market",
+   "finding": "Novo通过恒瑞许可口服每周一次GLP-1 HRS-1596：首付3亿美元，里程碑后总额最高26亿美元；中国成为大药厂获取差异化减重资产的重要来源地。",
+   "evidence": [
+    {
+     "claim": "Novo-Hengrui：HRS-1596，首付3亿美元，总额最高26亿美元。",
+     "url": "https://www.emarketer.com/content/novo-s--2-6b-deal-shows-china-s-expanding-role-global-pharma-r-d",
+     "title": "Novo's $2.6B deal shows China's expanding role (eMarketer)",
+     "source_type": "trade_media",
+     "date": "unknown",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "deal_market",
+   "finding": "仿制药冲击：2026年有8个国家的司美格鲁肽失去独占（加拿大、巴西、中国、印度、墨西哥、土耳其、沙特、南非），印度专利2026-03-20到期，美国与欧洲大部分地区在更晚一波；对中后期资产的定价参照被压低。",
+   "evidence": [
+    {
+     "claim": "IQVIA：8个国家2026年失去司美格鲁肽独占；加拿大约5家仿制申请，巴西17个产品在审，印度降价最多90%；加拿大出现3个仿制后价格须降至原研35%。",
+     "url": "https://www.iqvia.com/da/locations/emea/blogs/2026/04/your-questions-answered-off-patent-semaglutide-in-2026",
+     "title": "Your questions answered: off-patent semaglutide in 2026 (IQVIA)",
+     "source_type": "other",
+     "date": "2026-04",
+     "strength": "medium"
+    },
+    {
+     "claim": "印度司美格鲁肽专利2026年3月20日到期，预计数十家仿制品上市。",
+     "url": "https://www.chemistryworld.com/opinion/indias-generic-semaglutide-surge/4023244.article",
+     "title": "India's generic semaglutide surge (Chemistry World)",
+     "source_type": "trade_media",
+     "date": "2026-03",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "deal_market",
+   "finding": "中国价格战：Wegovy在西南省份医院降至1,000元/月以下（上市约1,900元），多家国产司美格鲁肽（九源、丽珠、齐鲁等）已提交上市申请；Mounjaro 2026年Q1进入国家医保目录后海外区实现价格下降29%。",
+   "evidence": [
+    {
+     "claim": "司美格鲁肽中国专利2026-03-20到期；九源基因、丽珠、齐鲁2024年递交上市申请；Wegovy降至1,000元以下。",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/27/chinas-weight-loss-drug-makers-take-on-global-giants-as-novo-nordisk-patent-expires",
+     "title": "China's weight-loss drug makers take on global giants (The Star)",
+     "source_type": "trade_media",
+     "date": "2026-03-27",
+     "strength": "medium"
+    },
+    {
+     "claim": "Lilly Q3 2026：美国以外实现价格-29%，主要因Mounjaro纳入中国NRDL。",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+     "title": "Lilly Q3 2026 results",
+     "source_type": "company_filing",
+     "date": "2026-10-29",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "deal_market",
+   "finding": "美国合成药(compounding)环境收紧但未完全消除：FDA将品牌GLP-1移出短缺名单，Hims & Hers放弃合成Wegovy口服片，被HHS移交司法部，Novo对其提起专利诉讼，但Hims仍销售合成注射剂。",
+   "evidence": [
+    {
+     "claim": "2026年2月：Hims放弃合成口服Wegovy计划，HHS转介司法部，Novo专利诉讼，Hims仍销售合成注射剂。",
+     "url": "https://www.axios.com/2026/02/11/weight-loss-drugs-glp1-big-pharma-trump",
+     "title": "The fight over copycat weight-loss drugs escalates (Axios)",
+     "source_type": "trade_media",
+     "date": "2026-02-11",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "investors",
+   "finding": "Lilly在2026年Q3继续放量：收入指引上调至910-920亿美元（原850-870亿美元），销量+53%但价格-15%，市场预期由“价格下行、销量对冲”驱动。",
+   "evidence": [
+    {
+     "claim": "Q3指引：收入91-92B美元；美国销量+41%、价格-7%；海外销量+76%、价格-29%。",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+     "title": "Lilly Q3 2026 results",
+     "source_type": "company_filing",
+     "date": "2026-10-29",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "investors",
+   "finding": "Novo情绪相对修复但增长近零：2026年指引三度上调至-2%到+2%，Wegovy口服带动肥胖业务增长22%，但Ozempic销售-5%，CagriSema预计2026Q4获FDA决定、2027年初上市，分析师对其前景存疑（受retatrutide影响）。",
+   "evidence": [
+    {
+     "claim": "Novo Q3：调整后销售+4%(CER)，调整后营业利润+27%，2026指引-2%至+2%；股价盘前+6.1%。",
+     "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/",
+     "title": "Novo Nordisk Q3 2026",
+     "source_type": "trade_media",
+     "date": "2026-11-04",
+     "strength": "medium"
+    },
+    {
+     "claim": "CagriSema美国上市计划2027年初；Ozempic销售-5%；分析师因retatrutide对CagriSema前景有保留。",
+     "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
+     "title": "Oral Wegovy bolsters Novo in Q3 (pharmaphorum)",
+     "source_type": "trade_media",
+     "date": "2026-11",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "segment": "investors",
+   "finding": "后发者风险被资本市场重新定价：Amgen MariTide 3期MARITIME项目仍在入组，无疗效数据与读出时间；Roche/Zealand petrelintide 2期最高10.7%（42周）被分析师评价分歧——未显示相对GLP-1的明确增量时，估值压力较大。",
+   "evidence": [
+    {
+     "claim": "Amgen Q3 2026：MARITIME-1/2进行中，MARITIME-CV/OSA入组完成，MARITIME-HF与SWITCH入组中，未披露疗效或读出时间。",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000153/amgn-20260930earningsrelea.htm",
+     "title": "Amgen Q3 2026 earnings release (8-K)",
+     "source_type": "company_filing",
+     "date": "2026-11-03",
+     "strength": "strong"
+    },
+    {
+     "claim": "Roche petrelintide ZUPREME-1：42周最高10.7%(安慰剂1.7%)，因不良事件停药4.8%对4.9%。",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-03-05",
+     "title": "Roche petrelintide Phase II topline",
+     "source_type": "company_press_release",
+     "date": "2026-03-05",
+     "strength": "strong"
+    }
+   ]
+  }
+ ],
+ "differentiation": [
+  {
+   "tag": "efficacy",
+   "unmet_need": "替尔泊肽72周约20-21%的平均减重已成为基准，但仍有大量患者需要更大幅度减重（例如严重肥胖或合并症），且retatrutide等已在80周报告28.3%。",
+   "bar_to_beat": "买方需要看到与替尔泊肽的随机头对头试验（至少72周、同一估计量口径、同类人群），主要终点为相对减重差异并给出95%置信区间；同时给出≥25%减重达标比例、停药率与剂量爬坡方案，而不是跨试验比较。",
+   "competing_assets": [
+    "retatrutide (Lilly)",
+    "CagriSema (Novo)",
+    "EloraTZP (Lilly)",
+    "maridebart cafraglutide (Amgen)",
+    "survodutide (BI/Zealand)",
+    "mazdutide (Innovent)"
+   ],
+   "evidence": [
+    {
+     "claim": "SURMOUNT-5：替尔泊肽20.2% vs 司美格鲁肽13.7%，32% vs 16%达到≥25%减重。",
+     "url": "https://www.eurekalert.org/news-releases/1083501",
+     "title": "SURMOUNT-5 (EurekAlert)",
+     "source_type": "other",
+     "date": "2025-05-12",
+     "strength": "medium"
+    },
+    {
+     "claim": "TRIUMPH-1 80周28.3%。",
+     "url": "https://hcplive.com/view/triumph-1-retatrutide-substantially-lowers-weight-bmi-in-patients-with-obesity-or-overweight",
+     "title": "TRIUMPH-1 (HCPLive)",
+     "source_type": "trade_media",
+     "date": "2026-06-06",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "gi_tolerability",
+   "unmet_need": "替尔泊肽胃肠道不良反应发生率56%，且是主要停药原因之一；对不耐受或体重较轻者缺少替代。",
+   "bar_to_beat": "需要在匹配减重幅度和相同爬坡规则下，与替尔泊肽比较恶心、呕吐、腹泻的发生率和因胃肠不良反应的停药率（基准：替尔泊肽胃肠不良反应56%，因胃肠停药1.9-4.3%；因任何不良事件停药4.3-7.1%），并说明耐受性改善不是由减重较少造成。",
+   "competing_assets": [
+    "petrelintide (Zealand/Roche)",
+    "eloralintide (Lilly)",
+    "ASC30 (Ascletis)",
+    "berobenatide (Pfizer)",
+    "aleniglipron (Structure)"
+   ],
+   "evidence": [
+    {
+     "claim": "说明书：胃肠不良反应56% vs 安慰剂30%，因胃肠停药1.9-4.3%。",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s042lbl.pdf",
+     "title": "ZEPBOUND label",
+     "source_type": "regulator",
+     "date": "2026-02",
+     "strength": "strong"
+    },
+    {
+     "claim": "petrelintide 2期：因不良事件停药4.8% vs 安慰剂4.9%，最高减重10.7%。",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-03-05",
+     "title": "Roche petrelintide",
+     "source_type": "company_press_release",
+     "date": "2026-03-05",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "muscle_preservation",
+   "unmet_need": "替尔泊肽减重中约四分之一为瘦体重；老年人、低肌肉量者和使用多种药物者需要保肌肉，但瘦体重下降与功能下降的关系尚未被证实。",
+   "bar_to_beat": "需要在等量减重下，用DXA或MRI显示瘦体重占总体重下降的比例显著低于基准约25-26%，且在随机对照中（最好与替尔泊肽头对头或加载于替尔泊肽之上）同时给出握力、步速、起坐等功能终点和安全性（如心率、痉挛、出血）；仅有瘦体重指标不足以说服买方。",
+   "competing_assets": [
+    "trevogrumab + semaglutide (Regeneron)",
+    "survodutide (BI/Zealand)",
+    "WVE-007 (Wave)",
+    "CagriSema (Novo)"
+   ],
+   "evidence": [
+    {
+     "claim": "SURMOUNT-1 DXA：瘦体重约占体重减轻的26%。",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/",
+     "title": "Tirzepatide body composition (DOM 2025)",
+     "source_type": "peer_reviewed",
+     "date": "2025-02-25",
+     "strength": "strong"
+    },
+    {
+     "claim": "trevogrumab+semaglutide 52周瘦体重损失4.2% vs 7.3%；survodutide最高剂量瘦体重≤10.8%。",
+     "url": "https://diabetesonthenet.com/diabetes-primary-care/easd-2026/",
+     "title": "EASD 2026 highlights",
+     "source_type": "trade_media",
+     "date": "2026-10",
+     "strength": "medium"
+    },
+    {
+     "claim": "survodutide SYNCHRONIZE-1：瘦体重占体重丢失≤10.8%（预设分析）。",
+     "url": "https://www.pharmaceutical-technology.com/news/ada-2026-conference-obesity-highlights-eli-lilly-boehringer-ingelheim-sciwind-biosciences/",
+     "title": "ADA 2026 conference obesity highlights",
+     "source_type": "trade_media",
+     "date": "2026-06-08",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "tag": "weight_maintenance",
+   "unmet_need": "停药后体重快速回升（SURMOUNT-4约回升15%），而长期使用依赖费用与依从；需要降低剂量或给药频率后仍能维持。",
+   "bar_to_beat": "需要随机停药/降阶试验，在至少52周维持期内，主要终点为维持期体重变化，与替尔泊肽基准比较（5 mg维持期112周-16.6%、最大耐受量-21.9%、安慰剂-9.9%），并说明停药后回升速度、需要救援治疗的比例（基准：5 mg 25%，安慰剂67%）。",
+   "competing_assets": [
+    "maridebart cafraglutide (Amgen)",
+    "berobenatide (Pfizer)",
+    "CagriSema (Novo)",
+    "petrelintide (Zealand/Roche)"
+   ],
+   "evidence": [
+    {
+     "claim": "SURMOUNT-MAINTAIN：5 mg -16.6%、最大耐受量-21.9%、安慰剂-9.9%。",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2026/05/18/18/10/surmount-maintain",
+     "title": "SURMOUNT-MAINTAIN",
+     "source_type": "peer_reviewed",
+     "date": "2026-05-18",
+     "strength": "strong"
+    },
+    {
+     "claim": "Pfizer berobenatide计划3期含9.6 mg每月维持剂量。",
+     "url": "https://www.businesswire.com/news/home/20260202566685/en/Pfizers-Ultra-Long-Acting-Injectable-GLP-1-RA-Shows-solid-and-Continued-Weight-Loss-with-Monthly-Dosing-in-Phase-2b-Trial",
+     "title": "Pfizer monthly GLP-1 Phase 2b",
+     "source_type": "company_press_release",
+     "date": "2026-02-02",
+     "strength": "medium"
+    }
+   ]
+  },
+  {
+   "tag": "oral_or_convenient_dosing",
+   "unmet_need": "每周注射对部分患者和健康系统是障碍；口服和每月注射可降低使用门槛，但口服药目前疗效低于注射剂。",
+   "bar_to_beat": "需要口服或低频制剂的72周随机试验，在去除饮食限制的服用条件下，报告减重幅度（对照：口服/注射基准，如elecoglipron 36周11.8%）、停药率、药物相互作用，以及相对Foundayo和Wegovy片剂的头对头或间接可比数据；每月制剂还要显示峰谷和胃肠耐受。",
+   "competing_assets": [
+    "Foundayo/orforglipron (Lilly)",
+    "Wegovy pill (Novo)",
+    "elecoglipron (AstraZeneca)",
+    "aleniglipron (Structure)",
+    "HRS-1596 (Hengrui/Novo)",
+    "zenagamtide oral (Novo)",
+    "maridebart cafraglutide (Amgen)",
+    "berobenatide (Pfizer)"
+   ],
+   "evidence": [
+    {
+     "claim": "Wegovy片Q3销售54亿丹麦克朗，Foundayo为1.84亿美元。",
+     "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3",
+     "title": "Oral Wegovy bolsters Novo in Q3",
+     "source_type": "trade_media",
+     "date": "2026-11",
+     "strength": "medium"
+    },
+    {
+     "claim": "elecoglipron 36周11.8%，恶心55%。",
+     "url": "https://www.hcplive.com/view/elecoglipron-phase-3-shows-phase-2-weight-loss-glycemic-data",
+     "title": "Elecoglipron (HCPLive)",
+     "source_type": "trade_media",
+     "date": "2026-06-09",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "low_cogs",
+   "unmet_need": "价格正在快速下行（美国瓶装299-449美元、Medicare 245美元、印度仿制药降价至多90%），多肽药物的产能与成本决定谁能在低价格下盈利。",
+   "bar_to_beat": "需要证明：每患者年的药品生产成本（原料药产率、肽链长度、口服小分子或抗体偶联物的工艺）、在245美元/月(Medicare)和149美元/月(口服起始剂量)等价格下的毛利，以及已完成商业规模批次；这属于药厂数据，而不是临床数据，买方需看到GMP批次和成本模型，而不是估算。",
+   "competing_assets": [
+    "Foundayo (Lilly)",
+    "aleniglipron (Structure)",
+    "ecnoglutide (Sciwind)",
+    "generic semaglutide (various)"
+   ],
+   "evidence": [
+    {
+     "claim": "印度降价最高90%；加拿大3个仿制后价格降至原研35%。",
+     "url": "https://www.iqvia.com/da/locations/emea/blogs/2026/04/your-questions-answered-off-patent-semaglutide-in-2026",
+     "title": "Off-patent semaglutide in 2026 (IQVIA)",
+     "source_type": "other",
+     "date": "2026-04",
+     "strength": "medium"
+    },
+    {
+     "claim": "Medicare价格245美元/月，起始口服剂量149美元/月。",
+     "url": "https://www.biopharmadive.com/news/lilly-novo-trump-obesity-drug-pricing-deal-zepbound-wegovy/804905/",
+     "title": "Lilly, Novo pricing deal (BioPharma Dive)",
+     "source_type": "trade_media",
+     "date": "2025-11-06",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "cv_metabolic_benefit",
+   "unmet_need": "买方与支付方越来越需要体重之外的硬终点（心血管、OSA、肝、关节、心衰），以支持报销。",
+   "bar_to_beat": "需要在随机对照中证明相对基准的获益：在非糖尿病肥胖人群中的心血管事件或死亡终点、OSA的AHI下降（对照：retatrutide TRIUMPH-1 60.6%；替尔泊肽说明书已有OSA适应症）、MASLD肝脂肪等；不能仅靠体重下降外推。",
+   "competing_assets": [
+    "retatrutide (Lilly)",
+    "maridebart cafraglutide (MARITIME-CV/OSA/HF, Amgen)",
+    "survodutide (BI)",
+    "CagriSema (Novo)"
+   ],
+   "evidence": [
+    {
+     "claim": "Mounjaro获FDA批准用于降低2型糖尿病成人心血管风险（Lilly Q3 2026新闻稿）。",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+     "title": "Lilly Q3 2026",
+     "source_type": "company_filing",
+     "date": "2026-10-29",
+     "strength": "strong"
+    },
+    {
+     "claim": "MariTide项目含心血管结局(MARITIME-CV)、OSA、心衰试验。",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000153/amgn-20260930earningsrelea.htm",
+     "title": "Amgen Q3 2026",
+     "source_type": "company_filing",
+     "date": "2026-11-03",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "adherence",
+   "unmet_need": "首年停药率超过一半，主要由费用、保险和副作用驱动；需要更简单、副作用更小、可负担的方案。",
+   "bar_to_beat": "需要真实世界或实用性试验，在12个月持续用药率上超过基准（Truveta：肥胖人群1年停药53.6%）；并报告停药原因拆分（费用、副作用、疗效不足），而不是用随机试验中的停药率替代。",
+   "competing_assets": [
+    "maridebart cafraglutide (Amgen)",
+    "berobenatide (Pfizer)",
+    "Foundayo (Lilly)",
+    "Wegovy pill (Novo)",
+    "petrelintide (Zealand/Roche)"
+   ],
+   "evidence": [
+    {
+     "claim": "1年停药率53.6%（无糖尿病者64.8%）。",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2829779",
+     "title": "GLP-1 discontinuation (JAMA Netw Open)",
+     "source_type": "peer_reviewed",
+     "date": "2025-01-31",
+     "strength": "strong"
+    },
+    {
+     "claim": "停药主因费用/保险，其次副作用。",
+     "url": "https://www.eurekalert.org:443/news-releases/1119852",
+     "title": "Cleveland Clinic study",
+     "source_type": "peer_reviewed",
+     "date": "2026-03-12",
+     "strength": "strong"
+    }
+   ]
+  }
+ ],
+ "topic_trends": {
+  "source": "PubMed E-utilities (yearly publication counts) and ClinicalTrials.gov API v2 (new industry-led obesity trials by first-posted year); 2026 is a partial year",
+  "series": {
+   "adherence": {
+    "2018": 2,
+    "2019": 2,
+    "2020": 2,
+    "2021": 9,
+    "2022": 3,
+    "2023": 9,
+    "2024": 30,
+    "2025": 113,
+    "2026": 211
+   },
+   "amylin": {
+    "2018": 22,
+    "2019": 12,
+    "2020": 17,
+    "2021": 25,
+    "2022": 21,
+    "2023": 25,
+    "2024": 43,
+    "2025": 64,
+    "2026": 84
+   },
+   "cost_access": {
+    "2018": 3,
+    "2019": 4,
+    "2020": 8,
+    "2021": 8,
+    "2022": 23,
+    "2023": 24,
+    "2024": 62,
+    "2025": 140,
+    "2026": 217
+   },
+   "cv_outcomes": {
+    "2018": 3,
+    "2019": 5,
+    "2020": 11,
+    "2021": 16,
+    "2022": 45,
+    "2023": 63,
+    "2024": 149,
+    "2025": 278,
+    "2026": 419
+   },
+   "gi_tolerability": {
+    "2018": 2,
+    "2019": 2,
+    "2020": 2,
+    "2021": 15,
+    "2022": 31,
+    "2023": 42,
+    "2024": 107,
+    "2025": 175,
+    "2026": 300
+   },
+   "muscle_preservation": {
+    "2018": 2,
+    "2019": 5,
+    "2020": 8,
+    "2021": 5,
+    "2022": 10,
+    "2023": 20,
+    "2024": 48,
+    "2025": 133,
+    "2026": 308
+   },
+   "oral_glp1": {
+    "2018": 11,
+    "2019": 32,
+    "2020": 51,
+    "2021": 58,
+    "2022": 40,
+    "2023": 64,
+    "2024": 106,
+    "2025": 163,
+    "2026": 281
+   },
+   "tirzepatide": {
+    "2018": 0,
+    "2019": 0,
+    "2020": 10,
+    "2021": 36,
+    "2022": 112,
+    "2023": 221,
+    "2024": 394,
+    "2025": 901,
+    "2026": 1435
+   },
+   "triple_agonist": {
+    "2018": 0,
+    "2019": 0,
+    "2020": 2,
+    "2021": 1,
+    "2022": 4,
+    "2023": 19,
+    "2024": 52,
+    "2025": 68,
+    "2026": 129
+   },
+   "weight_maintenance": {
+    "2018": 2,
+    "2019": 12,
+    "2020": 7,
+    "2021": 18,
+    "2022": 27,
+    "2023": 37,
+    "2024": 75,
+    "2025": 142,
+    "2026": 295
+   }
+  },
+  "ctgov_new_obesity_trials": {
+   "2018": {
+    "PHASE1": 17,
+    "PHASE2": 11,
+    "PHASE3": 15
+   },
+   "2019": {
+    "PHASE1": 18,
+    "PHASE2": 9,
+    "PHASE3": 9
+   },
+   "2020": {
+    "PHASE1": 20,
+    "PHASE2": 7,
+    "PHASE3": 4
+   },
+   "2021": {
+    "PHASE1": 21,
+    "PHASE2": 19,
+    "PHASE3": 15
+   },
+   "2022": {
+    "PHASE1": 28,
+    "PHASE2": 15,
+    "PHASE3": 14
+   },
+   "2023": {
+    "PHASE1": 38,
+    "PHASE2": 27,
+    "PHASE3": 28
+   },
+   "2024": {
+    "PHASE1": 73,
+    "PHASE2": 54,
+    "PHASE3": 21
+   },
+   "2025": {
+    "PHASE1": 92,
+    "PHASE2": 65,
+    "PHASE3": 57
+   },
+   "2026": {
+    "PHASE1": 153,
+    "PHASE2": 52,
+    "PHASE3": 93
+   }
+  },
+  "meta": {
+   "ctgov": {
+    "filter": "query.cond=obesity OR overweight; AREA[StudyType]INTERVENTIONAL AND AREA[LeadSponsorClass]INDUSTRY AND AREA[Phase]<PHASEn> AND AREA[StudyFirstPostDate]RANGE[YYYY-01-01,YYYY-12-31]",
+    "note": "AREA[Phase]PHASE2 also matches PHASE1|PHASE2 studies and PHASE3 matches PHASE2|PHASE3, so a combined-phase study is counted in both columns; do not sum the columns to get total trials. 2026 is a partial year (through 2026-12-04).",
+    "source": "ClinicalTrials.gov API v2, countTotal=true"
+   },
+   "pubmed": {
+    "note": "Publication-volume proxy only; counts by publication date; 2026 is a partial year.",
+    "source": "NCBI E-utilities esearch (db=pubmed, rettype=count, datetype=pdat per calendar year)",
+    "terms": {
+     "adherence": "(GLP-1[tiab] OR semaglutide[tiab]) AND (adherence[tiab] OR persistence[tiab]) AND obesity[tiab]",
+     "amylin": "amylin[tiab] AND obesity[tiab]",
+     "cost_access": "(GLP-1[tiab] OR semaglutide[tiab]) AND (cost[tiab] OR coverage[tiab] OR affordability[tiab]) AND obesity[tiab]",
+     "cv_outcomes": "(semaglutide[tiab] OR tirzepatide[tiab]) AND cardiovascular[tiab] AND obesity[tiab]",
+     "gi_tolerability": "(semaglutide[tiab] OR tirzepatide[tiab]) AND (nausea[tiab] OR gastrointestinal[tiab]) AND obesity[tiab]",
+     "muscle_preservation": "(GLP-1[tiab] OR semaglutide[tiab] OR tirzepatide[tiab]) AND (\"lean mass\"[tiab] OR \"muscle mass\"[tiab] OR sarcopenia[tiab])",
+     "oral_glp1": "\"oral GLP-1\"[tiab] OR orforglipron[tiab] OR \"oral semaglutide\"[tiab]",
+     "tirzepatide": "tirzepatide[tiab]",
+     "triple_agonist": "retatrutide[tiab] OR \"triple agonist\"[tiab]",
+     "weight_maintenance": "(semaglutide[tiab] OR tirzepatide[tiab]) AND (\"weight regain\"[tiab] OR \"weight maintenance\"[tiab] OR discontinuation[tiab])"
+    }
+   },
+   "retrieved": "2026-12-04"
+  }
+ },
+ "competitive_landscape": [
+  {
+   "asset": "Foundayo (orforglipron)",
+   "company": "Eli Lilly",
+   "mechanism": "口服小分子GLP-1受体激动剂，每日一次",
+   "phase": "已获FDA批准用于肥胖(2026-04)；Q3 2026销售额1.84亿美元",
+   "url": "https://www.goodrx.com/hcp/clinical-resources/glp-1-hcp/upcoming-weight-loss-drugs"
+  },
+  {
+   "asset": "retatrutide",
+   "company": "Eli Lilly",
+   "mechanism": "GIP/GLP-1/胰高血糖素三重激动剂（肽类，每周一次皮下注射）",
+   "phase": "3期：TRIUMPH-1于80周最高28.3%；预计2026年底至2027年初递交",
+   "url": "https://hcplive.com/view/triumph-1-retatrutide-substantially-lowers-weight-bmi-in-patients-with-obesity-or-overweight"
+  },
+  {
+   "asset": "eloralintide",
+   "company": "Eli Lilly",
+   "mechanism": "选择性amylin受体激动剂（肽类，每周一次）",
+   "phase": "3期进行中（EloraTZP联合3期预计2026Q4启动）",
+   "url": "https://investor.lilly.com/node/55306"
+  },
+  {
+   "asset": "EloraTZP (eloralintide + tirzepatide)",
+   "company": "Eli Lilly",
+   "mechanism": "amylin激动剂 + GIP/GLP-1双激动剂联合（两支注射剂）",
+   "phase": "2b期：48周最高23.3%",
+   "url": "https://www.hcplive.com/view/easd-2026-eloratzp-bests-tirzepatide-on-weight-loss-a1c-in-type-2-diabetes"
+  },
+  {
+   "asset": "CagriSema (cagrilintide + semaglutide)",
+   "company": "Novo Nordisk",
+   "mechanism": "amylin类似物 + GLP-1联合（每周一次皮下注射）",
+   "phase": "已递交FDA(2025-12)，预计2026Q4获得决定；REDEFINE-1 68周20.4%",
+   "url": "https://www.biospace.com/press-releases/novo-nordisk-files-for-fda-approval-of-cagrisema-the-first-once-weekly-combination-of-glp-1-and-amylin-analogues-for-weight-management"
+  },
+  {
+   "asset": "zenagamtide (amycretin)",
+   "company": "Novo Nordisk",
+   "mechanism": "GLP-1与amylin双受体单分子激动剂（皮下每周一次）",
+   "phase": "皮下制剂3期；36周最高24.3%(小样本早期数据)",
+   "url": "https://www.epocrates.com/online/article/whats-next-in-obesity-pharmacotherapy"
+  },
+  {
+   "asset": "zenagamtide 口服制剂",
+   "company": "Novo Nordisk",
+   "mechanism": "GLP-1/amylin双激动剂口服制剂",
+   "phase": "3期AMAZE 9已启动（口服）；2b期数据EASD 2026",
+   "url": "https://pharmaphorum.com/news/oral-wegovy-bolsters-novo-q3"
+  },
+  {
+   "asset": "Wegovy片剂 (口服semaglutide)",
+   "company": "Novo Nordisk",
+   "mechanism": "口服GLP-1受体激动剂（肽类，口服制剂）",
+   "phase": "已于2026年1月在美国上市；Q3销售54亿丹麦克朗",
+   "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
+  },
+  {
+   "asset": "HRS-1596",
+   "company": "Jiangsu Hengrui (授权给Novo Nordisk)",
+   "mechanism": "口服GLP-1受体激动剂，每周一次（小分子）",
+   "phase": "临床阶段（Novo授权，首付3亿美元；具体阶段未核实）",
+   "url": "https://www.emarketer.com/content/novo-s--2-6b-deal-shows-china-s-expanding-role-global-pharma-r-d"
+  },
+  {
+   "asset": "survodutide",
+   "company": "Boehringer Ingelheim / Zealand Pharma",
+   "mechanism": "GLP-1/胰高血糖素双激动剂（肽类，每周一次）",
+   "phase": "3期：SYNCHRONIZE-1 76周12.2-13.0%；因胃肠不良事件停药最高19%",
+   "url": "https://diabetesonthenet.com/diabetes-primary-care/ada-2026/"
+  },
+  {
+   "asset": "maridebart cafraglutide (MariTide)",
+   "company": "Amgen",
+   "mechanism": "GLP-1激动剂 + GIP受体拮抗抗体的偶联分子（每月一次皮下注射）",
+   "phase": "3期MARITIME进行中；2期52周最高约16%",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000153/amgn-20260930earningsrelea.htm"
+  },
+  {
+   "asset": "berobenatide (PF-08653944, 原MET-097i)",
+   "company": "Pfizer (收购Metsera)",
+   "mechanism": "超长效cAMP偏向性GLP-1受体激动剂（肽类，每周起始后每月一次）",
+   "phase": "2b期VESPER-3：28周最高12.3%；3期(约10项)2026年推进",
+   "url": "https://www.businesswire.com/news/home/20260202566685/en/Pfizers-Ultra-Long-Acting-Injectable-GLP-1-RA-Shows-solid-and-Continued-Weight-Loss-with-Monthly-Dosing-in-Phase-2b-Trial"
+  },
+  {
+   "asset": "MET-233i",
+   "company": "Pfizer (收购Metsera)",
+   "mechanism": "长效amylin类似物（肽类，每月注射）",
+   "phase": "临床阶段（具体阶段未核实）",
+   "url": "https://pharmaphorum.com/news/pfizers-2bn-obesity-bet-and-other-weight-loss-news"
+  },
+  {
+   "asset": "YP05002",
+   "company": "Fosun Pharma子公司YaoPharma (授权给Pfizer)",
+   "mechanism": "口服小分子GLP-1受体激动剂",
+   "phase": "1期(Pfizer将与PF-07976016联合测试)",
+   "url": "https://www.biospace.com/deals/after-metsera-battle-pfizer-heads-to-china-for-another-obesity-deal-worth-up-to-1-9b"
+  },
+  {
+   "asset": "PF-07976016",
+   "company": "Pfizer",
+   "mechanism": "口服GIP受体拮抗剂（小分子）",
+   "phase": "临床阶段（拟与YP05002联用；具体阶段未核实）",
+   "url": "https://pharmaphorum.com/news/pfizers-2bn-obesity-bet-and-other-weight-loss-news"
+  },
+  {
+   "asset": "danuglipron / lotiglipron",
+   "company": "Pfizer",
+   "mechanism": "口服小分子GLP-1受体激动剂",
+   "phase": "已终止（因毒性）",
+   "url": "https://pharmaphorum.com/news/pfizers-2bn-obesity-bet-and-other-weight-loss-news"
+  },
+  {
+   "asset": "ecnoglutide (XW003)",
+   "company": "Sciwind Biosciences (与Pfizer中国合作)",
+   "mechanism": "cAMP偏向性长效GLP-1受体激动剂（肽类，每周皮下；另有口服）",
+   "phase": "2026-03在中国获批；与Wegovy头对头2期20周多减35%",
+   "url": "https://www.pharmaceutical-technology.com/news/ada-2026-conference-obesity-highlights-eli-lilly-boehringer-ingelheim-sciwind-biosciences/"
+  },
+  {
+   "asset": "petrelintide",
+   "company": "Zealand Pharma / Roche",
+   "mechanism": "长效amylin类似物（肽类，每周一次）",
+   "phase": "2期ZUPREME-1：42周最高10.7%；ZUPREME-2预计2026H2；计划3期",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-03-05"
+  },
+  {
+   "asset": "CT-388",
+   "company": "Roche",
+   "mechanism": "GLP-1/GIP双激动剂（肽类，每周一次皮下注射）",
+   "phase": "临床阶段；拟于2026晚些时候开始与petrelintide的2期联用试验（单药阶段未核实）",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-03-05"
+  },
+  {
+   "asset": "elecoglipron (AZD5004)",
+   "company": "AstraZeneca",
+   "mechanism": "口服小分子GLP-1受体激动剂，每日一次",
+   "phase": "2b期VISTA：36周11.8%；3期EMBOLD/ELUMINATE启动",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/elecoglipron-an-oral-small-molecule-glp-1-ra-moves-to-phase-iii-programme.html"
+  },
+  {
+   "asset": "aleniglipron (GSBR-1290)",
+   "company": "Structure Therapeutics",
+   "mechanism": "口服小分子GLP-1受体激动剂，每日一次",
+   "phase": "2b期完成（36周约8-11%）；3期计划2026H2",
+   "url": "https://www.goodrx.com/hcp/clinical-resources/glp-1-hcp/upcoming-weight-loss-drugs"
+  },
+  {
+   "asset": "mazdutide (IBI362)",
+   "company": "Innovent Biologics (在中国获批，Lilly持有授权)",
+   "mechanism": "GLP-1/胰高血糖素双激动剂（肽类，每周一次）",
+   "phase": "中国已获批；3期GLORY-2 9 mg 60周16.6%",
+   "url": "https://www.goodrx.com/hcp/clinical-resources/glp-1-hcp/upcoming-weight-loss-drugs"
+  },
+  {
+   "asset": "ribupatide (HRS9531/KAI-9531)",
+   "company": "Jiangsu Hengrui / Kailera",
+   "mechanism": "GLP-1/GIP双激动剂（肽类；皮下每周与口服两种制剂）",
+   "phase": "3期进行中；2期皮下32周约18%",
+   "url": "https://www.goodrx.com/hcp/clinical-resources/glp-1-hcp/upcoming-weight-loss-drugs"
+  },
+  {
+   "asset": "trevogrumab + semaglutide",
+   "company": "Regeneron",
+   "mechanism": "抗肌肉生长抑制素抗体（单抗）联合GLP-1",
+   "phase": "2期：52周瘦体重损失4.2% vs 7.3%(75 mg)；公司名来自作者已知信息，所引页面未标出",
+   "url": "https://diabetesonthenet.com/diabetes-primary-care/easd-2026/"
+  },
+  {
+   "asset": "ASC30",
+   "company": "Ascletis",
+   "mechanism": "口服小分子GLP-1受体激动剂（每日一次；另有皮下制剂）",
+   "phase": "2期完成；7.7%(13周，安慰剂校正)；计划与FDA开2期末会议",
+   "url": "https://pharmaphorum.com/news/pfizers-2bn-obesity-bet-and-other-weight-loss-news"
+  },
+  {
+   "asset": "WVE-007",
+   "company": "Wave Life Sciences",
+   "mechanism": "靶向INHBE的寡核苷酸（siRNA类）",
+   "phase": "1期完成，2期计划中（2025-12报道，现状未核实）",
+   "url": "https://pharmaphorum.com/news/pfizers-2bn-obesity-bet-and-other-weight-loss-news"
+  },
+  {
+   "asset": "BI 3034701",
+   "company": "Boehringer Ingelheim (与Gubra)",
+   "mechanism": "三重激动剂肽（受体未披露）",
+   "phase": "进入2期（2025-12报道）",
+   "url": "https://pharmaphorum.com/news/pfizers-2bn-obesity-bet-and-other-weight-loss-news"
+  },
+  {
+   "asset": "OTR Therapeutics口服代谢平台",
+   "company": "Zealand Pharma",
+   "mechanism": "口服小分子代谢疾病平台",
+   "phase": "平台合作（首付最高3,000万美元，里程碑最高25亿美元）；靶点未披露",
+   "url": "https://www.fiercepharma.com/pharma/pfizer-zealand-metabolic-disease-deals-china-1st-private-insurance-formulary"
+  }
+ ],
+ "keyword_taxonomy": {
+  "patients": [
+   "weight loss injection",
+   "Zepbound",
+   "Mounjaro",
+   "Wegovy",
+   "Ozempic for weight loss",
+   "how much does Zepbound cost",
+   "semaglutide side effects",
+   "GLP-1 pill",
+   "compounded semaglutide",
+   "减肥针",
+   "替尔泊肽",
+   "司美格鲁肽",
+   "玛仕度肽",
+   "减肥药价格",
+   "减肥药副作用"
+  ],
+  "clinicians": [
+   "obesity pharmacotherapy guideline",
+   "tirzepatide vs semaglutide",
+   "GLP-1 lean mass loss",
+   "GLP-1 discontinuation weight regain",
+   "GLP-1 maintenance dose",
+   "tirzepatide dosing",
+   "obesity medicine",
+   "肥胖症诊疗指南",
+   "减重药物 肌肉流失",
+   "GLP-1停药反弹",
+   "替尔泊肽 剂量",
+   "体重管理门诊"
+  ],
+  "pharma_rd": [
+   "next-generation obesity drug",
+   "amylin analogue obesity",
+   "triple agonist obesity",
+   "oral GLP-1 small molecule",
+   "muscle preservation obesity",
+   "monthly GLP-1",
+   "retatrutide",
+   "cagrilintide",
+   "maridebart cafraglutide",
+   "obesity siRNA INHBE",
+   "新一代减重药",
+   "口服GLP-1小分子",
+   "双靶点减重药",
+   "三靶点激动剂",
+   "胰淀素类似物"
+  ],
+  "deal_market": [
+   "obesity license deal",
+   "GLP-1 licensing deal upfront",
+   "obesity drug acquisition",
+   "China GLP-1 out-licensing",
+   "semaglutide generic",
+   "semaglutide patent expiry",
+   "obesity BD partnering",
+   "Metsera Pfizer",
+   "减重药 授权交易",
+   "GLP-1 对外授权",
+   "司美格鲁肽 仿制药",
+   "司美格鲁肽 专利到期",
+   "减肥药 BD合作"
+  ],
+  "investors": [
+   "Eli Lilly stock",
+   "Novo Nordisk stock",
+   "obesity drug market forecast",
+   "GLP-1 sales",
+   "Zepbound sales",
+   "Wegovy pill prescriptions",
+   "GLP-1 price cut",
+   "Medicare GLP-1 coverage",
+   "Viking Therapeutics stock",
+   "礼来 股价",
+   "诺和诺德 股价",
+   "减重药 市场规模",
+   "GLP-1概念股",
+   "医保 减肥药 谈判"
+  ]
+ },
+ "limits": [
+  "No Google Trends, Google Keyword Planner, Baidu Index, Semrush or Ahrefs access was available in this run, so search volumes, interest-over-time and keyword difficulty were not measured; the keyword_taxonomy lists terms to track, not measured demand.",
+  "No prescription-audit data (IQVIA NPA, Symphony, Komodo, Truveta live feeds) was available; prescription and persistence statements rely on published studies and company-reported figures, with different years, populations and definitions that cannot be pooled.",
+  "Anonymous aggregate search data cannot identify which company is searching, so no search-based statement can be turned into buyer intent for a named company.",
+  "Cross-trial efficacy comparisons (estimand, population, duration, dose, T2D vs non-T2D) are not like for like; only SURMOUNT-5 is a head-to-head between tirzepatide and semaglutide. Company-announced topline data (for example TRIUMPH-1, EloraTZP) were not independently peer-reviewed at the time of the sources.",
+  "The 28-asset landscape is shorter than the 30-45 target because the web-search quota ran out partway through; only assets with a source page returned in this session are included. Missing or unverified assets (examples not sourced here: Viking VK2735, Altimmune pemvidutide, Arrowhead/other siRNA, Scholar Rock apitegromab, bimagrumab, Hansoh/Gan & Lee/other Chinese assets, brenipatide) need a follow-up search. Phase labels for HRS-1596, MET-233i, PF-07976016, CT-388, WVE-007 and BI 3034701 were not verified in a primary source.",
+  "Several sources are secondary aggregators or trade pages that did not name the sponsor (GoodRx, Epocrates, Diabetes on the Net, Pharmaceutical Technology); company attribution was added from general knowledge where marked in the entry and should be checked. The Pfizer-Sciwind and Novo-Hengrui items carry no publication date because the pages returned none.",
+  "Global price and reimbursement positions outside the US, UK and China (EU country-level HTA, Germany, France) were not verified in this run; UK NICE data are from the December 2024 guidance and NHS phase rollout status in 2026 was not re-checked.",
+  "The Medicare Bridge, Q3 2026 financials and congress data are as of the sources' dates (to 2026-11); events from 2026-11-15 to 2026-12-04 (for example a CagriSema FDA decision, retatrutide filing) were not checked."
+ ]
+}

@@ -1,0 +1,5 @@
+asset:
+  public_description: "fixture weight-loss asset"
+  benchmark_product: tirzepatide
+  development_stage: Unknown
+  target_mechanism: Unknown        # not assumed

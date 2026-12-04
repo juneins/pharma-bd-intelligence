@@ -1,0 +1,7 @@
+[
+  {"company": "ExampleCo A", "aliases": ["ExampleCo A Inc."], "ctgov_sponsor_names": ["ExampleCo A"], "country": "US", "type": "big_pharma", "tier": "A", "revenue_usd_bn": 1.0, "revenue_year": 2025},
+  {"company": "ExampleCo B", "aliases": [], "ctgov_sponsor_names": ["ExampleCo B Ltd"], "country": "US", "type": "big_pharma", "tier": "A", "revenue_usd_bn": null, "revenue_year": null},
+  {"company": "ExampleCo C", "aliases": [], "ctgov_sponsor_names": [], "country": "US", "type": "mid_pharma", "tier": "B", "revenue_usd_bn": null, "revenue_year": null},
+  {"company": "ExampleCo D", "aliases": [], "ctgov_sponsor_names": [], "country": "US", "type": "biotech", "tier": "B", "revenue_usd_bn": null, "revenue_year": null},
+  {"company": "ExampleCo E", "aliases": [], "ctgov_sponsor_names": [], "country": "US", "type": "biotech", "tier": "B", "revenue_usd_bn": null, "revenue_year": null}
+]

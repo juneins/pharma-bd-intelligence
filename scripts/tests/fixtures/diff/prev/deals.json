@@ -1,0 +1,14 @@
+[
+  {
+    "area": "obesity",
+    "asset": "X1",
+    "buyer": "ExampleCo A",
+    "date": "2025-01-10",
+    "deal_type": "license",
+    "id": "2025-01-exampleco-a-seller1",
+    "seller": "FakeBio 1",
+    "territory": "global",
+    "total_potential_usd_m": 500,
+    "upfront_usd_m": 100
+  }
+]

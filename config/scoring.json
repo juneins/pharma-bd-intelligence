@@ -1,0 +1,149 @@
+{
+  "_comment": "Buyer Scoring Model configuration. Weights must sum to 1.0. Override per run with --config. Scores are RELATIVE opportunity rankings, not calibrated deal probabilities.",
+  "version": "1.0",
+  "weights": {
+    "strategy_fit": 0.2,
+    "pipeline_gap": 0.2,
+    "tech_complementarity": 0.15,
+    "deal_history": 0.15,
+    "intent_signal": 0.15,
+    "financial_capacity": 0.1,
+    "commercial_reach": 0.05
+  },
+  "rating_scale_max": 5,
+  "min_coverage_for_ranking": 0.6,
+  "penalty": {
+    "points_per_severity": 4,
+    "cap": 20
+  },
+  "need_tags": [
+    "efficacy",
+    "gi_tolerability",
+    "muscle_preservation",
+    "weight_maintenance",
+    "oral_or_convenient_dosing",
+    "low_cogs",
+    "cv_metabolic_benefit",
+    "adherence"
+  ],
+  "source_tier_weight": {
+    "company_filing": 1.0,
+    "company_press_release": 1.0,
+    "regulator": 1.0,
+    "registry": 1.0,
+    "peer_reviewed": 0.9,
+    "tier1_media": 0.8,
+    "trade_media": 0.7,
+    "other": 0.4
+  },
+  "recency_factor": [
+    {
+      "max_age_months": 12,
+      "factor": 1.0
+    },
+    {
+      "max_age_months": 24,
+      "factor": 0.85
+    },
+    {
+      "max_age_months": 36,
+      "factor": 0.7
+    },
+    {
+      "max_age_months": 100000,
+      "factor": 0.5
+    }
+  ],
+  "unknown_date_factor": 0.5,
+  "confidence_labels": [
+    {
+      "min": 70,
+      "label": "High"
+    },
+    {
+      "min": 45,
+      "label": "Medium"
+    },
+    {
+      "min": 0,
+      "label": "Low"
+    }
+  ],
+  "mapping": {
+    "x_fit": {
+      "strategy_fit": 0.4,
+      "pipeline_gap": 0.4,
+      "tech_complementarity": 0.2
+    },
+    "y_intent": {
+      "intent_signal": 0.7,
+      "deal_history": 0.3
+    },
+    "bubble": "financial_capacity",
+    "color": "evidence_confidence"
+  },
+  "presets": {
+    "regional_license": {
+      "weights": {
+        "strategy_fit": 0.2,
+        "pipeline_gap": 0.2,
+        "tech_complementarity": 0.1,
+        "deal_history": 0.15,
+        "intent_signal": 0.15,
+        "financial_capacity": 0.05,
+        "commercial_reach": 0.15
+      }
+    },
+    "asset_acquisition": {
+      "weights": {
+        "strategy_fit": 0.2,
+        "pipeline_gap": 0.2,
+        "tech_complementarity": 0.15,
+        "deal_history": 0.1,
+        "intent_signal": 0.15,
+        "financial_capacity": 0.2,
+        "commercial_reach": 0.0
+      }
+    },
+    "preclinical_asset": {
+      "weights": {
+        "strategy_fit": 0.2,
+        "pipeline_gap": 0.15,
+        "tech_complementarity": 0.2,
+        "deal_history": 0.2,
+        "intent_signal": 0.15,
+        "financial_capacity": 0.05,
+        "commercial_reach": 0.05
+      }
+    }
+  },
+  "basis_caps": {
+    "generic_or_biosimilar": {
+      "strategy_fit": 3,
+      "pipeline_gap": 3,
+      "deal_history": 3,
+      "intent_signal": 2
+    }
+  },
+  "_comment_basis_caps": "Applied when the asset is innovative (score_buyers.py --asset-kind innovative, the default) to buyers whose profile has evidence_basis = generic_or_biosimilar: launching or licensing generics of existing molecules shows commitment to the category, not appetite or capability for an innovative development-stage asset.",
+  "_comment_min_coverage": "A buyer is ranked only when dimensions carrying at least 60% of the weight are known; below that the renormalised score rests on too little evidence and the buyer is listed as unranked.",
+  "scenario_fraction_to_rating": [
+    {
+      "min_fraction": 1.0,
+      "rating": 5
+    },
+    {
+      "min_fraction": 0.5,
+      "rating": 4
+    },
+    {
+      "min_fraction": 0.01,
+      "rating": 3
+    },
+    {
+      "min_fraction": 0.0,
+      "rating": 1
+    }
+  ],
+  "_comment_scenario": "tech_complementarity under --scenario: share of the scenario tags that the buyer has evidenced need_tags for. All matched = 5, at least half = 4, some = 3, none = 1. A buyer with no evidenced need_tags at all stays Unknown."
+}

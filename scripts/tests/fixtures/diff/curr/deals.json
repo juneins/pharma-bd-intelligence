@@ -1,0 +1,26 @@
+[
+  {
+    "area": "obesity",
+    "asset": "X1",
+    "buyer": "ExampleCo A",
+    "date": "2025-01-10",
+    "deal_type": "license",
+    "id": "2025-01-exampleco-a-seller1",
+    "seller": "FakeBio 1",
+    "territory": "global",
+    "total_potential_usd_m": 500,
+    "upfront_usd_m": 100
+  },
+  {
+    "area": "obesity",
+    "asset": "X2",
+    "buyer": "ExampleCo E",
+    "date": "2026-11-20",
+    "deal_type": "acquisition",
+    "id": "2026-11-exampleco-e-seller2",
+    "seller": "FakeBio 2",
+    "territory": "global",
+    "total_potential_usd_m": 900,
+    "upfront_usd_m": 250
+  }
+]

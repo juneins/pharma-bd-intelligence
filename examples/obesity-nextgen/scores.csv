@@ -1,0 +1,87 @@
+rank,company,opportunity_score,coverage,penalty_points,evidence_confidence,confidence_label,x_fit,y_intent,bubble,strategy_fit,pipeline_gap,tech_complementarity,deal_history,intent_signal,financial_capacity,commercial_reach,unknown_dimensions,flags
+1,Eli Lilly,69.18,0.85,12,76.0,High,60.0,100.0,5,5,1,,5,5,5,5,tech_complementarity,
+2,Novo Nordisk,69.18,0.85,12,74.5,High,60.0,100.0,5,5,1,,5,5,5,5,tech_complementarity,
+3,Menarini,67.71,0.7,8,70.0,High,80.0,66.0,,4,4,,4,3,,,tech_complementarity;financial_capacity;commercial_reach,
+4,Eurofarma,66.67,0.75,8,52.5,Medium,80.0,66.0,,4,4,,4,3,,3,tech_complementarity;financial_capacity,
+5,Cipla,66.67,0.75,8,44.62,Low,80.0,66.0,,4,4,,4,3,,3,tech_complementarity;financial_capacity,
+6,Pfizer,66.35,0.85,16,82.75,High,70.0,86.0,5,4,3,,5,4,5,5,tech_complementarity,
+7,Neurocrine Biosciences,63.06,0.85,4,59.5,Medium,80.0,40.0,5,3,5,,2,2,5,3,tech_complementarity,
+8,Chugai Pharmaceutical,59.43,0.7,12,32.5,Low,70.0,60.0,5,3,4,,,3,5,3,tech_complementarity;deal_history,
+9,Boehringer Ingelheim,58.59,0.85,12,80.5,High,60.0,66.0,5,4,2,,4,3,5,5,tech_complementarity,
+10,HK inno.N,58.59,0.85,12,59.5,Medium,80.0,66.0,2,4,4,,4,3,2,3,tech_complementarity,
+11,Madrigal Pharmaceuticals,58.12,0.85,16,71.6,High,70.0,72.0,4,3,4,,5,3,4,3,tech_complementarity,
+12,Alnylam Pharmaceuticals,54.82,0.85,4,85.0,High,60.0,40.0,5,3,3,,2,2,5,4,tech_complementarity,
+13,Bristol Myers Squibb,52.71,0.85,12,66.5,Medium,70.0,32.0,5,2,5,,3,1,5,5,tech_complementarity,
+14,Sanofi,52.24,0.85,16,62.1,Medium,70.0,38.0,5,2,5,,4,1,5,5,tech_complementarity,
+15,Lupin,52.0,0.75,4,73.5,High,60.0,46.0,,3,3,,3,2,,3,tech_complementarity;financial_capacity,capped_generic_basis
+16,Gedeon Richter,52.0,0.75,4,52.5,Medium,60.0,46.0,,3,3,,3,2,,3,tech_complementarity;financial_capacity,capped_generic_basis
+17,STADA,51.71,0.7,4,70.0,High,60.0,46.0,,3,3,,3,2,,,tech_complementarity;financial_capacity;commercial_reach,capped_generic_basis
+18,Royalty Pharma,51.33,0.6,12,60.0,Medium,60.0,52.0,4,3,,,4,2,4,,pipeline_gap;tech_complementarity;commercial_reach,has_severity3_negative
+19,Torrent Pharmaceuticals,51.0,0.6,4,42.0,Low,60.0,40.0,,3,3,,,2,,3,tech_complementarity;deal_history;financial_capacity,capped_generic_basis
+20,Bayer,50.35,0.85,12,80.5,High,70.0,40.0,4,2,5,,2,2,4,5,tech_complementarity,
+21,Corxel Pharmaceuticals,49.25,0.8,12,57.5,Medium,70.0,38.0,3,4,3,,4,1,3,,tech_complementarity;commercial_reach,
+22,Sun Pharma,48.0,0.7,12,55.0,Medium,60.0,40.0,4,3,3,,,2,4,4,tech_complementarity;deal_history,capped_generic_basis
+23,Dr. Reddy's,48.0,0.7,12,49.0,Medium,60.0,40.0,4,3,3,,,2,4,4,tech_complementarity;deal_history,capped_generic_basis
+24,Zydus Lifesciences,47.0,0.6,8,60.0,Medium,60.0,40.0,,3,3,,,2,,3,tech_complementarity;deal_history;financial_capacity,capped_generic_basis
+25,Shionogi,46.57,0.7,12,36.8,Low,60.0,40.0,4,2,4,,,2,4,3,tech_complementarity;deal_history,
+26,Sino Biopharmaceutical,44.94,0.85,8,52.5,Medium,60.0,40.0,3,2,4,,2,2,3,3,tech_complementarity,
+27,Biohaven,44.5,0.8,8,80.0,High,60.0,40.0,3,2,4,,2,2,3,,tech_complementarity;commercial_reach,
+28,CSPC Pharmaceutical,44.0,0.7,16,67.0,Medium,70.0,20.0,4,4,3,,,1,4,3,tech_complementarity;deal_history,
+29,GSK,42.82,0.85,16,70.25,High,60.0,24.0,5,1,5,,4,0,5,4,tech_complementarity,has_severity3_negative
+30,Zealand Pharma,42.12,0.85,12,85.0,High,60.0,40.0,4,4,2,,2,2,4,2,tech_complementarity,
+31,Hanmi Pharmaceutical,41.14,0.7,16,49.0,Medium,70.0,20.0,3,4,3,,,1,3,3,tech_complementarity;deal_history,has_severity3_negative
+32,Kailera Therapeutics,40.47,0.85,16,77.42,High,60.0,38.0,4,4,2,,4,1,4,1,tech_complementarity,
+33,Fosun Pharma,39.43,0.7,12,49.0,Medium,60.0,20.0,3,2,4,,,1,3,3,tech_complementarity;deal_history,
+34,Verdiva Bio,38.12,0.85,16,71.5,High,60.0,38.0,3,4,2,,4,1,3,1,tech_complementarity,
+35,Innovent Biologics,37.41,0.85,12,85.0,High,60.0,26.0,3,4,2,,2,1,3,3,tech_complementarity,
+36,Teva,37.41,0.85,12,73.8,High,50.0,40.0,3,2,3,,2,2,3,4,tech_complementarity,capped_generic_basis
+37,Rhythm Pharmaceuticals,36.94,0.85,16,79.0,High,50.0,38.0,3,2,3,,4,1,3,4,tech_complementarity,
+38,Hansoh Pharma,35.43,0.7,16,47.0,Medium,60.0,20.0,3,4,2,,,1,3,3,tech_complementarity;deal_history,has_severity3_negative
+39,The United Laboratories,34.77,0.65,16,42.88,Low,60.0,20.0,3,4,2,,,1,3,,tech_complementarity;deal_history;commercial_reach,
+40,Johnson & Johnson,34.59,0.85,16,74.5,High,50.0,18.0,5,0,5,,3,0,5,4,tech_complementarity,has_severity3_negative
+41,Arrowhead Pharmaceuticals,34.5,0.8,8,80.0,High,50.0,20.0,4,2,3,,1,1,4,,tech_complementarity;commercial_reach,
+42,Gilead Sciences,32.71,0.85,12,85.0,High,30.0,32.0,5,1,2,,3,1,5,4,tech_complementarity,
+43,Takeda,32.71,0.85,12,73.0,High,30.0,32.0,5,1,2,,3,1,5,4,tech_complementarity,
+44,Innogen Pharmaceutical,32.62,0.65,12,45.5,Medium,60.0,20.0,1,2,4,,,1,1,,tech_complementarity;deal_history;commercial_reach,has_severity3_negative
+45,Huadong Medicine,32.57,0.7,16,33.9,Low,50.0,20.0,4,4,1,,,1,4,3,tech_complementarity;deal_history,has_severity3_negative
+46,Viatris,28.25,0.8,8,80.0,High,30.0,26.0,4,1,2,,2,1,4,,tech_complementarity;commercial_reach,
+47,Jiangsu Hengrui Pharmaceuticals,23.53,0.85,20,59.5,Medium,50.0,20.0,4,4,1,,1,1,4,3,tech_complementarity,has_severity3_negative
+,AstraZeneca,100.0,0.15,0,15.0,Low,,100.0,,,,,5,,,,strategy_fit;pipeline_gap;tech_complementarity;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Roche,100.0,0.15,0,12.75,Low,,100.0,,,,,5,,,,strategy_fit;pipeline_gap;tech_complementarity;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,AbbVie,80.0,0.15,0,12.75,Low,,80.0,,,,,4,,,,strategy_fit;pipeline_gap;tech_complementarity;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Merck & Co,80.0,0.15,0,12.75,Low,,80.0,,,,,4,,,,strategy_fit;pipeline_gap;tech_complementarity;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Regeneron,80.0,0.15,0,12.75,Low,,80.0,,,,,4,,,,strategy_fit;pipeline_gap;tech_complementarity;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Daewoong Pharmaceutical,61.09,0.55,8,38.5,Low,80.0,40.0,,4,4,,,2,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,Dong-A ST,57.82,0.55,4,38.5,Low,70.0,40.0,,3,4,,,2,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,Yuhan,57.82,0.55,4,38.5,Low,70.0,40.0,,3,4,,,2,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,EMS,50.55,0.55,4,38.5,Low,60.0,40.0,,3,3,,,2,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,capped_generic_basis;insufficient_coverage
+,Hypera Pharma,50.55,0.55,4,38.5,Low,60.0,40.0,,3,3,,,2,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,capped_generic_basis;insufficient_coverage
+,Biocon,46.55,0.55,8,38.5,Low,60.0,40.0,,3,3,,,2,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,capped_generic_basis;insufficient_coverage
+,Ascletis Pharma,41.09,0.55,8,55.0,Medium,60.0,20.0,,4,2,,,1,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,Kelun Pharmaceutical,40.0,0.2,0,8.0,Low,40.0,,,2,,,,,,,pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,LG Chem,36.0,0.2,4,14.0,Low,40.0,,,2,,,,,,,pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Livzon Pharmaceutical,36.0,0.2,4,14.0,Low,40.0,,,2,,,,,,,pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Qilu Pharmaceutical,36.0,0.2,4,14.0,Low,40.0,,,2,,,,,,,pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Sciwind Biosciences,29.82,0.55,12,50.5,Medium,50.0,20.0,,2,3,,,1,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage;has_severity3_negative
+,Gan & Lee Pharmaceuticals,29.82,0.55,12,40.0,Low,50.0,20.0,,4,1,,,1,,,tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,Hikma Pharmaceuticals,28.0,0.5,4,50.0,Medium,20.0,32.0,,1,,,3,1,,,pipeline_gap;tech_complementarity;financial_capacity;commercial_reach,insufficient_coverage
+,Hims & Hers Health,24.36,0.55,12,49.0,Medium,40.0,34.0,,2,,,1,2,,3,pipeline_gap;tech_complementarity;financial_capacity,insufficient_coverage;has_severity3_negative
+,Otsuka,24.0,0.5,8,50.0,Medium,20.0,32.0,,1,,,3,1,,,pipeline_gap;tech_complementarity;financial_capacity;commercial_reach,insufficient_coverage
+,Merck KGaA,24.0,0.5,8,44.0,Low,20.0,40.0,,1,,,2,2,,,pipeline_gap;tech_complementarity;financial_capacity;commercial_reach,insufficient_coverage
+,Nestle Health Science,22.0,0.5,12,35.0,Low,40.0,34.0,,2,,,1,2,,,pipeline_gap;tech_complementarity;financial_capacity;commercial_reach,insufficient_coverage;has_severity3_negative
+,Sumitomo Pharma,20.57,0.35,8,35.0,Low,20.0,40.0,,1,,,,2,,,pipeline_gap;tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,Servier,18.0,0.5,8,50.0,Medium,20.0,26.0,,1,,,2,1,,,pipeline_gap;tech_complementarity;financial_capacity;commercial_reach,insufficient_coverage
+,Astellas,12.0,0.35,8,35.0,Low,20.0,20.0,,1,,,,1,,,pipeline_gap;tech_complementarity;deal_history;financial_capacity;commercial_reach,insufficient_coverage
+,Abbott,12.0,0.5,8,32.0,Low,20.0,20.0,,1,,,1,1,,,pipeline_gap;tech_complementarity;financial_capacity;commercial_reach,insufficient_coverage
+,Akeso,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Amgen,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Biogen,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Daiichi Sankyo,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Hisun Pharmaceutical,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Novartis,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Organon,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Salubris Pharmaceuticals,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Sandoz,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Tonghua Dongbao,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Vertex Pharmaceuticals,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage
+,Zai Lab,,0,0,0.0,Low,,,,,,,,,,,strategy_fit;pipeline_gap;tech_complementarity;deal_history;intent_signal;financial_capacity;commercial_reach,insufficient_coverage

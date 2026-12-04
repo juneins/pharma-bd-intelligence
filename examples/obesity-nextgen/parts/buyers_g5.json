@@ -1,0 +1,2361 @@
+[
+ {
+  "company": "Jiangsu Hengrui Pharmaceuticals",
+  "country": "CN",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "HRS9531 (KAI-9531)",
+    "mechanism": "GLP-1/GIP dual agonist",
+    "modality": "peptide injectable (weekly)",
+    "phase": "filed",
+    "origin": "internal; ex-Greater-China rights licensed to Kailera",
+    "url": "https://www.biopharmadive.com/news/kailera-hengrui-obesity-drug-results-china/753050/"
+   },
+   {
+    "asset": "HRS-7535 (KAI-7535)",
+    "mechanism": "oral small-molecule GLP-1 agonist",
+    "modality": "oral small molecule",
+    "phase": "Phase 3",
+    "origin": "internal; ex-Greater-China rights licensed to Kailera",
+    "url": "https://www.fiercebiotech.com/biotech/kaileras-oral-glp-1-asset-hits-goals-chinese-phase-3-obesity-and-diabetes-trials"
+   },
+   {
+    "asset": "HRS-1596",
+    "mechanism": "oral GLP-1/GIP dual agonist",
+    "modality": "oral (weekly)",
+    "phase": "preclinical",
+    "origin": "internal; ex-China rights licensed to Novo Nordisk (Phase 1-ready)",
+    "url": "https://www.biopharmadive.com/news/novo-hengrui-oral-obesity-drug-deal/831607/"
+   }
+  ],
+  "strategy_summary": "恒瑞在肥胖领域为自研+对外授权模式:HRS9531(注射)已递交NDA,口服HRS-7535进入III期,HRS-1596于2026年9月授予Novo(首付3亿美元),大中华区以外权益多已授予Kailera/Novo。公司2025年BD全部为对外授权,未见引进肥胖资产的迹象;本轮未检索到其公开寻求外部减重资产的表述。",
+  "why_buy": [
+   "恒瑞拥有中国最完整的GLP-1/GIP注射与口服管线及商业化体系,如有差异化机制,可能作为共同开发/权益交换对象",
+   "现金与盈利能力强(2025年净利润约77亿元),具备支付能力"
+  ],
+  "why_not": [
+   "注射与口服GLP-1/GIP均已进入后期或申报,外部减重资产对其高度重复",
+   "主要角色是授权方而非引进方,公开材料中无引进交易",
+   "大中华区权益已在自研管线内,通常不需要再引进"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-09-29",
+    "signal": "Novo Nordisk以3亿美元首付款获得HRS-1596大中华区以外权益(对外授权)",
+    "strength": "medium",
+    "url": "https://www.biopharmadive.com/news/novo-hengrui-oral-obesity-drug-deal/831607/"
+   }
+  ],
+  "historical_deals": [
+   "2024-05 Kailera<-Hengrui HRS9531等(对外授权,非买方交易)",
+   "2026-09 Novo<-Hengrui HRS-1596(对外授权,非买方交易)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅可讨论大中华区以外权益互换或联合开发,而非中国区引进",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖/代谢是重点投入领域(多款自研后期资产),但无外部引进诉求证据,按量表取'重点领域且积极投入'。",
+    "evidence": [
+     {
+      "claim": "恒瑞2025年营收316.29亿元(同比+13.0%),创新药销售163.42亿元,授权收入33.92亿元;2025年BD均为对外授权,未列出引进交易。",
+      "url": "https://finance.eastmoney.com/news/1354,202603253684436050.html",
+      "title": "恒瑞医药2025年:营收净利再创新高,创新药销售增长,BD交易活跃",
+      "source_type": "trade_media",
+      "date": "2026-03-25"
+     },
+     {
+      "claim": "口服GLP-1小分子HRS-7535在中国两项III期(肥胖、2型糖尿病)均达主要终点,肥胖组最高减重约10.9%;恒瑞保留大中华区权益。",
+      "url": "https://www.fiercebiotech.com/biotech/kaileras-oral-glp-1-asset-hits-goals-chinese-phase-3-obesity-and-diabetes-trials",
+      "title": "Kailera's oral GLP-1 asset hits goals in Chinese phase 3 obesity and diabetes trials",
+      "source_type": "tier1_media",
+      "date": "unknown"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 1,
+    "rationale": "注射GLP-1/GIP已递交NDA、口服GLP-1 III期、下一代口服已授出,管线饱和,仅有补充性缺口。",
+    "evidence": [
+     {
+      "claim": "恒瑞2024年5月将HRS9531等多个GLP-1候选药的大中华区以外权益授予Kailera(恒瑞持股20%);HRS9531为每周一次GLP-1/GIP双靶点注射剂,中国III期48周减重约18%。",
+      "url": "https://www.biopharmadive.com/news/kailera-hengrui-obesity-drug-results-china/753050/",
+      "title": "Kailera/Hengrui obesity drug results",
+      "source_type": "trade_media",
+      "date": "2025-07-15"
+     },
+     {
+      "claim": "HRS9531减重适应症NDA于2025年9月获NMPA受理;口服片剂26周最高减重12.1%。",
+      "url": "https://www.itiger.com/news/2618940751",
+      "title": "减重大战再添中国玩家:翰森奥莱泊肽III期成功",
+      "source_type": "trade_media",
+      "date": "2026-03-07"
+     },
+     {
+      "claim": "口服GLP-1小分子HRS-7535在中国两项III期(肥胖、2型糖尿病)均达主要终点,肥胖组最高减重约10.9%;恒瑞保留大中华区权益。",
+      "url": "https://www.fiercebiotech.com/biotech/kaileras-oral-glp-1-asset-hits-goals-chinese-phase-3-obesity-and-diabetes-trials",
+      "title": "Kailera's oral GLP-1 asset hits goals in Chinese phase 3 obesity and diabetes trials",
+      "source_type": "tier1_media",
+      "date": "unknown"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": 1,
+    "rationale": "作为买方几乎不引进:2025年BD全部为对外授权,Fierce亦称其主要为授权方;仅给最低档。",
+    "evidence": [
+     {
+      "claim": "恒瑞2025年营收316.29亿元(同比+13.0%),创新药销售163.42亿元,授权收入33.92亿元;2025年BD均为对外授权,未列出引进交易。",
+      "url": "https://finance.eastmoney.com/news/1354,202603253684436050.html",
+      "title": "恒瑞医药2025年:营收净利再创新高,创新药销售增长,BD交易活跃",
+      "source_type": "trade_media",
+      "date": "2026-03-25"
+     },
+     {
+      "claim": "Fierce称恒瑞主要是授权方(BMS、GSK、Novo、Kailera),并采用NewCo模式;该文未讨论恒瑞的引进交易。",
+      "url": "https://www.fiercebiotech.com/biotech/hengrui-has-become-go-source-china-biopharma-innovation-whats-its-secret",
+      "title": "Hengrui has become the go-to source of China biopharma innovation",
+      "source_type": "tier1_media",
+      "date": "unknown"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其公开寻求外部减重资产;近期信号均为对外授权。",
+    "evidence": [
+     {
+      "claim": "2026年9月29日Novo Nordisk以3亿美元首付款、至多26亿美元里程碑获得口服每周一次GLP-1/GIP药物HRS-1596的大中华区以外权益(Phase 1-ready)。",
+      "url": "https://www.biopharmadive.com/news/novo-hengrui-oral-obesity-drug-deal/831607/",
+      "title": "Novo Hengrui oral obesity drug deal",
+      "source_type": "trade_media",
+      "date": "2026-09-29",
+      "strength": "medium"
+     },
+     {
+      "claim": "恒瑞2025年营收316.29亿元(同比+13.0%),创新药销售163.42亿元,授权收入33.92亿元;2025年BD均为对外授权,未列出引进交易。",
+      "url": "https://finance.eastmoney.com/news/1354,202603253684436050.html",
+      "title": "恒瑞医药2025年:营收净利再创新高,创新药销售增长,BD交易活跃",
+      "source_type": "trade_media",
+      "date": "2026-03-25"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "2025年营收316亿元、净利77亿元,GSK合作收到5亿美元首付款;可负担3亿-10亿美元级首付,1亿美元以上级别未见证据。",
+    "evidence": [
+     {
+      "claim": "恒瑞2025年营收316.29亿元(同比+13.0%),创新药销售163.42亿元,授权收入33.92亿元;2025年BD均为对外授权,未列出引进交易。",
+      "url": "https://finance.eastmoney.com/news/1354,202603253684436050.html",
+      "title": "恒瑞医药2025年:营收净利再创新高,创新药销售增长,BD交易活跃",
+      "source_type": "trade_media",
+      "date": "2026-03-25"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国强势全国商业化体系;海外主要通过授权,自有海外商业化未证实。",
+    "evidence": [
+     {
+      "claim": "恒瑞2025年营收316.29亿元(同比+13.0%),创新药销售163.42亿元,授权收入33.92亿元;2025年BD均为对外授权,未列出引进交易。",
+      "url": "https://finance.eastmoney.com/news/1354,202603253684436050.html",
+      "title": "恒瑞医药2025年:营收净利再创新高,创新药销售增长,BD交易活跃",
+      "source_type": "trade_media",
+      "date": "2026-03-25"
+     },
+     {
+      "claim": "Fierce称恒瑞主要是授权方(BMS、GSK、Novo、Kailera),并采用NewCo模式;该文未讨论恒瑞的引进交易。",
+      "url": "https://www.fiercebiotech.com/biotech/hengrui-has-become-go-source-china-biopharma-innovation-whats-its-secret",
+      "title": "Hengrui has become the go-to source of China biopharma innovation",
+      "source_type": "tier1_media",
+      "date": "unknown"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自有注射与口服GLP-1/GIP管线高度重叠,外部资产冗余",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "HRS9531减重适应症NDA于2025年9月获NMPA受理;口服片剂26周最高减重12.1%。",
+      "url": "https://www.itiger.com/news/2618940751",
+      "title": "减重大战再添中国玩家:翰森奥莱泊肽III期成功",
+      "source_type": "trade_media",
+      "date": "2026-03-07"
+     },
+     {
+      "claim": "口服GLP-1小分子HRS-7535在中国两项III期(肥胖、2型糖尿病)均达主要终点,肥胖组最高减重约10.9%;恒瑞保留大中华区权益。",
+      "url": "https://www.fiercebiotech.com/biotech/kaileras-oral-glp-1-asset-hits-goals-chinese-phase-3-obesity-and-diabetes-trials",
+      "title": "Kailera's oral GLP-1 asset hits goals in Chinese phase 3 obesity and diabetes trials",
+      "source_type": "tier1_media",
+      "date": "unknown"
+     }
+    ]
+   },
+   {
+    "factor": "刚与Novo、Kailera签署对外授权,战略重心为授权输出",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2026年9月29日Novo Nordisk以3亿美元首付款、至多26亿美元里程碑获得口服每周一次GLP-1/GIP药物HRS-1596的大中华区以外权益(Phase 1-ready)。",
+      "url": "https://www.biopharmadive.com/news/novo-hengrui-oral-obesity-drug-deal/831607/",
+      "title": "Novo Hengrui oral obesity drug deal",
+      "source_type": "trade_media",
+      "date": "2026-09-29",
+      "strength": "medium"
+     },
+     {
+      "claim": "Fierce称恒瑞主要是授权方(BMS、GSK、Novo、Kailera),并采用NewCo模式;该文未讨论恒瑞的引进交易。",
+      "url": "https://www.fiercebiotech.com/biotech/hengrui-has-become-go-source-china-biopharma-innovation-whats-its-secret",
+      "title": "Hengrui has become the go-to source of China biopharma innovation",
+      "source_type": "tier1_media",
+      "date": "unknown"
+     }
+    ]
+   },
+   {
+    "factor": "中国GLP-1价格战压缩利润空间",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "中国GLP-1市场进入价格战与利润压缩阶段:司美格鲁肽核心专利2026年3月到期,至少10家国内药企申报生物类似药,替尔泊肽单剂价格大幅下降;华东医药与恒瑞在推进口服管线。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 4.41,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Innovent Biologics",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "Mazdutide (玛仕度肽)",
+    "mechanism": "GCG/GLP-1 dual agonist",
+    "modality": "peptide injectable (weekly)",
+    "phase": "marketed",
+    "origin": "licensed from Eli Lilly (China rights)",
+    "url": "https://www.placera.se/pressmeddelanden/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-20261114"
+   }
+  ],
+  "strategy_summary": "信达以玛仕度肽(从Lilly引进中国权益)切入肥胖/2型糖尿病,2025年上市,2026年11月纳入医保(仅T2D)。公司将心血管与代谢列为重点领域之一,2025年BD以对外授权(Takeda、Lilly、Roche)为主。本轮未检索到其他肥胖管线细节或公开寻求外部减重资产的表述。",
+  "why_buy": [
+   "已有商业化经验,若新药机制与mazdutide互补可作为组合/下一代选择",
+   "以引进Lilly资产起家,有引进肥胖药的先例"
+  ],
+  "why_not": [
+   "mazdutide为核心增长产品,竞争性外部资产可能蚕食",
+   "GLP-1市场价格战致利润承压,公司刚实现首个全年盈利",
+   "本轮未发现其寻求外部减重资产的公开信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-14",
+    "signal": "mazdutide新增纳入2026年国家医保目录(仅T2D)",
+    "strength": "weak",
+    "url": "https://www.placera.se/pressmeddelanden/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-20261114"
+   },
+   {
+    "date": "2025-12-12",
+    "signal": "mazdutide青少年肥胖1b期数据(弱信号)",
+    "strength": "weak",
+    "url": "https://www.quamnet.com/post/Qiviy9_LQkSR4ho15Ei81"
+   }
+  ],
+  "historical_deals": [
+   "2019 Innovent<-Eli Lilly mazdutide(中国权益;年份据所知,未在本轮来源中核实)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "大中华区许可(含共同开发选择权),可与mazdutide做组合/序贯",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "心血管与代谢为重点领域且已商业化mazdutide、持续投入;未见明确'外部寻求资产'声明,故取4。",
+    "evidence": [
+     {
+      "claim": "信达2025年总收入约130亿元(+38.4%),产品收入119亿元;心血管与代谢为重点领域之一;2025年BD集中于对外授权(Takeda、Lilly、Roche等)。",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-2025-annual-results-and-business-updates",
+      "title": "Innovent Announces 2025 Annual Results and Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-03-26"
+     },
+     {
+      "claim": "玛仕度肽(mazdutide, GCG/GLP-1双靶点)为信达从Eli Lilly引进的中国权益产品,2026年11月新增纳入国家医保目录(仅2型糖尿病适应症),2027-01-01起生效。",
+      "url": "https://www.placera.se/pressmeddelanden/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-20261114",
+      "title": "Innovent announces seven innovative products ... 2026 NRDL",
+      "source_type": "company_press_release",
+      "date": "2026-11-14"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "已有上市的GCG/GLP-1;本轮来源未列其他肥胖在研资产,无法判断更大缺口,按'选择性缺口'保守评分(信息不完整)。",
+    "evidence": [
+     {
+      "claim": "玛仕度肽(mazdutide, GCG/GLP-1双靶点)为信达从Eli Lilly引进的中国权益产品,2026年11月新增纳入国家医保目录(仅2型糖尿病适应症),2027-01-01起生效。",
+      "url": "https://www.placera.se/pressmeddelanden/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-20261114",
+      "title": "Innovent announces seven innovative products ... 2026 NRDL",
+      "source_type": "company_press_release",
+      "date": "2026-11-14"
+     },
+     {
+      "claim": "信达2025年总收入约130亿元(+38.4%),产品收入119亿元;心血管与代谢为重点领域之一;2025年BD集中于对外授权(Takeda、Lilly、Roche等)。",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-2025-annual-results-and-business-updates",
+      "title": "Innovent Announces 2025 Annual Results and Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-03-26"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "mazdutide引进自Lilly,属偶发的代谢类引进;近3年未检索到代谢类引进交易,近年BD以对外授权为主。",
+    "evidence": [
+     {
+      "claim": "玛仕度肽(mazdutide, GCG/GLP-1双靶点)为信达从Eli Lilly引进的中国权益产品,2026年11月新增纳入国家医保目录(仅2型糖尿病适应症),2027-01-01起生效。",
+      "url": "https://www.placera.se/pressmeddelanden/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-20261114",
+      "title": "Innovent announces seven innovative products ... 2026 NRDL",
+      "source_type": "company_press_release",
+      "date": "2026-11-14"
+     },
+     {
+      "claim": "信达2025年总收入约130亿元(+38.4%),产品收入119亿元;心血管与代谢为重点领域之一;2025年BD集中于对外授权(Takeda、Lilly、Roche等)。",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-2025-annual-results-and-business-updates",
+      "title": "Innovent Announces 2025 Annual Results and Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-03-26"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未检索到信达公开寻求减重外部资产的信号。",
+    "evidence": [
+     {
+      "claim": "信达2025年总收入约130亿元(+38.4%),产品收入119亿元;心血管与代谢为重点领域之一;2025年BD集中于对外授权(Takeda、Lilly、Roche等)。",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-2025-annual-results-and-business-updates",
+      "title": "Innovent Announces 2025 Annual Results and Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-03-26"
+     },
+     {
+      "claim": "玛仕度肽在中国青少年肥胖的1b期研究12周后4mg和6mg组BMI较基线分别下降8.78%和10.99%。",
+      "url": "https://www.quamnet.com/post/Qiviy9_LQkSR4ho15Ei81",
+      "title": "Quamnet: mazdutide adolescent Phase 1b",
+      "source_type": "other",
+      "date": "2025-12-12",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "2025年营收约130亿元(约18亿美元)并首次全年盈利;对外授权累计首付款可观,可承担5千万-3亿美元首付。",
+    "evidence": [
+     {
+      "claim": "信达2025年总收入约130亿元(+38.4%),产品收入119亿元;心血管与代谢为重点领域之一;2025年BD集中于对外授权(Takeda、Lilly、Roche等)。",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-2025-annual-results-and-business-updates",
+      "title": "Innovent Announces 2025 Annual Results and Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-03-26"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国肿瘤+代谢商业化网络强;海外以合作为主。",
+    "evidence": [
+     {
+      "claim": "信达2025年总收入约130亿元(+38.4%),产品收入119亿元;心血管与代谢为重点领域之一;2025年BD集中于对外授权(Takeda、Lilly、Roche等)。",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-2025-annual-results-and-business-updates",
+      "title": "Innovent Announces 2025 Annual Results and Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-03-26"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "mazdutide为自家核心产品,同类外部资产或冲突",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "玛仕度肽(mazdutide, GCG/GLP-1双靶点)为信达从Eli Lilly引进的中国权益产品,2026年11月新增纳入国家医保目录(仅2型糖尿病适应症),2027-01-01起生效。",
+      "url": "https://www.placera.se/pressmeddelanden/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-20261114",
+      "title": "Innovent announces seven innovative products ... 2026 NRDL",
+      "source_type": "company_press_release",
+      "date": "2026-11-14"
+     },
+     {
+      "claim": "信达2025年上市玛仕度肽并获得肥胖适应症批准,但未披露销售额;文章指出GLP-1市场正转向价格敏感阶段。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   },
+   {
+    "factor": "GLP-1价格战与医保降价压力",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "信达2025年上市玛仕度肽并获得肥胖适应症批准,但未披露销售额;文章指出GLP-1市场正转向价格敏感阶段。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 1.82,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Hansoh Pharma",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "HS-20094 (奥莱泊肽)",
+    "mechanism": "GLP-1R/GIPR dual agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal; ex-China rights licensed to Regeneron",
+    "url": "https://www.itiger.com/news/2618940751"
+   },
+   {
+    "asset": "GLP-1 (HS-10535 per public reports)",
+    "mechanism": "oral small-molecule GLP-1",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "internal; licensed to Merck & Co.",
+    "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-2b-pact-hansohs-potential-rival-zepbound"
+   }
+  ],
+  "strategy_summary": "翰森的肥胖资产以对外授权为主:HS-20094中国III期成功(48周最高减重19.3%)并计划递交NDA,大中华区以外权益授予Regeneron(首付8000万美元),临床前口服GLP-1授予Merck(首付1.12亿美元)。公司关注领域含肿瘤、中枢、代谢、免疫;未发现其引进肥胖资产的声明。",
+  "why_buy": [
+   "中国注射型GLP-1/GIP即将递交,商业化团队与医院渠道成熟",
+   "授权收入显示BD能力强,可考虑中国区联合推广"
+  ],
+  "why_not": [
+   "自有GLP-1/GIP后期资产已覆盖,且临床前口服已授出",
+   "公开信息显示其多为授权方",
+   "外部资产与其中国上市计划重叠"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-03-07",
+    "signal": "HS-20094中国III期成功,计划递交上市申请",
+    "strength": "weak",
+    "url": "https://www.itiger.com/news/2618940751"
+   }
+  ],
+  "historical_deals": [
+   "2025-06 Regeneron<-Hansoh HS-20094(对外授权)",
+   "2024 Merck<-Hansoh 临床前GLP-1(对外授权)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅考虑联合推广或差异化机制互补",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "代谢为重点领域之一并有Ph3资产,投入积极;无外部引进诉求证据。",
+    "evidence": [
+     {
+      "claim": "翰森2025年收入150.28亿元(+22.6%),关注领域含肿瘤、中枢、代谢、免疫;摘要未提及引进策略。",
+      "url": "https://quartr.com/events/hansoh-pharmaceutical-group-3692-h2-2025_FsyDBoUA",
+      "title": "Hansoh Pharmaceutical Group (3692) H2 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026-03"
+     },
+     {
+      "claim": "HS-20094(奥莱泊肽)中国III期(604例)48周最高减重19.3%,翰森计划近期递交上市申请。",
+      "url": "https://www.itiger.com/news/2618940751",
+      "title": "减重大战再添中国玩家:翰森奥莱泊肽III期成功",
+      "source_type": "trade_media",
+      "date": "2026-03-07"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "注射GLP-1/GIP已III期成功,口服临床前资产已授给Merck;存在口服/其他机制的选择性缺口,但整体管线较广。",
+    "evidence": [
+     {
+      "claim": "HS-20094(奥莱泊肽)中国III期(604例)48周最高减重19.3%,翰森计划近期递交上市申请。",
+      "url": "https://www.itiger.com/news/2618940751",
+      "title": "减重大战再添中国玩家:翰森奥莱泊肽III期成功",
+      "source_type": "trade_media",
+      "date": "2026-03-07"
+     },
+     {
+      "claim": "2025年6月Regeneron以8000万美元首付款、至多19.3亿美元里程碑获得翰森HS-20094(GLP-1/GIP)的大中华区以外权益;此前Merck已以1.12亿美元首付款获得翰森一款临床前GLP-1药物。",
+      "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-2b-pact-hansohs-potential-rival-zepbound",
+      "title": "Regeneron pens $2B pact for Hansoh's potential obesity rival to Lilly's Zepbound",
+      "source_type": "tier1_media",
+      "date": "2025-06-02"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "本轮未检索到翰森近3-5年引进交易的可核实证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部减重资产的信号;近期行为为对外授权。",
+    "evidence": [
+     {
+      "claim": "2025年6月Regeneron以8000万美元首付款、至多19.3亿美元里程碑获得翰森HS-20094(GLP-1/GIP)的大中华区以外权益;此前Merck已以1.12亿美元首付款获得翰森一款临床前GLP-1药物。",
+      "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-2b-pact-hansohs-potential-rival-zepbound",
+      "title": "Regeneron pens $2B pact for Hansoh's potential obesity rival to Lilly's Zepbound",
+      "source_type": "tier1_media",
+      "date": "2025-06-02"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "2025年收入150亿元(约21亿美元)、+22.6%,并收到Regeneron/Merck首付款;可承担5千万-3亿美元级首付。",
+    "evidence": [
+     {
+      "claim": "翰森2025年收入150.28亿元(+22.6%),关注领域含肿瘤、中枢、代谢、免疫;摘要未提及引进策略。",
+      "url": "https://quartr.com/events/hansoh-pharmaceutical-group-3692-h2-2025_FsyDBoUA",
+      "title": "Hansoh Pharmaceutical Group (3692) H2 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026-03"
+     },
+     {
+      "claim": "2025年6月Regeneron以8000万美元首付款、至多19.3亿美元里程碑获得翰森HS-20094(GLP-1/GIP)的大中华区以外权益;此前Merck已以1.12亿美元首付款获得翰森一款临床前GLP-1药物。",
+      "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-2b-pact-hansohs-potential-rival-zepbound",
+      "title": "Regeneron pens $2B pact for Hansoh's potential obesity rival to Lilly's Zepbound",
+      "source_type": "tier1_media",
+      "date": "2025-06-02"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国肿瘤/中枢强势商业化;海外靠授权。",
+    "evidence": [
+     {
+      "claim": "翰森2025年收入150.28亿元(+22.6%),关注领域含肿瘤、中枢、代谢、免疫;摘要未提及引进策略。",
+      "url": "https://quartr.com/events/hansoh-pharmaceutical-group-3692-h2-2025_FsyDBoUA",
+      "title": "Hansoh Pharmaceutical Group (3692) H2 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026-03"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研HS-20094即将在中国上市,外部同类资产冗余",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "HS-20094(奥莱泊肽)中国III期(604例)48周最高减重19.3%,翰森计划近期递交上市申请。",
+      "url": "https://www.itiger.com/news/2618940751",
+      "title": "减重大战再添中国玩家:翰森奥莱泊肽III期成功",
+      "source_type": "trade_media",
+      "date": "2026-03-07"
+     }
+    ]
+   },
+   {
+    "factor": "近期两次对外授权,战略为输出",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2025年6月Regeneron以8000万美元首付款、至多19.3亿美元里程碑获得翰森HS-20094(GLP-1/GIP)的大中华区以外权益;此前Merck已以1.12亿美元首付款获得翰森一款临床前GLP-1药物。",
+      "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-2b-pact-hansohs-potential-rival-zepbound",
+      "title": "Regeneron pens $2B pact for Hansoh's potential obesity rival to Lilly's Zepbound",
+      "source_type": "tier1_media",
+      "date": "2025-06-02"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 2.09,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "CSPC Pharmaceutical",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "SYH2082",
+    "mechanism": "long-acting GLP1R/GIPR agonist (monthly)",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "internal; ex-China rights licensed to AstraZeneca",
+    "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html"
+   },
+   {
+    "asset": "3 undisclosed monthly peptide programmes",
+    "mechanism": "multiple (undisclosed)",
+    "modality": "peptide injectable (monthly)",
+    "phase": "preclinical",
+    "origin": "internal; ex-China rights licensed to AstraZeneca",
+    "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html"
+   }
+  ],
+  "strategy_summary": "石药凭AI多肽与LiquidGel每月一次长效平台,于2026年1月向AstraZeneca授出减重组合的大中华区以外权益(首付12亿美元,总潜在价值至多185亿美元);保留中国权益。公司同时承受集采压力(2025年收入-10.4%),并强调平台化合作与海外扩张。本轮未检索到其引进肥胖资产的证据。",
+  "why_buy": [
+   "保留中国权益且有每月一次平台,是潜在中国区合作方/共同开发方",
+   "获AZ 12亿美元首付后现金充裕"
+  ],
+  "why_not": [
+   "自有每月一次GLP-1/GIP及多个临床前项目已覆盖",
+   "集采令传统业务收入下滑",
+   "本轮无引进信号"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "2026年1月30日AstraZeneca向石药支付12亿美元首付款,开发/注册里程碑至多35亿美元,获得每月一次长效注射减重组合(含Phase 1的SYH2082及3个临床前项目)大中华区以外权益;石药保留中国权益,AZ有共同商业化选择权。",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC",
+      "source_type": "company_press_release",
+      "date": "2026-01-30",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-01-30",
+    "signal": "向AstraZeneca授出每月一次减重组合(对外授权)",
+    "strength": "medium",
+    "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html"
+   }
+  ],
+  "historical_deals": [
+   "2026-01 AstraZeneca<-CSPC 减重组合(对外授权,非买方交易)"
+  ],
+  "contact_channel": {
+   "label": "Official Communication and Cooperation page (general contact only; no dedicated BD address)",
+   "url": "https://en.e-cspc.com/science/r-d/communication-and-cooperation"
+  },
+  "suggested_deal_structure": "仅可讨论与自有平台互补的中国区合作",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "减重为重点投入领域(8个项目、AI肽平台、与AZ大额合作),但外部引进诉求无证据。",
+    "evidence": [
+     {
+      "claim": "2026年1月30日AstraZeneca向石药支付12亿美元首付款,开发/注册里程碑至多35亿美元,获得每月一次长效注射减重组合(含Phase 1的SYH2082及3个临床前项目)大中华区以外权益;石药保留中国权益,AZ有共同商业化选择权。",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC",
+      "source_type": "company_press_release",
+      "date": "2026-01-30",
+      "strength": "medium"
+     },
+     {
+      "claim": "AstraZeneca与石药的减重药物交易潜在总额最高185亿美元。",
+      "url": "https://www.pharmaceutical-technology.com/news/astrazeneca-signs-18-5bn-weight-loss-drug-deal-with-cspc/",
+      "title": "AstraZeneca signs $18.5bn weight loss drug deal with CSPC",
+      "source_type": "trade_media",
+      "date": "2026-01-30"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "当前来源仅证实SYH2082为Phase 1及3个临床前项目;可能存在更多中国在研项目未核实。因早期阶段、单一GLP-1/GIP为主,按中档评分。",
+    "evidence": [
+     {
+      "claim": "2026年1月30日AstraZeneca向石药支付12亿美元首付款,开发/注册里程碑至多35亿美元,获得每月一次长效注射减重组合(含Phase 1的SYH2082及3个临床前项目)大中华区以外权益;石药保留中国权益,AZ有共同商业化选择权。",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC",
+      "source_type": "company_press_release",
+      "date": "2026-01-30",
+      "strength": "medium"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到可核实的石药近年代谢类引进交易。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部减重资产的信号;近期交易为对外授权。",
+    "evidence": [
+     {
+      "claim": "2026年1月30日AstraZeneca向石药支付12亿美元首付款,开发/注册里程碑至多35亿美元,获得每月一次长效注射减重组合(含Phase 1的SYH2082及3个临床前项目)大中华区以外权益;石药保留中国权益,AZ有共同商业化选择权。",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC",
+      "source_type": "company_press_release",
+      "date": "2026-01-30",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "收到AZ 12亿美元首付款;但按本地币种2025年收入下滑,取可承担3亿-10亿美元级首付。",
+    "evidence": [
+     {
+      "claim": "2026年1月30日AstraZeneca向石药支付12亿美元首付款,开发/注册里程碑至多35亿美元,获得每月一次长效注射减重组合(含Phase 1的SYH2082及3个临床前项目)大中华区以外权益;石药保留中国权益,AZ有共同商业化选择权。",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC",
+      "source_type": "company_press_release",
+      "date": "2026-01-30",
+      "strength": "medium"
+     },
+     {
+      "claim": "石药2025年下半年/全年收入260.06亿元(同比-10.4%),主因集采降价;记录的AZ授权(185亿美元潜在总额)带来大额非经常性收入;公司继续加大研发并推进平台化合作。",
+      "url": "https://quartr.com/events/cspc-pharmaceutical-group-limited-1093-q4-2025_FgknSJvv",
+      "title": "CSPC Pharmaceutical Group (1093) Q4 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026"
+     },
+     {
+      "claim": "石药英文官网“交流与合作”页面称其积极寻求各类合作机会,仅列出通用联系方式cspc@cspc.cn,无专门BD邮箱。",
+      "url": "https://en.e-cspc.com/science/r-d/communication-and-cooperation",
+      "title": "CSPC Communication and Cooperation",
+      "source_type": "other",
+      "date": "unknown"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国强势(心脑血管、肿瘤等),海外靠授权。",
+    "evidence": [
+     {
+      "claim": "石药2025年下半年/全年收入260.06亿元(同比-10.4%),主因集采降价;记录的AZ授权(185亿美元潜在总额)带来大额非经常性收入;公司继续加大研发并推进平台化合作。",
+      "url": "https://quartr.com/events/cspc-pharmaceutical-group-limited-1093-q4-2025_FgknSJvv",
+      "title": "CSPC Pharmaceutical Group (1093) Q4 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "集采压力:2025年收入同比-10.4%",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "石药2025年下半年/全年收入260.06亿元(同比-10.4%),主因集采降价;记录的AZ授权(185亿美元潜在总额)带来大额非经常性收入;公司继续加大研发并推进平台化合作。",
+      "url": "https://quartr.com/events/cspc-pharmaceutical-group-limited-1093-q4-2025_FgknSJvv",
+      "title": "CSPC Pharmaceutical Group (1093) Q4 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026"
+     }
+    ]
+   },
+   {
+    "factor": "自有每月一次平台已授给AZ,对竞争性外部资产需求低",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2026年1月30日AstraZeneca向石药支付12亿美元首付款,开发/注册里程碑至多35亿美元,获得每月一次长效注射减重组合(含Phase 1的SYH2082及3个临床前项目)大中华区以外权益;石药保留中国权益,AZ有共同商业化选择权。",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC",
+      "source_type": "company_press_release",
+      "date": "2026-01-30",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Huadong Medicine",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "HDM1002",
+    "mechanism": "oral small-molecule GLP-1 agonist",
+    "modality": "oral small molecule",
+    "phase": "Phase 3",
+    "origin": "internal",
+    "url": "https://ctv.veeva.com/study/evaluate-the-safety-and-efficacy-of-hdm1002-tablets-in-chinese-overweight-and-obese-adults"
+   },
+   {
+    "asset": "HDM1005",
+    "mechanism": "GLP-1R/GIPR dual agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://ctv.veeva.com/study/phase-ii-clinical-study-of-hdm1005-injection-in-obese-adults-without-diabetes-mellitus"
+   },
+   {
+    "asset": "Semaglutide biosimilar",
+    "mechanism": "GLP-1 agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal (generic/biosimilar)",
+    "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html"
+   }
+  ],
+  "strategy_summary": "华东医药自研口服GLP-1 HDM1002(肥胖III期顶线阳性,计划NDA)、GLP-1/GIP HDM1005(2026Q4预沟通)并有仿制司美格鲁肽在后期,覆盖口服与注射。公司在医美下滑背景下加速创新药,但本轮未检索到其公开寻求外部减重资产或引进交易的证据。",
+  "why_buy": [
+   "中国商业化与医院/零售渠道强,已有GLP-1商业化基础",
+   "创新药加速布局,需要新增长点"
+  ],
+  "why_not": [
+   "口服与注射GLP-1/GIP及司美仿制均已覆盖,外部资产高度冗余",
+   "GLP-1价格战压缩利润",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11",
+    "signal": "HDM1002肥胖III期顶线阳性、HDM1005计划2026Q4预沟通",
+    "strength": "weak",
+    "url": "https://basic.10jqka.com.cn/000963/worth.html"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅可考虑差异化机制的中国区合作",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "减重为明确重点投入领域(多项目、III期)。",
+    "evidence": [
+     {
+      "claim": "2026年前三季度营收330.19亿元;口服小分子GLP-1 HDM1002肥胖III期顶线结果阳性并计划递交NDA,HDM1005(GLP-1/GIP)计划2026Q4预沟通递交;创新药累计项目96个,医美收入下降42.2%。",
+      "url": "https://basic.10jqka.com.cn/000963/worth.html",
+      "title": "华东医药 业绩点评 (10jqka)",
+      "source_type": "other",
+      "date": "2026-11",
+      "strength": "medium"
+     },
+     {
+      "claim": "HDM1002片剂中国超重/肥胖成人III期(NCT06885021)由华东医药(中美华东)申办。",
+      "url": "https://ctv.veeva.com/study/evaluate-the-safety-and-efficacy-of-hdm1002-tablets-in-chinese-overweight-and-obese-adults",
+      "title": "HDM1002 tablets Phase 3 (NCT06885021)",
+      "source_type": "registry",
+      "date": "unknown"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 1,
+    "rationale": "口服小分子III期、GLP-1/GIP II期、司美仿制III期,管线饱和。",
+    "evidence": [
+     {
+      "claim": "HDM1002片剂中国超重/肥胖成人III期(NCT06885021)由华东医药(中美华东)申办。",
+      "url": "https://ctv.veeva.com/study/evaluate-the-safety-and-efficacy-of-hdm1002-tablets-in-chinese-overweight-and-obese-adults",
+      "title": "HDM1002 tablets Phase 3 (NCT06885021)",
+      "source_type": "registry",
+      "date": "unknown"
+     },
+     {
+      "claim": "HDM1005注射液非糖尿病肥胖成人II期(NCT06886126)由华东医药申办,正在招募。",
+      "url": "https://ctv.veeva.com/study/phase-ii-clinical-study-of-hdm1005-injection-in-obese-adults-without-diabetes-mellitus",
+      "title": "HDM1005 Phase 2 (NCT06886126)",
+      "source_type": "registry",
+      "date": "unknown"
+     },
+     {
+      "claim": "华东医药、United Laboratories、Qilu三家处于仿制司美格鲁肽III期;GlobalData统计16家公司在开发司美格鲁肽仿制药。",
+      "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html",
+      "title": "Chinese drugmakers prep for looming semaglutide generics horizon",
+      "source_type": "trade_media",
+      "date": "2025-09-02"
+     },
+     {
+      "claim": "2026年前三季度营收330.19亿元;口服小分子GLP-1 HDM1002肥胖III期顶线结果阳性并计划递交NDA,HDM1005(GLP-1/GIP)计划2026Q4预沟通递交;创新药累计项目96个,医美收入下降42.2%。",
+      "url": "https://basic.10jqka.com.cn/000963/worth.html",
+      "title": "华东医药 业绩点评 (10jqka)",
+      "source_type": "other",
+      "date": "2026-11",
+      "strength": "medium"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未在本轮来源中检索到华东医药近年代谢类引进交易的证据,故不评分。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部减重资产的信号。",
+    "evidence": [
+     {
+      "claim": "2026年前三季度营收330.19亿元;口服小分子GLP-1 HDM1002肥胖III期顶线结果阳性并计划递交NDA,HDM1005(GLP-1/GIP)计划2026Q4预沟通递交;创新药累计项目96个,医美收入下降42.2%。",
+      "url": "https://basic.10jqka.com.cn/000963/worth.html",
+      "title": "华东医药 业绩点评 (10jqka)",
+      "source_type": "other",
+      "date": "2026-11",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "2025年营收436亿元(约61亿美元),盈利稳定;可负担3亿-10亿美元级首付,更高额度未证实。",
+    "evidence": [
+     {
+      "claim": "华东医药2025年营业收入436.1亿元(+4.07%)。",
+      "url": "https://quartr.com/events/huadong-medicine-co-ltd-000963-q4-2025_FguErCte",
+      "title": "Huadong Medicine Co (000963) Q4 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026"
+     },
+     {
+      "claim": "2026年前三季度营收330.19亿元;口服小分子GLP-1 HDM1002肥胖III期顶线结果阳性并计划递交NDA,HDM1005(GLP-1/GIP)计划2026Q4预沟通递交;创新药累计项目96个,医美收入下降42.2%。",
+      "url": "https://basic.10jqka.com.cn/000963/worth.html",
+      "title": "华东医药 业绩点评 (10jqka)",
+      "source_type": "other",
+      "date": "2026-11",
+      "strength": "medium"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国强势;海外有限(来源未证实)。",
+    "evidence": [
+     {
+      "claim": "华东医药2025年营业收入436.1亿元(+4.07%)。",
+      "url": "https://quartr.com/events/huadong-medicine-co-ltd-000963-q4-2025_FguErCte",
+      "title": "Huadong Medicine Co (000963) Q4 2025 earnings summary",
+      "source_type": "other",
+      "date": "2026"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自研口服+注射GLP-1及司美仿制已覆盖",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "2026年前三季度营收330.19亿元;口服小分子GLP-1 HDM1002肥胖III期顶线结果阳性并计划递交NDA,HDM1005(GLP-1/GIP)计划2026Q4预沟通递交;创新药累计项目96个,医美收入下降42.2%。",
+      "url": "https://basic.10jqka.com.cn/000963/worth.html",
+      "title": "华东医药 业绩点评 (10jqka)",
+      "source_type": "other",
+      "date": "2026-11",
+      "strength": "medium"
+     },
+     {
+      "claim": "华东医药、United Laboratories、Qilu三家处于仿制司美格鲁肽III期;GlobalData统计16家公司在开发司美格鲁肽仿制药。",
+      "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html",
+      "title": "Chinese drugmakers prep for looming semaglutide generics horizon",
+      "source_type": "trade_media",
+      "date": "2025-09-02"
+     }
+    ]
+   },
+   {
+    "factor": "GLP-1价格战压缩利润",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "中国GLP-1市场进入价格战与利润压缩阶段:司美格鲁肽核心专利2026年3月到期,至少10家国内药企申报生物类似药,替尔泊肽单剂价格大幅下降;华东医药与恒瑞在推进口服管线。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 6.07,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Sino Biopharmaceutical",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "GMA-106",
+    "mechanism": "undisclosed (obesity candidate)",
+    "modality": "undisclosed",
+    "phase": "Phase 1",
+    "origin": "licensed from Gmax Biopharm (Greater China)",
+    "url": "https://www.bioworld.com/articles/698197-sino-biopharm-acquires-obesity-treatment-from-gmax-in-57m-deal"
+   },
+   {
+    "asset": "TQF3250",
+    "mechanism": "oral-biased GLP-1 receptor agonist",
+    "modality": "oral",
+    "phase": "Phase 1",
+    "origin": "internal (per company announcement title; origin not verified)",
+    "url": "https://www.itiger.com/news/2588007417"
+   }
+  ],
+  "strategy_summary": "中国生物制药战略为'买平台、卖管线',BD涵盖授权输出、并购、引进、战略合作和投资五类,以对外授权为核心考核。肥胖方面有2023年从Gmax引进的GMA-106(大中华区)和TQF3250口服GLP-1的IND,均为早期;未将肥胖列为公开重点领域。",
+  "why_buy": [
+   "肥胖资产仍早期,存在明显缺口",
+   "有引进肥胖资产的先例(GMA-106)且BD框架包含引进",
+   "正大天晴肿瘤+慢病商业化体系强大"
+  ],
+  "why_not": [
+   "肥胖未列为重点领域,战略聚焦肿瘤/免疫/创新药出海",
+   "集采压力与对外授权导向",
+   "本轮未发现其寻求肥胖外部资产的明确信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-03-27",
+    "signal": "年报披露BD五类含引进,2026年收购siRNA公司赫吉亚生物(12亿元)",
+    "strength": "weak",
+    "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html"
+   }
+  ],
+  "historical_deals": [
+   "2023-06 Sino Biopharm<-Gmax GMA-106(大中华区,总额5700万美元)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "大中华区许可+里程碑为主",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "年报未将肥胖列为重点,但已有GMA-106与TQF3250,属机会性布局。",
+    "evidence": [
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     },
+     {
+      "claim": "2023年6月中国生物制药以总额5700万美元(首付未披露)从Gmax Biopharm引进肥胖候选药GMA-106的大中华区权益。",
+      "url": "https://www.bioworld.com/articles/698197-sino-biopharm-acquires-obesity-treatment-from-gmax-in-57m-deal",
+      "title": "Sino Biopharm acquires obesity treatment from Gmax in $57M deal",
+      "source_type": "trade_media",
+      "date": "2023-06-20"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有早期(Phase 1级别)肥胖资产,缺口明显;GMA-106机制与阶段未披露。",
+    "evidence": [
+     {
+      "claim": "2023年6月中国生物制药以总额5700万美元(首付未披露)从Gmax Biopharm引进肥胖候选药GMA-106的大中华区权益。",
+      "url": "https://www.bioworld.com/articles/698197-sino-biopharm-acquires-obesity-treatment-from-gmax-in-57m-deal",
+      "title": "Sino Biopharm acquires obesity treatment from Gmax in $57M deal",
+      "source_type": "trade_media",
+      "date": "2023-06-20"
+     },
+     {
+      "claim": "中国生物制药公告:TQF3250(口服偏向型GLP-1受体激动剂)临床试验申请获NMPA及FDA批准(据标题)。",
+      "url": "https://www.itiger.com/news/2588007417",
+      "title": "中国生物制药(01177):TQF3250临床试验申请获NMPA、FDA批准",
+      "source_type": "other",
+      "date": "unknown"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "代谢类仅见2023年GMA-106一笔(超过3年)及2026年收购siRNA公司(治疗领域未核实);BD框架含引进,按偶发评分。",
+    "evidence": [
+     {
+      "claim": "2023年6月中国生物制药以总额5700万美元(首付未披露)从Gmax Biopharm引进肥胖候选药GMA-106的大中华区权益。",
+      "url": "https://www.bioworld.com/articles/698197-sino-biopharm-acquires-obesity-treatment-from-gmax-in-57m-deal",
+      "title": "Sino Biopharm acquires obesity treatment from Gmax in $57M deal",
+      "source_type": "trade_media",
+      "date": "2023-06-20"
+     },
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号:BD五类含引进、有早期肥胖资产;无公开寻求声明。",
+    "evidence": [
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "2025年营收318亿元,净利润约23亿元(约3.3亿美元);已有12亿元收购与1.35亿美元级授权;按5千万-3亿美元首付评分。",
+    "evidence": [
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国强势的肿瘤与慢病商业化体系。",
+    "evidence": [
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "BD以对外授权为核心考核,战略偏出海",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     }
+    ]
+   },
+   {
+    "factor": "肥胖不是公开重点领域",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "中国生物制药2025年营收318.3亿元(+10.3%),创新药收入152.2亿元(占47.8%);BD涵盖对外授权、并购、引进、战略合作、战略投资五类,以对外授权为核心考核指标;2026年以12亿元收购siRNA公司赫吉亚生物。",
+      "url": "https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "title": "中国生物制药2025年业绩 (每日经济新闻)",
+      "source_type": "trade_media",
+      "date": "2026-03-27"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 4.43,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Fosun Pharma",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "YP05002",
+    "mechanism": "oral small-molecule GLP-1 agonist",
+    "modality": "oral small molecule",
+    "phase": "Phase 1",
+    "origin": "internal (YaoPharma); global rights licensed to Pfizer",
+    "url": "https://finance.yahoo.com/news/chinas-fosun-pharma-unit-strikes-093000723.html"
+   }
+  ],
+  "strategy_summary": "复星2025年年报将肿瘤、免疫炎症、神经退行性疾病列为重点,其口服GLP-1 YP05002于2025年12月全球授予Pfizer(首付1.5亿美元,总额约21亿美元),等于已将唯一披露的肥胖资产授出。2025年对外授权首付超2.6亿美元。本轮未检索到其引进肥胖资产的证据。",
+  "why_buy": [
+   "自有肥胖资产已全球授出,存在管线空白",
+   "集团平台与国际网络(含海外子公司)可作商业化通路"
+  ],
+  "why_not": [
+   "肥胖未列为年报重点领域",
+   "刚授出唯一肥胖资产,战略为输出",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2025-12-10",
+    "signal": "YP05002全球授权Pfizer,首付1.5亿美元",
+    "strength": "medium",
+    "url": "https://finance.yahoo.com/news/chinas-fosun-pharma-unit-strikes-093000723.html"
+   }
+  ],
+  "historical_deals": [
+   "2025-12 Pfizer<-YaoPharma YP05002(对外授权,非买方交易)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "大中华区许可或联合开发",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "年报重点不含肥胖/代谢,仅有已授出的GLP-1资产,属机会性。",
+    "evidence": [
+     {
+      "claim": "复星医药2025年营收416.62亿元(+1.45%),创新药收入98.93亿元;重点领域为肿瘤、免疫炎症、神经退行性疾病;2025年对外授权首付款超2.6亿美元;YP05002全球授权首付1.5亿美元。",
+      "url": "https://www.kosmo.com.my/2026/03/24/fosun-pharma-announces-2025-annual-results/",
+      "title": "Fosun Pharma Announces 2025 Annual Results",
+      "source_type": "trade_media",
+      "date": "2026-03-24"
+     },
+     {
+      "claim": "2025年12月复星旗下药友制药将口服小分子GLP-1 YP05002(澳洲Phase 1)全球权益授予Pfizer:首付1.5亿美元,总额至多约21亿美元。",
+      "url": "https://finance.yahoo.com/news/chinas-fosun-pharma-unit-strikes-093000723.html",
+      "title": "China's Fosun Pharma unit strikes deal with Pfizer",
+      "source_type": "trade_media",
+      "date": "2025-12-10",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "唯一披露的肥胖资产为Phase 1且已全球授给Pfizer,自留肥胖管线存在明显缺口,但缺乏战略意图。",
+    "evidence": [
+     {
+      "claim": "2025年12月复星旗下药友制药将口服小分子GLP-1 YP05002(澳洲Phase 1)全球权益授予Pfizer:首付1.5亿美元,总额至多约21亿美元。",
+      "url": "https://finance.yahoo.com/news/chinas-fosun-pharma-unit-strikes-093000723.html",
+      "title": "China's Fosun Pharma unit strikes deal with Pfizer",
+      "source_type": "trade_media",
+      "date": "2025-12-10",
+      "strength": "medium"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "本轮来源仅显示对外授权,未检索到代谢类引进交易证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部肥胖资产的信号。",
+    "evidence": [
+     {
+      "claim": "复星医药2025年营收416.62亿元(+1.45%),创新药收入98.93亿元;重点领域为肿瘤、免疫炎症、神经退行性疾病;2025年对外授权首付款超2.6亿美元;YP05002全球授权首付1.5亿美元。",
+      "url": "https://www.kosmo.com.my/2026/03/24/fosun-pharma-announces-2025-annual-results/",
+      "title": "Fosun Pharma Announces 2025 Annual Results",
+      "source_type": "trade_media",
+      "date": "2026-03-24"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "2025年营收416.6亿元(约58亿美元),净利润约33.7亿元,收到授权首付款2.6亿美元;按5千万-3亿美元首付评分。",
+    "evidence": [
+     {
+      "claim": "复星医药2025年营收416.62亿元(+1.45%),创新药收入98.93亿元;重点领域为肿瘤、免疫炎症、神经退行性疾病;2025年对外授权首付款超2.6亿美元;YP05002全球授权首付1.5亿美元。",
+      "url": "https://www.kosmo.com.my/2026/03/24/fosun-pharma-announces-2025-annual-results/",
+      "title": "Fosun Pharma Announces 2025 Annual Results",
+      "source_type": "trade_media",
+      "date": "2026-03-24"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "中国强势,海外收入占比31%,但肥胖/初级保健渠道未证实。",
+    "evidence": [
+     {
+      "claim": "复星医药2025年营收416.62亿元(+1.45%),创新药收入98.93亿元;重点领域为肿瘤、免疫炎症、神经退行性疾病;2025年对外授权首付款超2.6亿美元;YP05002全球授权首付1.5亿美元。",
+      "url": "https://www.kosmo.com.my/2026/03/24/fosun-pharma-announces-2025-annual-results/",
+      "title": "Fosun Pharma Announces 2025 Annual Results",
+      "source_type": "trade_media",
+      "date": "2026-03-24"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "唯一肥胖资产已全球授予Pfizer,权益受限",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2025年12月复星旗下药友制药将口服小分子GLP-1 YP05002(澳洲Phase 1)全球权益授予Pfizer:首付1.5亿美元,总额至多约21亿美元。",
+      "url": "https://finance.yahoo.com/news/chinas-fosun-pharma-unit-strikes-093000723.html",
+      "title": "China's Fosun Pharma unit strikes deal with Pfizer",
+      "source_type": "trade_media",
+      "date": "2025-12-10",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "肥胖非年报重点领域",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "复星医药2025年营收416.62亿元(+1.45%),创新药收入98.93亿元;重点领域为肿瘤、免疫炎症、神经退行性疾病;2025年对外授权首付款超2.6亿美元;YP05002全球授权首付1.5亿美元。",
+      "url": "https://www.kosmo.com.my/2026/03/24/fosun-pharma-announces-2025-annual-results/",
+      "title": "Fosun Pharma Announces 2025 Annual Results",
+      "source_type": "trade_media",
+      "date": "2026-03-24"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 5.8,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "The United Laboratories",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "UBT251",
+    "mechanism": "GLP-1/GIP/glucagon triple agonist",
+    "modality": "peptide injectable (weekly)",
+    "phase": "Phase 2",
+    "origin": "internal; ex-Greater-China rights licensed to Novo Nordisk",
+    "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/02/24/triple-agonist-ubt251-delivers-up-to-197-mean-weight-loss-after-24-weeks-in-phase-2-trial-in-china/450977"
+   },
+   {
+    "asset": "Semaglutide generic",
+    "mechanism": "GLP-1 agonist",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal (generic)",
+    "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html"
+   }
+  ],
+  "strategy_summary": "联邦制药以UBT251三靶点(2025年3月授予Novo,首付2亿美元,联邦保留大陆及港澳台权益,中国II期24周最高减重19.7%)和仿制司美格鲁肽III期布局肥胖。公司同时是胰岛素/原料药重要厂商。本轮未检索到其引进肥胖资产的证据,收入数据未核实。",
+  "why_buy": [
+   "持有UBT251大中华区权益并有仿制司美,商业化与生产能力具备",
+   "三靶点之外尚无口服等其他机制,可能存在互补空间"
+  ],
+  "why_not": [
+   "UBT251与仿制司美已覆盖大中华区肥胖",
+   "与Novo合作绑定,外部竞争资产可能冲突",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-02-24",
+    "signal": "UBT251中国II期24周最高减重19.7%",
+    "strength": "weak",
+    "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/02/24/triple-agonist-ubt251-delivers-up-to-197-mean-weight-loss-after-24-weeks-in-phase-2-trial-in-china"
+   }
+  ],
+  "historical_deals": [
+   "2025-03 Novo Nordisk<-United Laboratories UBT251(对外授权,非买方交易)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅考虑与UBT251互补的大中华区合作",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖为明确投入领域(三靶点、仿制司美),无外部引进诉求证据。",
+    "evidence": [
+     {
+      "claim": "UBT251(GLP-1/GIP/胰高糖素三靶点)中国II期(205例)24周最高减重19.7%;联邦制药保留大陆、港澳台权益。",
+      "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/02/24/triple-agonist-ubt251-delivers-up-to-197-mean-weight-loss-after-24-weeks-in-phase-2-trial-in-china/450977",
+      "title": "UBT251 triple agonist Phase 2 China",
+      "source_type": "trade_media",
+      "date": "2026-02-24"
+     },
+     {
+      "claim": "华东医药、United Laboratories、Qilu三家处于仿制司美格鲁肽III期;GlobalData统计16家公司在开发司美格鲁肽仿制药。",
+      "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html",
+      "title": "Chinese drugmakers prep for looming semaglutide generics horizon",
+      "source_type": "trade_media",
+      "date": "2025-09-02"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "II期三靶点+III期仿制司美;口服/其他机制可能有选择性缺口(来源未列其他资产,信息不完整)。",
+    "evidence": [
+     {
+      "claim": "UBT251(GLP-1/GIP/胰高糖素三靶点)中国II期(205例)24周最高减重19.7%;联邦制药保留大陆、港澳台权益。",
+      "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/02/24/triple-agonist-ubt251-delivers-up-to-197-mean-weight-loss-after-24-weeks-in-phase-2-trial-in-china/450977",
+      "title": "UBT251 triple agonist Phase 2 China",
+      "source_type": "trade_media",
+      "date": "2026-02-24"
+     },
+     {
+      "claim": "华东医药、United Laboratories、Qilu三家处于仿制司美格鲁肽III期;GlobalData统计16家公司在开发司美格鲁肽仿制药。",
+      "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html",
+      "title": "Chinese drugmakers prep for looming semaglutide generics horizon",
+      "source_type": "trade_media",
+      "date": "2025-09-02"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到联邦制药近年引进交易证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部减重资产的信号;近期为对外授权。",
+    "evidence": [
+     {
+      "claim": "2025年3月Novo Nordisk以2亿美元首付款、至多18亿美元里程碑获得联邦制药三靶点激动剂UBT251除大陆、港澳台以外的全球权益。",
+      "url": "https://www.pharmexec.com/view/novo-nordisk-united-laboratories-exclusive-license-agreement-triple-receptor-agonist",
+      "title": "Novo Nordisk, United Laboratories exclusive license agreement",
+      "source_type": "trade_media",
+      "date": "2025-03-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "收到Novo 2亿美元首付款;年度收入本轮未核实,按5千万-3亿美元首付评分。",
+    "evidence": [
+     {
+      "claim": "2025年3月Novo Nordisk以2亿美元首付款、至多18亿美元里程碑获得联邦制药三靶点激动剂UBT251除大陆、港澳台以外的全球权益。",
+      "url": "https://www.pharmexec.com/view/novo-nordisk-united-laboratories-exclusive-license-agreement-triple-receptor-agonist",
+      "title": "Novo Nordisk, United Laboratories exclusive license agreement",
+      "source_type": "trade_media",
+      "date": "2025-03-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未核实联邦制药的商业化覆盖。",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "UBT251已授予Novo,外部竞品可能冲突",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2025年3月Novo Nordisk以2亿美元首付款、至多18亿美元里程碑获得联邦制药三靶点激动剂UBT251除大陆、港澳台以外的全球权益。",
+      "url": "https://www.pharmexec.com/view/novo-nordisk-united-laboratories-exclusive-license-agreement-triple-receptor-agonist",
+      "title": "Novo Nordisk, United Laboratories exclusive license agreement",
+      "source_type": "trade_media",
+      "date": "2025-03-25",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "自研三靶点+仿制司美覆盖主要需求",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "UBT251(GLP-1/GIP/胰高糖素三靶点)中国II期(205例)24周最高减重19.7%;联邦制药保留大陆、港澳台权益。",
+      "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/02/24/triple-agonist-ubt251-delivers-up-to-197-mean-weight-loss-after-24-weeks-in-phase-2-trial-in-china/450977",
+      "title": "UBT251 triple agonist Phase 2 China",
+      "source_type": "trade_media",
+      "date": "2026-02-24"
+     },
+     {
+      "claim": "华东医药、United Laboratories、Qilu三家处于仿制司美格鲁肽III期;GlobalData统计16家公司在开发司美格鲁肽仿制药。",
+      "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html",
+      "title": "Chinese drugmakers prep for looming semaglutide generics horizon",
+      "source_type": "trade_media",
+      "date": "2025-09-02"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Gan & Lee Pharmaceuticals",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "Bofanglutide (GZR18)",
+    "mechanism": "GLP-1 receptor agonist (twice-monthly)",
+    "modality": "peptide injectable",
+    "phase": "filed",
+    "origin": "internal; licensed to Menarini (territory undisclosed)",
+    "url": "https://stock.10jqka.com.cn/20261110/c681676005.shtml"
+   }
+  ],
+  "strategy_summary": "甘李以胰岛素起家,博凡格鲁肽(双周GLP-1RA)已完成III期并获NMPA受理减重上市申请,7项III期在进行;2026年9月将其授予Menarini(首付/区域未披露)。本轮未检索到甘李引进肥胖资产的证据,财务数据未核实。",
+  "why_buy": [
+   "胰岛素渠道与代谢领域医生网络,可作为中国区商业化合作者",
+   "博凡格鲁肽为GLP-1RA,若新药为差异化机制可构成组合"
+  ],
+  "why_not": [
+   "博凡格鲁肽已申报,自有GLP-1RA覆盖",
+   "主要角色为授权方",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-09-05",
+    "signal": "博凡格鲁肽授权Menarini(对外授权)",
+    "strength": "medium",
+    "url": "https://www.biocentury.com/article/660719/menarini-pushes-into-obesity-via-gan-lee-deal"
+   }
+  ],
+  "historical_deals": [
+   "2026-09 Menarini<-Gan & Lee bofanglutide(对外授权,非买方交易)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "大中华区许可/联合开发,以互补机制为前提",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "代谢为核心领域,博凡格鲁肽大规模III期投入。",
+    "evidence": [
+     {
+      "claim": "甘李药业GLP-1RA博凡格鲁肽(双周制剂)减重适应症上市申请已获NMPA受理,7项III期在进行(肥胖、2型糖尿病、OSA)。",
+      "url": "https://stock.10jqka.com.cn/20261110/c681676005.shtml",
+      "title": "博凡格鲁肽ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-10"
+     },
+     {
+      "claim": "甘李药业博凡格鲁肽和基础胰岛素Ludefen取得III期阳性数据(BioWorld 2026-06标题/摘要)。",
+      "url": "https://www.bioworld.com/articles/731876-chinese-challenger-gan-and-lee-gains-momentum-in-metabolic-disease",
+      "title": "Chinese challenger Gan & Lee gains momentum in metabolic disease",
+      "source_type": "trade_media",
+      "date": "2026-06-15"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 1,
+    "rationale": "博凡格鲁肽已申报上市,另有7项III期,管线在GLP-1RA上饱和;其他机制缺口未核实。",
+    "evidence": [
+     {
+      "claim": "甘李药业GLP-1RA博凡格鲁肽(双周制剂)减重适应症上市申请已获NMPA受理,7项III期在进行(肥胖、2型糖尿病、OSA)。",
+      "url": "https://stock.10jqka.com.cn/20261110/c681676005.shtml",
+      "title": "博凡格鲁肽ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-10"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到甘李引进交易证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部减重资产的信号;近期为对外授权。",
+    "evidence": [
+     {
+      "claim": "2026年9月5日Menarini获得甘李博凡格鲁肽授权,为Menarini进军肥胖之作,也是甘李首个对西方药企的大型对外授权(首付与区域未披露)。",
+      "url": "https://www.biocentury.com/article/660719/menarini-pushes-into-obesity-via-gan-lee-deal",
+      "title": "Menarini pushes into obesity via Gan & Lee deal",
+      "source_type": "tier1_media",
+      "date": "2026-09-05",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未核实甘李的营收与现金。",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未核实商业化覆盖(来源提到美国子公司参与研究)。",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自有GLP-1RA已申报,外部GLP-1类资产冗余",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "甘李药业GLP-1RA博凡格鲁肽(双周制剂)减重适应症上市申请已获NMPA受理,7项III期在进行(肥胖、2型糖尿病、OSA)。",
+      "url": "https://stock.10jqka.com.cn/20261110/c681676005.shtml",
+      "title": "博凡格鲁肽ObesityWeek 2026",
+      "source_type": "trade_media",
+      "date": "2026-11-10"
+     }
+    ]
+   },
+   {
+    "factor": "刚签Menarini授权,战略为输出",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2026年9月5日Menarini获得甘李博凡格鲁肽授权,为Menarini进军肥胖之作,也是甘李首个对西方药企的大型对外授权(首付与区域未披露)。",
+      "url": "https://www.biocentury.com/article/660719/menarini-pushes-into-obesity-via-gan-lee-deal",
+      "title": "Menarini pushes into obesity via Gan & Lee deal",
+      "source_type": "tier1_media",
+      "date": "2026-09-05",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Ascletis Pharma",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "ASC30",
+    "mechanism": "oral small-molecule GLP-1 agonist",
+    "modality": "oral small molecule",
+    "phase": "Phase 3",
+    "origin": "internal",
+    "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination"
+   },
+   {
+    "asset": "ASC30_48FDC / ASC30_48_39FDC / ASC39 / ASC30_39FDC",
+    "mechanism": "GLP-1/GIP; GLP-1/GIP/amylin; amylin; GLP-1/amylin combinations",
+    "modality": "oral and long-acting injectable",
+    "phase": "preclinical",
+    "origin": "internal",
+    "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination"
+   }
+  ],
+  "strategy_summary": "歌礼已将战略聚焦于代谢病,以口服ASC30开展全球III期(2028年出数据)并布局GLP-1/GIP/胰淀素组合,为独立开发路线,新闻稿未提授权计划。本轮未检索到其引进资产的证据;其更可能是潜在被授权对象或合作者而非买方。",
+  "why_buy": [
+   "代谢专注型公司,管线扩张意愿强",
+   "现金可支撑至2029年"
+  ],
+  "why_not": [
+   "自有口服+组合管线已较完整",
+   "全球III期资金消耗大,不一定有余力引进",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-08-03",
+    "signal": "启动ASC30全球III期",
+    "strength": "weak",
+    "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "以对Ascletis的反向授权或合作研究为主",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "战略聚焦代谢病并全力投入ASC30及组合,但无引进诉求。",
+    "evidence": [
+     {
+      "claim": "ASC30美国II期13周安慰剂校正减重最高7.7%;Ascletis于2025年3月退出抗病毒、肿瘤和肝病项目,聚焦代谢病。",
+      "url": "https://www.fiercebiotech.com/biotech/chinas-ascletis-reports-77-weight-loss-oral-glp-1-contender-us-phase-2-study",
+      "title": "China's Ascletis reports 7.7% weight loss for oral GLP-1 contender",
+      "source_type": "tier1_media",
+      "date": "2025-12-08"
+     },
+     {
+      "claim": "2026年8月3日Ascletis宣布口服小分子GLP-1 ASC30启动全球III期(约4600例),2028Q3出顶线数据,现金可支撑至2029年;新闻稿未提及授权/合作。",
+      "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination",
+      "title": "Ascletis announces initiation of global Phase III for ASC30",
+      "source_type": "company_press_release",
+      "date": "2026-08-03"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "口服GLP-1III期+多个临床前组合;注射/其他机制为选择性缺口。",
+    "evidence": [
+     {
+      "claim": "2026年8月3日Ascletis宣布口服小分子GLP-1 ASC30启动全球III期(约4600例),2028Q3出顶线数据,现金可支撑至2029年;新闻稿未提及授权/合作。",
+      "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination",
+      "title": "Ascletis announces initiation of global Phase III for ASC30",
+      "source_type": "company_press_release",
+      "date": "2026-08-03"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到引进交易证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部资产的信号;新闻稿无合作表述。",
+    "evidence": [
+     {
+      "claim": "2026年8月3日Ascletis宣布口服小分子GLP-1 ASC30启动全球III期(约4600例),2028Q3出顶线数据,现金可支撑至2029年;新闻稿未提及授权/合作。",
+      "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination",
+      "title": "Ascletis announces initiation of global Phase III for ASC30",
+      "source_type": "company_press_release",
+      "date": "2026-08-03"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "自有口服GLP-1III期与组合管线重叠",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2026年8月3日Ascletis宣布口服小分子GLP-1 ASC30启动全球III期(约4600例),2028Q3出顶线数据,现金可支撑至2029年;新闻稿未提及授权/合作。",
+      "url": "https://www.biospace.com/press-releases/ascletis-announces-initiation-of-global-phase-iii-for-oral-small-molecule-glp-1-asc30-and-positive-preclinical-data-for-its-first-in-class-oral-small-molecule-glp-1-gip-amylin-fixed-dose-combination",
+      "title": "Ascletis announces initiation of global Phase III for ASC30",
+      "source_type": "company_press_release",
+      "date": "2026-08-03"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Sciwind Biosciences",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "Ecnoglutide (XW003)",
+    "mechanism": "cAMP-biased GLP-1 receptor agonist",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal; China commercialization partnered with Pfizer",
+    "url": "https://www.biospace.com/press-releases/sciwind-biosciences-announces-ecnoglutide-injection-approved-by-chinas-national-medical-products-administration-nmpa-for-chronic-weight-management"
+   }
+  ],
+  "strategy_summary": "先为达ecnoglutide已在中国获批减重与T2D,2026年2月与Pfizer就中国商业化达成最高4.95亿美元合作,并寻求美国及新兴市场授权。公司是授权方/被授权对象,未检索到其引进资产的证据。",
+  "why_buy": [
+   "已有上市产品与商业化合作经验"
+  ],
+  "why_not": [
+   "单一核心资产+Pfizer中国绑定,难以再引进竞争资产",
+   "规模小,资金有限(未核实)",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-02",
+    "signal": "Pfizer取得ecnoglutide中国商业化权(对外授权)",
+    "strength": "medium",
+    "url": "https://en.ilsole24ore.com/art/so-even-china-bets-race-on-valuable-anti-obesity-drugs-AIlZu8iB"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "不适合作为买方;中国区权益已与Pfizer绑定",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "肥胖是其核心,但战略为输出自有资产,无引进诉求。",
+    "evidence": [
+     {
+      "claim": "2026年3月6日Sciwind宣布ecnoglutide获NMPA批准用于慢性体重管理(中国成人),并已获批2型糖尿病。",
+      "url": "https://www.biospace.com/press-releases/sciwind-biosciences-announces-ecnoglutide-injection-approved-by-chinas-national-medical-products-administration-nmpa-for-chronic-weight-management",
+      "title": "Sciwind Biosciences announces ecnoglutide approved by NMPA for chronic weight management",
+      "source_type": "company_press_release",
+      "date": "2026-03-06"
+     },
+     {
+      "claim": "先为达CEO称正与一家美国公司洽谈ecnoglutide美国授权,并在寻求拉美/中东合作伙伴。",
+      "url": "https://www.yahoo.com/news/articles/exclusive-chinas-sciwind-talks-license-074517717.html",
+      "title": "Exclusive: China's Sciwind is in talks to license weight-loss drug in US",
+      "source_type": "trade_media",
+      "date": "2025-07-25"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "已有上市GLP-1,缺口在口服等(来源未证实)。",
+    "evidence": [
+     {
+      "claim": "2026年3月6日Sciwind宣布ecnoglutide获NMPA批准用于慢性体重管理(中国成人),并已获批2型糖尿病。",
+      "url": "https://www.biospace.com/press-releases/sciwind-biosciences-announces-ecnoglutide-injection-approved-by-chinas-national-medical-products-administration-nmpa-for-chronic-weight-management",
+      "title": "Sciwind Biosciences announces ecnoglutide approved by NMPA for chronic weight management",
+      "source_type": "company_press_release",
+      "date": "2026-03-06"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到引进交易证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部资产的信号;近期为对外授权。",
+    "evidence": [
+     {
+      "claim": "2026年2月Pfizer与先为达就ecnoglutide中国商业化达成最高4.95亿美元交易。",
+      "url": "https://en.ilsole24ore.com/art/so-even-china-bets-race-on-valuable-anti-obesity-drugs-AIlZu8iB",
+      "title": "So even China bets on valuable anti-obesity drugs",
+      "source_type": "trade_media",
+      "date": "2026-03-03"
+     },
+     {
+      "claim": "先为达CEO称正与一家美国公司洽谈ecnoglutide美国授权,并在寻求拉美/中东合作伙伴。",
+      "url": "https://www.yahoo.com/news/articles/exclusive-chinas-sciwind-talks-license-074517717.html",
+      "title": "Exclusive: China's Sciwind is in talks to license weight-loss drug in US",
+      "source_type": "trade_media",
+      "date": "2025-07-25"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "中国商业化权已授予Pfizer",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "2026年2月Pfizer与先为达就ecnoglutide中国商业化达成最高4.95亿美元交易。",
+      "url": "https://en.ilsole24ore.com/art/so-even-china-bets-race-on-valuable-anti-obesity-drugs-AIlZu8iB",
+      "title": "So even China bets on valuable anti-obesity drugs",
+      "source_type": "trade_media",
+      "date": "2026-03-03"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Kelun Pharmaceutical",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "科伦药业的公开摘要显示聚焦肿瘤(OptiDC ADC平台)、免疫与代谢等,未提及GLP-1或肥胖;本轮未检索到其肥胖在研或引进交易的证据。",
+  "why_buy": [],
+  "why_not": [
+   "无肥胖资产/战略的公开证据",
+   "科伦重心在ADC与出海",
+   "缺乏引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "待验证",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "'代谢'仅作为泛领域提及,无肥胖具体表述。",
+    "evidence": [
+     {
+      "claim": "科伦2026年JPM摘要:聚焦肿瘤、免疫、代谢等,有30+项目,重点拓展中国以外市场;摘要未出现GLP-1或肥胖,也未说明合作为引进还是授权。",
+      "url": "https://quartr.com/events/sichuan-kelun-pharmaceutical-co-ltd-002422-44th-annual-j-p-morgan-healthcare-conference_FsKEoe3A",
+      "title": "Sichuan Kelun 44th JPM summary",
+      "source_type": "other",
+      "date": "2026-01"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未发现其肥胖管线信息,无法评分。",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到可核实证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "未检索到可核实证据。",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Livzon Pharmaceutical",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "Semaglutide biosimilar",
+    "mechanism": "GLP-1 agonist",
+    "modality": "peptide injectable",
+    "phase": "filed",
+    "origin": "internal (biosimilar)",
+    "url": "https://en.jiemian.com/article/14207496.html"
+   }
+  ],
+  "strategy_summary": "丽珠被媒体列为司美格鲁肽生物类似药申报企业之一;其他肥胖自研资产与引进交易本轮未检索到证据。",
+  "why_buy": [
+   "已有GLP-1类似药,可能需要差异化创新资产"
+  ],
+  "why_not": [
+   "仿制/类似药导向,创新引进意愿未证实",
+   "价格战压缩类似药利润"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "待验证",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "通过生物类似药布局肥胖,属机会性。",
+    "evidence": [
+     {
+      "claim": "司美格鲁肽核心专利2026年3月到期,至少10家国内药企申报生物类似药,包括九源基因、华东医药、丽珠集团、齐鲁制药。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未核实其是否有创新肥胖资产。",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "未检索到证据。",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "价格战令司美类似药利润承压",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "司美格鲁肽核心专利2026年3月到期,至少10家国内药企申报生物类似药,包括九源基因、华东医药、丽珠集团、齐鲁制药。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Qilu Pharmaceutical",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "Semaglutide generic",
+    "mechanism": "GLP-1 agonist",
+    "modality": "peptide injectable",
+    "phase": "filed",
+    "origin": "internal (generic)",
+    "url": "https://en.jiemian.com/article/14207496.html"
+   }
+  ],
+  "strategy_summary": "齐鲁(未上市)被报道处于仿制司美格鲁肽III期/申报阶段;创新肥胖资产与引进交易本轮未检索到证据。",
+  "why_buy": [
+   "仿制药厂商,可能寻求创新肥胖产品延伸"
+  ],
+  "why_not": [
+   "仿制导向,创新引进未证实",
+   "价格战"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "待验证",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "以仿制司美切入肥胖,属机会性。",
+    "evidence": [
+     {
+      "claim": "司美格鲁肽核心专利2026年3月到期,至少10家国内药企申报生物类似药,包括九源基因、华东医药、丽珠集团、齐鲁制药。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     },
+     {
+      "claim": "华东医药、United Laboratories、Qilu三家处于仿制司美格鲁肽III期;GlobalData统计16家公司在开发司美格鲁肽仿制药。",
+      "url": "https://finance.yahoo.com/news/chinese-drugmakers-prep-looming-semaglutide-160325527.html",
+      "title": "Chinese drugmakers prep for looming semaglutide generics horizon",
+      "source_type": "trade_media",
+      "date": "2025-09-02"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "未核实创新肥胖管线。",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "未检索到证据。",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "价格战令司美仿制利润承压",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "司美格鲁肽核心专利2026年3月到期,至少10家国内药企申报生物类似药,包括九源基因、华东医药、丽珠集团、齐鲁制药。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Innogen Pharmaceutical",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "Efsubaglutide alfa",
+    "mechanism": "long-acting GLP-1 receptor agonist",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal; selected-market rights licensed to Arcera",
+    "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx"
+   }
+  ],
+  "strategy_summary": "银诺医药的efsubaglutide alfa在中国获批T2D、肥胖III期数据预计2026年底出;公司亏损扩大,并将部分新兴市场权益授予Arcera。属授权方,无引进证据,资金受限。",
+  "why_buy": [
+   "核心为GLP-1资产,需要管线扩展"
+  ],
+  "why_not": [
+   "现金与销售规模小(2025年净亏损3.41亿元)",
+   "单资产公司,难以引进",
+   "本轮无引进信号"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-19",
+    "signal": "向Arcera授出新兴市场权益(对外授权)",
+    "strength": "medium",
+    "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "不适合作为买方",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "肥胖是延伸适应症,战略为输出自有资产。",
+    "evidence": [
+     {
+      "claim": "银诺医药(文中误作InnoCare,股票代码02591.HK)的efsubaglutide alfa首个完整销售年2025年收入1.32亿元,净亏损3.41亿元;2025年获批T2D,2026年1月进医保,肥胖III期数据预计2026年底。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     },
+     {
+      "claim": "2026年11月银诺将efsubaglutide alfa在非洲、拉美、中东、东欧的权益授予Arcera:首付1500万美元,首付及近期款3800万美元,总额超10亿美元。",
+      "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx",
+      "title": "Innogen signs licensing deal with Arcera for efsubaglutide alfa",
+      "source_type": "trade_media",
+      "date": "2026-11-19"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "单一GLP-1资产,肥胖适应症仍在III期;缺口大但无引进意图。",
+    "evidence": [
+     {
+      "claim": "银诺医药(文中误作InnoCare,股票代码02591.HK)的efsubaglutide alfa首个完整销售年2025年收入1.32亿元,净亏损3.41亿元;2025年获批T2D,2026年1月进医保,肥胖III期数据预计2026年底。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "未检索到引进交易证据。",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未发现其寻求外部资产的信号。",
+    "evidence": [
+     {
+      "claim": "2026年11月银诺将efsubaglutide alfa在非洲、拉美、中东、东欧的权益授予Arcera:首付1500万美元,首付及近期款3800万美元,总额超10亿美元。",
+      "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx",
+      "title": "Innogen signs licensing deal with Arcera for efsubaglutide alfa",
+      "source_type": "trade_media",
+      "date": "2026-11-19"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 1,
+    "rationale": "2025年净亏损3.41亿元,资金受限;Arcera首付仅1500万美元。",
+    "evidence": [
+     {
+      "claim": "银诺医药(文中误作InnoCare,股票代码02591.HK)的efsubaglutide alfa首个完整销售年2025年收入1.32亿元,净亏损3.41亿元;2025年获批T2D,2026年1月进医保,肥胖III期数据预计2026年底。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     },
+     {
+      "claim": "2026年11月银诺将efsubaglutide alfa在非洲、拉美、中东、东欧的权益授予Arcera:首付1500万美元,首付及近期款3800万美元,总额超10亿美元。",
+      "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx",
+      "title": "Innogen signs licensing deal with Arcera for efsubaglutide alfa",
+      "source_type": "trade_media",
+      "date": "2026-11-19"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "未检索到可核实证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；待给定情景后由 need_tags 计算",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "资金受限、持续亏损",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "银诺医药(文中误作InnoCare,股票代码02591.HK)的efsubaglutide alfa首个完整销售年2025年收入1.32亿元,净亏损3.41亿元;2025年获批T2D,2026年1月进医保,肥胖III期数据预计2026年底。",
+      "url": "https://en.jiemian.com/article/14207496.html",
+      "title": "China's GLP-1 boom hits margin squeeze as price war looms",
+      "source_type": "trade_media",
+      "date": "2026"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ }
+]

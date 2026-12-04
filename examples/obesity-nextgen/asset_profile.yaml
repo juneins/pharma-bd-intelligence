@@ -1,0 +1,31 @@
+# Test case: next-generation weight-loss drug (details undisclosed)
+asset:
+  internal_code: Unknown
+  public_description: "next-generation obesity / weight-loss drug candidate"
+  therapeutic_area: obesity and metabolic disease
+  benchmark_product: tirzepatide
+  positioning: next-generation weight-loss drug
+  development_stage: Unknown
+  modality: Unknown
+  target_mechanism: Unknown        # not to be assumed; not classified as any receptor agonist
+  route_and_frequency: Unknown
+  territories_available: global
+deal:
+  models_considered: [license-out, co-development, regional license, asset sale, commercial partnership]
+  scoring_preset: default
+differentiation_hypotheses:        # all unverified
+  - {tag: efficacy, status: hypothesis, data_available: ""}
+  - {tag: gi_tolerability, status: hypothesis, data_available: ""}
+  - {tag: muscle_preservation, status: hypothesis, data_available: ""}
+  - {tag: weight_maintenance, status: hypothesis, data_available: ""}
+  - {tag: oral_or_convenient_dosing, status: hypothesis, data_available: ""}
+  - {tag: low_cogs, status: hypothesis, data_available: ""}
+  - {tag: cv_metabolic_benefit, status: hypothesis, data_available: ""}
+  - {tag: adherence, status: hypothesis, data_available: ""}
+scenario_tags: []                  # base case: mechanism-agnostic; no superiority to tirzepatide assumed
+confidential:
+  structure_or_sequence: Unknown
+  target_details: Unknown
+  clinical_data: Unknown
+  patent_strategy: Unknown
+  external_sharing_authorised: false

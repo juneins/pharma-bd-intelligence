@@ -1,0 +1,169 @@
+{
+  "errors": [],
+  "ok": true,
+  "run": ".",
+  "stats": {
+    "dimension_counts": {
+      "commercial_reach": {
+        "known": 39,
+        "rated_entries": 86
+      },
+      "deal_history": {
+        "known": 46,
+        "rated_entries": 86
+      },
+      "financial_capacity": {
+        "known": 39,
+        "rated_entries": 86
+      },
+      "intent_signal": {
+        "known": 65,
+        "rated_entries": 86
+      },
+      "pipeline_gap": {
+        "known": 55,
+        "rated_entries": 86
+      },
+      "strategy_fit": {
+        "known": 69,
+        "rated_entries": 86
+      },
+      "tech_complementarity": {
+        "known": 0,
+        "rated_entries": 86
+      }
+    },
+    "dimension_known_share": {
+      "commercial_reach": 0.453,
+      "deal_history": 0.535,
+      "financial_capacity": 0.453,
+      "intent_signal": 0.756,
+      "pipeline_gap": 0.64,
+      "strategy_fit": 0.802,
+      "tech_complementarity": 0.0
+    },
+    "evidence_by_source_type": {
+      "company_filing": 32,
+      "company_press_release": 237,
+      "other": 88,
+      "peer_reviewed": 12,
+      "registry": 3,
+      "regulator": 6,
+      "tier1_media": 108,
+      "trade_media": 363
+    },
+    "evidence_full_date_share": 0.795,
+    "evidence_total": 849,
+    "files_checked": [
+      "universe.json",
+      "buyers.json",
+      "deals.json",
+      "market.json",
+      "pipeline_snapshot.json",
+      "scores.json"
+    ]
+  },
+  "strict": false,
+  "warnings": [
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 4 dimensions (commercial_reach, deal_history, pipeline_gap, strategy_fit): https://investors.alnylam.com/press-release?id=29491",
+      "path": "buyers.json[3:Alnylam Pharmaceuticals].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[6:Ascletis Pharma].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 3 dimensions (financial_capacity, intent_signal, pipeline_gap): https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results",
+      "path": "buyers.json[12:Biohaven].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[26:Fosun Pharma].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 3 dimensions (commercial_reach, financial_capacity, intent_signal): https://www.kosmo.com.my/2026/03/24/fosun-pharma-announces-2025-annual-results/",
+      "path": "buyers.json[26:Fosun Pharma].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[33:Hansoh Pharma].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[39:Innogen Pharmaceutical].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[40:Innovent Biologics].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[41:Jiangsu Hengrui Pharmaceuticals].ratings.intent_signal.evidence[1]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[47:Lupin].ratings.intent_signal.evidence[1]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 6 dimensions (commercial_reach, deal_history, financial_capacity, intent_signal, pipeline_gap, strategy_fit): https://seekingalpha.com/pr/20396559",
+      "path": "buyers.json[53:Neurocrine Biosciences].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 3 dimensions (deal_history, intent_signal, strategy_fit): https://www.otsuka.com/en/ir/library/pdf/annual/2026/04.pdf",
+      "path": "buyers.json[57:Otsuka].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 3 dimensions (commercial_reach, financial_capacity, intent_signal): https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "path": "buyers.json[61:Rhythm Pharmaceuticals].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[68:Sciwind Biosciences].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[68:Sciwind Biosciences].ratings.intent_signal.evidence[1]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "intent_signal evidence has no strength",
+      "path": "buyers.json[71:Sino Biopharmaceutical].ratings.intent_signal.evidence[0]"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 3 dimensions (commercial_reach, financial_capacity, intent_signal): https://www.nbd.com.cn/articles/2026-03-27/4312786.html",
+      "path": "buyers.json[71:Sino Biopharmaceutical].ratings"
+    },
+    {
+      "file": "buyers.json",
+      "message": "one source is the only evidence for 4 dimensions (commercial_reach, intent_signal, pipeline_gap, strategy_fit): https://www.businesstoday.in/amp/latest/corporate/story/how-semaglutide-is-helping-torrent-pharmaceuticals-to-strengthen-its-business-532944-2026-05-22",
+      "path": "buyers.json[78:Torrent Pharmaceuticals].ratings"
+    },
+    {
+      "file": "deals.json",
+      "message": "buyer 'JW Pharmaceutical' not found in universe.json",
+      "path": "deals.json[27:2026-04-jw-ganlee].buyer"
+    },
+    {
+      "file": "deals.json",
+      "message": "buyer 'Arcera Life Sciences' not found in universe.json",
+      "path": "deals.json[41:2026-11-arcera-innogen].buyer"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "models": {
+  "full_model": {
+   "auc": 0.71,
+   "top10_hit_rate": 0.4,
+   "n_events": 5
+  },
+  "intent_only": {
+   "auc": 0.6,
+   "top10_hit_rate": null,
+   "n_events": 5
+  }
+ },
+ "caveats": [
+  "Synthetic back-test caveat: tiny sample."
+ ]
+}

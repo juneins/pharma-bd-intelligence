@@ -1,0 +1,21 @@
+[
+  {
+    "area": "obesity",
+    "asset": "X",
+    "buyer": "ExampleCo Alpha",
+    "date": "2026-01-15",
+    "deal_type": "license",
+    "id": "2026-01-alpha-beta",
+    "seller": "ExampleCo Beta",
+    "sources": [
+      {
+        "date": "2026-01-15",
+        "source_type": "company_press_release",
+        "title": "t",
+        "url": "https://example.org/synthetic/d"
+      }
+    ],
+    "total_potential_usd_m": 500,
+    "upfront_usd_m": 100
+  }
+]

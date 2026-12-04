@@ -1,0 +1,6547 @@
+{
+  "buyers": [
+    {
+      "company": "Eli Lilly",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.0,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 15.0,
+          "n_evidence": 3,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 15.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 4.0,
+          "n_evidence": 3,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 20.0,
+          "n_evidence": 3,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 15.0,
+          "n_evidence": 2,
+          "scenario_overlap": [
+            "oral_or_convenient_dosing"
+          ],
+          "score": 5,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 86.5,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 68.0,
+        "y_intent": 100.0
+      },
+      "opportunity_score": 72.0,
+      "penalty_points": 12,
+      "rank": 1,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Novo Nordisk",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 15.0,
+          "n_evidence": 4,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 15.0,
+          "n_evidence": 3,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 4.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 20.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 15.0,
+          "n_evidence": 2,
+          "scenario_overlap": [
+            "oral_or_convenient_dosing"
+          ],
+          "score": 5,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 85.0,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 68.0,
+        "y_intent": 100.0
+      },
+      "opportunity_score": 72.0,
+      "penalty_points": 12,
+      "rank": 2,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Pfizer",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.0,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 15.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 12.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 12.0,
+          "n_evidence": 3,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 15.0,
+          "n_evidence": 2,
+          "scenario_overlap": [
+            "oral_or_convenient_dosing"
+          ],
+          "score": 5,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 97.75,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 76.0,
+        "y_intent": 86.0
+      },
+      "opportunity_score": 69.0,
+      "penalty_points": 16,
+      "rank": 3,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Menarini",
+      "confidence_label": "High",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 17.14,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 12.86,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 22.86,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 22.86,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 70.0,
+      "flags": [],
+      "map": {
+        "bubble": null,
+        "x_fit": 80.0,
+        "y_intent": 66.0
+      },
+      "opportunity_score": 67.71,
+      "penalty_points": 8,
+      "rank": 4,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Eurofarma",
+      "confidence_label": "Medium",
+      "coverage": 0.75,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0667
+        },
+        "deal_history": {
+          "contribution": 16.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "pipeline_gap": {
+          "contribution": 21.33,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "strategy_fit": {
+          "contribution": 21.33,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 52.5,
+      "flags": [],
+      "map": {
+        "bubble": null,
+        "x_fit": 80.0,
+        "y_intent": 66.0
+      },
+      "opportunity_score": 66.67,
+      "penalty_points": 8,
+      "rank": 5,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "Cipla",
+      "confidence_label": "Low",
+      "coverage": 0.75,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0667
+        },
+        "deal_history": {
+          "contribution": 16.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "pipeline_gap": {
+          "contribution": 21.33,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "strategy_fit": {
+          "contribution": 21.33,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 44.62,
+      "flags": [],
+      "map": {
+        "bubble": null,
+        "x_fit": 80.0,
+        "y_intent": 66.0
+      },
+      "opportunity_score": 66.67,
+      "penalty_points": 8,
+      "rank": 6,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "Neurocrine Biosciences",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 23.53,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 59.5,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 80.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 63.06,
+      "penalty_points": 4,
+      "rank": 7,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Boehringer Ingelheim",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.0,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 10.0,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 9.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 8.0,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 15.0,
+          "n_evidence": 1,
+          "scenario_overlap": [
+            "oral_or_convenient_dosing"
+          ],
+          "score": 5,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 95.5,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 68.0,
+        "y_intent": 66.0
+      },
+      "opportunity_score": 63.0,
+      "penalty_points": 12,
+      "rank": 8,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Madrigal Pharmaceuticals",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 15.0,
+          "n_evidence": 3,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 8.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 9.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 16.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 12.0,
+          "n_evidence": 3,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 15.0,
+          "n_evidence": 1,
+          "scenario_overlap": [
+            "oral_or_convenient_dosing"
+          ],
+          "score": 5,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 81.8,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 76.0,
+        "y_intent": 72.0
+      },
+      "opportunity_score": 62.0,
+      "penalty_points": 16,
+      "rank": 9,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Chugai Pharmaceutical",
+      "confidence_label": "Low",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.29,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0714
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 14.29,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1429
+        },
+        "intent_signal": {
+          "contribution": 12.86,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 22.86,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 17.14,
+          "n_evidence": 3,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 32.5,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 70.0,
+        "y_intent": 60.0
+      },
+      "opportunity_score": 59.43,
+      "penalty_points": 12,
+      "rank": 10,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Alnylam Pharmaceuticals",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 85.0,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 54.82,
+      "penalty_points": 4,
+      "rank": 11,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.88,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 10.59,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 23.53,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 9.41,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 66.5,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 70.0,
+        "y_intent": 32.0
+      },
+      "opportunity_score": 52.71,
+      "penalty_points": 12,
+      "rank": 12,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Sanofi",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.88,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 14.12,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 3,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 23.53,
+          "n_evidence": 3,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 9.41,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 62.1,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 70.0,
+        "y_intent": 38.0
+      },
+      "opportunity_score": 52.24,
+      "penalty_points": 16,
+      "rank": 13,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Lupin",
+      "confidence_label": "High",
+      "coverage": 0.75,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0667
+        },
+        "deal_history": {
+          "capped_from": 4,
+          "contribution": 12.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 3,
+          "contribution": 8.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 16.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 73.5,
+      "flag_details": {
+        "capped_generic_basis": {
+          "deal_history": {
+            "from": 4,
+            "to": 3
+          },
+          "intent_signal": {
+            "from": 3,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 46.0
+      },
+      "opportunity_score": 52.0,
+      "penalty_points": 4,
+      "rank": 14,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "Gedeon Richter",
+      "confidence_label": "Medium",
+      "coverage": 0.75,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0667
+        },
+        "deal_history": {
+          "capped_from": 4,
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 4,
+          "contribution": 8.0,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "pipeline_gap": {
+          "capped_from": 5,
+          "contribution": 16.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 16.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2667
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 52.5,
+      "flag_details": {
+        "capped_generic_basis": {
+          "deal_history": {
+            "from": 4,
+            "to": 3
+          },
+          "intent_signal": {
+            "from": 4,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 5,
+            "to": 3
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 46.0
+      },
+      "opportunity_score": 52.0,
+      "penalty_points": 4,
+      "rank": 15,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "STADA",
+      "confidence_label": "High",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 12.86,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 3,
+          "contribution": 8.57,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 17.14,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 17.14,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 70.0,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 3,
+            "to": 2
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 46.0
+      },
+      "opportunity_score": 51.71,
+      "penalty_points": 4,
+      "rank": 16,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Royalty Pharma",
+      "confidence_label": "Medium",
+      "coverage": 0.6,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 20.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "financial_capacity": {
+          "contribution": 13.33,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1667
+        },
+        "intent_signal": {
+          "contribution": 10.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 20.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3333
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 60.0,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 4,
+        "x_fit": 60.0,
+        "y_intent": 52.0
+      },
+      "opportunity_score": 51.33,
+      "penalty_points": 12,
+      "rank": 17,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "HK inno.N",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 4.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 9.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 16.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 3.0,
+          "n_evidence": 2,
+          "scenario_overlap": [],
+          "score": 1,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 70.0,
+      "flags": [],
+      "map": {
+        "bubble": 2,
+        "x_fit": 68.0,
+        "y_intent": 66.0
+      },
+      "opportunity_score": 51.0,
+      "penalty_points": 12,
+      "rank": 18,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Torrent Pharmaceuticals",
+      "confidence_label": "Low",
+      "coverage": 0.6,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0833
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 3,
+          "contribution": 10.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 20.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3333
+        },
+        "strategy_fit": {
+          "contribution": 20.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3333
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 42.0,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 3,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 51.0,
+      "penalty_points": 4,
+      "rank": 19,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "Bayer",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.88,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 9.41,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 23.53,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 9.41,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 80.5,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 70.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 50.35,
+      "penalty_points": 12,
+      "rank": 20,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Corxel Pharmaceuticals",
+      "confidence_label": "Medium",
+      "coverage": 0.8,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 15.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "financial_capacity": {
+          "contribution": 7.5,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.125
+        },
+        "intent_signal": {
+          "contribution": 3.75,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "pipeline_gap": {
+          "contribution": 15.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "strategy_fit": {
+          "contribution": 20.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 57.5,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 70.0,
+        "y_intent": 38.0
+      },
+      "opportunity_score": 49.25,
+      "penalty_points": 12,
+      "rank": 21,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Sun Pharma",
+      "confidence_label": "Medium",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.71,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0714
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 11.43,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1429
+        },
+        "intent_signal": {
+          "capped_from": 4,
+          "contribution": 8.57,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 17.14,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 17.14,
+          "n_evidence": 3,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 55.0,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 4,
+            "to": 2
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": 4,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 48.0,
+      "penalty_points": 12,
+      "rank": 22,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences",
+      "confidence_label": "Medium",
+      "coverage": 0.6,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0833
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 2,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 3,
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 20.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3333
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 20.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3333
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 60.0,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 3,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 47.0,
+      "penalty_points": 8,
+      "rank": 23,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "Shionogi",
+      "confidence_label": "Low",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0714
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 1,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 11.43,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1429
+        },
+        "intent_signal": {
+          "contribution": 8.57,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 22.86,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 11.43,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 36.8,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 46.57,
+      "penalty_points": 12,
+      "rank": 24,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Verdiva Bio",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 1.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 6.0,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 3.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 8.0,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 15.0,
+          "n_evidence": 2,
+          "scenario_overlap": [
+            "oral_or_convenient_dosing"
+          ],
+          "score": 5,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 84.25,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 68.0,
+        "y_intent": 38.0
+      },
+      "opportunity_score": 45.0,
+      "penalty_points": 16,
+      "rank": 25,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "Sino Biopharmaceutical",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 18.82,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 9.41,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 52.5,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 44.94,
+      "penalty_points": 8,
+      "rank": 26,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Biohaven",
+      "confidence_label": "High",
+      "coverage": 0.8,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 7.5,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "financial_capacity": {
+          "contribution": 7.5,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.125
+        },
+        "intent_signal": {
+          "contribution": 7.5,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "pipeline_gap": {
+          "contribution": 20.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "strategy_fit": {
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 80.0,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 44.5,
+      "penalty_points": 8,
+      "rank": 27,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "GSK",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 1,
+          "score": 0,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 23.53,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 4.71,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 70.25,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 5,
+        "x_fit": 60.0,
+        "y_intent": 24.0
+      },
+      "opportunity_score": 42.82,
+      "penalty_points": 16,
+      "rank": 28,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Dr. Reddy's",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 9.41,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "capped_from": 4,
+          "contribution": 7.06,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "capped_from": 5,
+          "contribution": 14.12,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 14.12,
+          "n_evidence": 3,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "scenario_overlap": [],
+          "score": 1,
+          "source": "scenario",
+          "weight": 0.1765
+        }
+      },
+      "evidence_confidence": 59.5,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 4,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 5,
+            "to": 3
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": 4,
+        "x_fit": 52.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 40.94,
+      "penalty_points": 12,
+      "rank": 29,
+      "unknown_dimensions": [
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Fosun Pharma",
+      "confidence_label": "Medium",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0714
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 8.57,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1429
+        },
+        "intent_signal": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 22.86,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 11.43,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 49.0,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 39.43,
+      "penalty_points": 12,
+      "rank": 30,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Innovent Biologics",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 9.41,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 18.82,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 85.0,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 26.0
+      },
+      "opportunity_score": 37.41,
+      "penalty_points": 12,
+      "rank": 31,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Teva",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 7.06,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 14.12,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 9.41,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 73.8,
+      "flag_details": {
+        "capped_generic_basis": {
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis"
+      ],
+      "map": {
+        "bubble": 3,
+        "x_fit": 50.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 37.41,
+      "penalty_points": 12,
+      "rank": 32,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Zealand Pharma",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 2.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 6.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 8.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 6.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 8.0,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 3.0,
+          "n_evidence": 1,
+          "scenario_overlap": [],
+          "score": 1,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 95.5,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 52.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 37.0,
+      "penalty_points": 12,
+      "rank": 33,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "CSPC Pharmaceutical",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 9.41,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 18.82,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "scenario_overlap": [],
+          "score": 1,
+          "source": "scenario",
+          "weight": 0.1765
+        }
+      },
+      "evidence_confidence": 82.0,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 36.94,
+      "penalty_points": 16,
+      "rank": 34,
+      "unknown_dimensions": [
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Rhythm Pharmaceuticals",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 14.12,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 14.12,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 9.41,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 79.0,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 50.0,
+        "y_intent": 38.0
+      },
+      "opportunity_score": 36.94,
+      "penalty_points": 16,
+      "rank": 35,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Hansoh Pharma",
+      "confidence_label": "Medium",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0714
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 8.57,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1429
+        },
+        "intent_signal": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 11.43,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 22.86,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 47.0,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 35.43,
+      "penalty_points": 16,
+      "rank": 36,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Kailera Therapeutics",
+      "confidence_label": "High",
+      "coverage": 1.0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 1.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.05
+        },
+        "deal_history": {
+          "contribution": 12.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "financial_capacity": {
+          "contribution": 8.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1
+        },
+        "intent_signal": {
+          "contribution": 3.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.15
+        },
+        "pipeline_gap": {
+          "contribution": 8.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2
+        },
+        "tech_complementarity": {
+          "contribution": 3.0,
+          "n_evidence": 2,
+          "scenario_overlap": [],
+          "score": 1,
+          "source": "scenario",
+          "weight": 0.15
+        }
+      },
+      "evidence_confidence": 92.42,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 52.0,
+        "y_intent": 38.0
+      },
+      "opportunity_score": 35.0,
+      "penalty_points": 16,
+      "rank": 37,
+      "unknown_dimensions": []
+    },
+    {
+      "company": "The United Laboratories",
+      "confidence_label": "Low",
+      "coverage": 0.65,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 9.23,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1538
+        },
+        "intent_signal": {
+          "contribution": 4.62,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2308
+        },
+        "pipeline_gap": {
+          "contribution": 12.31,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3077
+        },
+        "strategy_fit": {
+          "contribution": 24.62,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3077
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 42.88,
+      "flags": [],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 34.77,
+      "penalty_points": 16,
+      "rank": 38,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Johnson & Johnson",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 10.59,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 1,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 1,
+          "score": 0,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 23.53,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 1,
+          "score": 0,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 74.5,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 5,
+        "x_fit": 50.0,
+        "y_intent": 18.0
+      },
+      "opportunity_score": 34.59,
+      "penalty_points": 16,
+      "rank": 39,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Hanmi Pharmaceutical",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 1,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 7.06,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 14.12,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 18.82,
+          "n_evidence": 3,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 3.53,
+          "n_evidence": 1,
+          "scenario_overlap": [],
+          "score": 1,
+          "source": "scenario",
+          "weight": 0.1765
+        }
+      },
+      "evidence_confidence": 56.35,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 3,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 34.59,
+      "penalty_points": 16,
+      "rank": 40,
+      "unknown_dimensions": [
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Arrowhead Pharmaceuticals",
+      "confidence_label": "High",
+      "coverage": 0.8,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 3.75,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "financial_capacity": {
+          "contribution": 10.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.125
+        },
+        "intent_signal": {
+          "contribution": 3.75,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "pipeline_gap": {
+          "contribution": 15.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "strategy_fit": {
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 80.0,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 50.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 34.5,
+      "penalty_points": 8,
+      "rank": 41,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Gilead Sciences",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 10.59,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 9.41,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 4.71,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 85.0,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 30.0,
+        "y_intent": 32.0
+      },
+      "opportunity_score": 32.71,
+      "penalty_points": 12,
+      "rank": 42,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Takeda",
+      "confidence_label": "High",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.71,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 10.59,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 11.76,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 9.41,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 4.71,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 73.0,
+      "flags": [],
+      "map": {
+        "bubble": 5,
+        "x_fit": 30.0,
+        "y_intent": 32.0
+      },
+      "opportunity_score": 32.71,
+      "penalty_points": 12,
+      "rank": 43,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "Innogen Pharmaceutical",
+      "confidence_label": "Medium",
+      "coverage": 0.65,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 3.08,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1538
+        },
+        "intent_signal": {
+          "contribution": 4.62,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2308
+        },
+        "pipeline_gap": {
+          "contribution": 24.62,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3077
+        },
+        "strategy_fit": {
+          "contribution": 12.31,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3077
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 45.5,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 1,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 32.62,
+      "penalty_points": 12,
+      "rank": 44,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Huadong Medicine",
+      "confidence_label": "Low",
+      "coverage": 0.7,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0714
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 11.43,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1429
+        },
+        "intent_signal": {
+          "contribution": 4.29,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2143
+        },
+        "pipeline_gap": {
+          "contribution": 5.71,
+          "n_evidence": 4,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "strategy_fit": {
+          "contribution": 22.86,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2857
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 33.9,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 4,
+        "x_fit": 50.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 32.57,
+      "penalty_points": 16,
+      "rank": 45,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history"
+      ]
+    },
+    {
+      "company": "Viatris",
+      "confidence_label": "High",
+      "coverage": 0.8,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 7.5,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "financial_capacity": {
+          "contribution": 10.0,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.125
+        },
+        "intent_signal": {
+          "contribution": 3.75,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1875
+        },
+        "pipeline_gap": {
+          "contribution": 10.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "strategy_fit": {
+          "contribution": 5.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.25
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 80.0,
+      "flags": [],
+      "map": {
+        "bubble": 4,
+        "x_fit": 30.0,
+        "y_intent": 26.0
+      },
+      "opportunity_score": 28.25,
+      "penalty_points": 8,
+      "rank": 46,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Jiangsu Hengrui Pharmaceuticals",
+      "confidence_label": "Medium",
+      "coverage": 0.85,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0588
+        },
+        "deal_history": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "financial_capacity": {
+          "contribution": 9.41,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.1176
+        },
+        "intent_signal": {
+          "contribution": 3.53,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.1765
+        },
+        "pipeline_gap": {
+          "contribution": 4.71,
+          "n_evidence": 3,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "strategy_fit": {
+          "contribution": 18.82,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.2353
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 59.5,
+      "flags": [
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": 4,
+        "x_fit": 50.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 23.53,
+      "penalty_points": 20,
+      "rank": 47,
+      "unknown_dimensions": [
+        "tech_complementarity"
+      ]
+    },
+    {
+      "company": "AstraZeneca",
+      "confidence_label": "Low",
+      "coverage": 0.15,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 100.0,
+          "n_evidence": 2,
+          "score": 5,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 15.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": 100.0
+      },
+      "opportunity_score": 100.0,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Roche",
+      "confidence_label": "Low",
+      "coverage": 0.15,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 100.0,
+          "n_evidence": 5,
+          "score": 5,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 12.75,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": 100.0
+      },
+      "opportunity_score": 100.0,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "AbbVie",
+      "confidence_label": "Low",
+      "coverage": 0.15,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 80.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 12.75,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": 80.0
+      },
+      "opportunity_score": 80.0,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Merck & Co",
+      "confidence_label": "Low",
+      "coverage": 0.15,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 80.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 12.75,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": 80.0
+      },
+      "opportunity_score": 80.0,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Regeneron",
+      "confidence_label": "Low",
+      "coverage": 0.15,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 80.0,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 12.75,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": 80.0
+      },
+      "opportunity_score": 80.0,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Daewoong Pharmaceutical",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 10.91,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 29.09,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "contribution": 29.09,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 38.5,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 80.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 61.09,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Dong-A ST",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 10.91,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 29.09,
+          "n_evidence": 1,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "contribution": 21.82,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 38.5,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 70.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 57.82,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Yuhan",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 10.91,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 29.09,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "contribution": 21.82,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 38.5,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 70.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 57.82,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "EMS",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 10.91,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 21.82,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 21.82,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 38.5,
+      "flag_details": {
+        "capped_generic_basis": {
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis",
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 50.55,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Hypera Pharma",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 3,
+          "contribution": 10.91,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 21.82,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 21.82,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 38.5,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 3,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis",
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 50.55,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Biocon",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "capped_from": 3,
+          "contribution": 10.91,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "capped_from": 4,
+          "contribution": 21.82,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "capped_from": 4,
+          "contribution": 21.82,
+          "n_evidence": 2,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 38.5,
+      "flag_details": {
+        "capped_generic_basis": {
+          "intent_signal": {
+            "from": 3,
+            "to": 2
+          },
+          "pipeline_gap": {
+            "from": 4,
+            "to": 3
+          },
+          "strategy_fit": {
+            "from": 4,
+            "to": 3
+          }
+        }
+      },
+      "flags": [
+        "capped_generic_basis",
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 46.55,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Ascletis Pharma",
+      "confidence_label": "Medium",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 5.45,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 14.55,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "contribution": 29.09,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 55.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 60.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 41.09,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Kelun Pharmaceutical",
+      "confidence_label": "Low",
+      "coverage": 0.2,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 40.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 8.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 40.0,
+        "y_intent": null
+      },
+      "opportunity_score": 40.0,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "LG Chem",
+      "confidence_label": "Low",
+      "coverage": 0.2,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 40.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 14.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 40.0,
+        "y_intent": null
+      },
+      "opportunity_score": 36.0,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Livzon Pharmaceutical",
+      "confidence_label": "Low",
+      "coverage": 0.2,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 40.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 14.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 40.0,
+        "y_intent": null
+      },
+      "opportunity_score": 36.0,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Qilu Pharmaceutical",
+      "confidence_label": "Low",
+      "coverage": 0.2,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 40.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 1.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 14.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 40.0,
+        "y_intent": null
+      },
+      "opportunity_score": 36.0,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Sciwind Biosciences",
+      "confidence_label": "Medium",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 5.45,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 21.82,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "contribution": 14.55,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 50.5,
+      "flags": [
+        "insufficient_coverage",
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 50.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 29.82,
+      "penalty_points": 12,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Gan & Lee Pharmaceuticals",
+      "confidence_label": "Low",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 5.45,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 7.27,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "strategy_fit": {
+          "contribution": 29.09,
+          "n_evidence": 2,
+          "score": 4,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 40.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 50.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 29.82,
+      "penalty_points": 12,
+      "rank": null,
+      "unknown_dimensions": [
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Hikma Pharmaceuticals",
+      "confidence_label": "Medium",
+      "coverage": 0.5,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 18.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 6.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 8.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.4
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 50.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 32.0
+      },
+      "opportunity_score": 28.0,
+      "penalty_points": 4,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Hims & Hers Health",
+      "confidence_label": "Medium",
+      "coverage": 0.55,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 5.45,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.0909
+        },
+        "deal_history": {
+          "contribution": 5.45,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 10.91,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.2727
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 14.55,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3636
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 49.0,
+      "flags": [
+        "insufficient_coverage",
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 40.0,
+        "y_intent": 34.0
+      },
+      "opportunity_score": 24.36,
+      "penalty_points": 12,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity"
+      ]
+    },
+    {
+      "company": "Otsuka",
+      "confidence_label": "Medium",
+      "coverage": 0.5,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 18.0,
+          "n_evidence": 1,
+          "score": 3,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 6.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 8.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.4
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 50.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 32.0
+      },
+      "opportunity_score": 24.0,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Merck KGaA",
+      "confidence_label": "Low",
+      "coverage": 0.5,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 12.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 12.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 8.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.4
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 44.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 24.0,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Nestle Health Science",
+      "confidence_label": "Low",
+      "coverage": 0.5,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 6.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 12.0,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 16.0,
+          "n_evidence": 2,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.4
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 35.0,
+      "flags": [
+        "insufficient_coverage",
+        "has_severity3_negative"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 40.0,
+        "y_intent": 34.0
+      },
+      "opportunity_score": 22.0,
+      "penalty_points": 12,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Sumitomo Pharma",
+      "confidence_label": "Low",
+      "coverage": 0.35,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 17.14,
+          "n_evidence": 1,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.4286
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 11.43,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.5714
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 35.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 40.0
+      },
+      "opportunity_score": 20.57,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Servier",
+      "confidence_label": "Medium",
+      "coverage": 0.5,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 12.0,
+          "n_evidence": 3,
+          "score": 2,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 6.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 8.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.4
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 50.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 26.0
+      },
+      "opportunity_score": 18.0,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Astellas",
+      "confidence_label": "Low",
+      "coverage": 0.35,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 8.57,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.4286
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 11.43,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.5714
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 35.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 12.0,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Abbott",
+      "confidence_label": "Low",
+      "coverage": 0.5,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 6.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 6.0,
+          "n_evidence": 1,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.3
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 8.0,
+          "n_evidence": 2,
+          "score": 1,
+          "source": "profile",
+          "weight": 0.4
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 32.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": 20.0,
+        "y_intent": 20.0
+      },
+      "opportunity_score": 12.0,
+      "penalty_points": 8,
+      "rank": null,
+      "unknown_dimensions": [
+        "pipeline_gap",
+        "tech_complementarity",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Akeso",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Amgen",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Biogen",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Daiichi Sankyo",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Hisun Pharmaceutical",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Novartis",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Organon",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Salubris Pharmaceuticals",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Sandoz",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Tonghua Dongbao",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    },
+    {
+      "company": "Zai Lab",
+      "confidence_label": "Low",
+      "coverage": 0,
+      "dimensions": {
+        "commercial_reach": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "deal_history": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "financial_capacity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "intent_signal": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "pipeline_gap": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "strategy_fit": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "score": null,
+          "source": "profile",
+          "weight": 0.0
+        },
+        "tech_complementarity": {
+          "contribution": 0.0,
+          "n_evidence": 0,
+          "scenario_overlap": [],
+          "score": null,
+          "source": "scenario",
+          "weight": 0.0
+        }
+      },
+      "evidence_confidence": 0.0,
+      "flags": [
+        "insufficient_coverage"
+      ],
+      "map": {
+        "bubble": null,
+        "x_fit": null,
+        "y_intent": null
+      },
+      "opportunity_score": null,
+      "penalty_points": 0,
+      "rank": null,
+      "unknown_dimensions": [
+        "strategy_fit",
+        "pipeline_gap",
+        "tech_complementarity",
+        "deal_history",
+        "intent_signal",
+        "financial_capacity",
+        "commercial_reach"
+      ]
+    }
+  ],
+  "meta": {
+    "as_of": "2026-12-04",
+    "asset_kind": "innovative",
+    "basis_caps": {
+      "generic_or_biosimilar": {
+        "deal_history": 3,
+        "intent_signal": 2,
+        "pipeline_gap": 3,
+        "strategy_fit": 3
+      }
+    },
+    "config_version": "1.0",
+    "counts": {
+      "buyers": 86,
+      "ranked": 47,
+      "unranked": 39
+    },
+    "disclaimer": "Scores are relative opportunity rankings, not calibrated deal probabilities.",
+    "min_coverage_for_ranking": 0.6,
+    "preset": null,
+    "scenario": [
+      "oral_or_convenient_dosing"
+    ],
+    "weights": {
+      "commercial_reach": 0.05,
+      "deal_history": 0.15,
+      "financial_capacity": 0.1,
+      "intent_signal": 0.15,
+      "pipeline_gap": 0.2,
+      "strategy_fit": 0.2,
+      "tech_complementarity": 0.15
+    },
+    "weights_override": null
+  }
+}

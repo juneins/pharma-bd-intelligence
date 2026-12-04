@@ -1,0 +1,3664 @@
+{
+ "companies": {
+  "AbbVie": {
+   "by_year_phase": {
+    "2023": {
+     "PHASE1": 1
+    },
+    "2025": {
+     "PHASE1": 1
+    },
+    "2026": {
+     "PHASE1": 2,
+     "PHASE2": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-12-18",
+     "last_seen": "2026-11-24",
+     "max_phase": "PHASE2",
+     "n_trials": 5,
+     "name": "abbv-295"
+    },
+    {
+     "first_seen": "2023-11-22",
+     "last_seen": "2023-11-22",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gub014295"
+    },
+    {
+     "first_seen": "2026-02-17",
+     "last_seen": "2026-02-17",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "levonorgestrel/ethinyl estradiol"
+    }
+   ],
+   "total_trials": 6
+  },
+  "Abbott": {
+   "by_year_phase": {
+    "2005": {
+     "PHASE3": 2,
+     "PHASE4": 1
+    },
+    "2006": {
+     "PHASE3": 1
+    },
+    "2008": {
+     "PHASE3": 3
+    },
+    "2009": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2005-10-10",
+     "last_seen": "2005-10-10",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "sibutramine hydochloride monohydrate"
+    },
+    {
+     "first_seen": "2005-12-06",
+     "last_seen": "2008-05-19",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "sibutramine"
+    },
+    {
+     "first_seen": "2008-05-19",
+     "last_seen": "2008-05-19",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "felodipine/ramipril"
+    },
+    {
+     "first_seen": "2008-05-19",
+     "last_seen": "2008-05-19",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "metoprolol/hct"
+    },
+    {
+     "first_seen": "2005-10-10",
+     "last_seen": "2005-10-10",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "sibutramine hydrochloride"
+    },
+    {
+     "first_seen": "2008-05-19",
+     "last_seen": "2008-05-19",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "verapamil/trandolapril"
+    }
+   ],
+   "total_trials": 8
+  },
+  "Akeso": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Alnylam Pharmaceuticals": {
+   "by_year_phase": {
+    "2023": {
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE2": 1
+    },
+    "2026": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-03-11",
+     "last_seen": "2026-03-11",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "aln-2232"
+    },
+    {
+     "first_seen": "2025-02-25",
+     "last_seen": "2025-02-25",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "aln-4324"
+    },
+    {
+     "first_seen": "2023-03-09",
+     "last_seen": "2023-03-09",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "aln-khk"
+    },
+    {
+     "first_seen": "2026-03-11",
+     "last_seen": "2026-03-11",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    },
+    {
+     "first_seen": "2026-06-03",
+     "last_seen": "2026-06-03",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "aln-6222"
+    }
+   ],
+   "total_trials": 4
+  },
+  "Amgen": {
+   "by_year_phase": {
+    "2018": {
+     "PHASE1": 1
+    },
+    "2019": {
+     "PHASE1": 1
+    },
+    "2020": {
+     "PHASE1": 1
+    },
+    "2022": {
+     "PHASE1": 1
+    },
+    "2023": {
+     "PHASE2": 1
+    },
+    "2024": {
+     "PHASE1": 2,
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE1": 4,
+     "PHASE3": 7
+    },
+    "2026": {
+     "PHASE1": 8,
+     "PHASE2": 1,
+     "PHASE3": 5
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2020-07-21",
+     "last_seen": "2026-11-06",
+     "max_phase": "PHASE3",
+     "n_trials": 24,
+     "name": "maridebart cafraglutide"
+    },
+    {
+     "first_seen": "2026-10-08",
+     "last_seen": "2026-10-08",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2025-05-16",
+     "last_seen": "2026-02-24",
+     "max_phase": "PHASE1",
+     "n_trials": 4,
+     "name": "amg 133"
+    },
+    {
+     "first_seen": "2026-02-24",
+     "last_seen": "2026-02-24",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "acetaminophen"
+    },
+    {
+     "first_seen": "2026-07-21",
+     "last_seen": "2026-07-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "amg 133 (frozen liquid)"
+    },
+    {
+     "first_seen": "2026-07-21",
+     "last_seen": "2026-07-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "amg 133 (liquid)"
+    },
+    {
+     "first_seen": "2019-12-13",
+     "last_seen": "2019-12-13",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "amg 171"
+    },
+    {
+     "first_seen": "2024-09-05",
+     "last_seen": "2024-09-05",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "amg 513"
+    },
+    {
+     "first_seen": "2018-11-28",
+     "last_seen": "2018-11-28",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "amg 598"
+    },
+    {
+     "first_seen": "2022-06-06",
+     "last_seen": "2022-06-06",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "amg 786"
+    },
+    {
+     "first_seen": "2026-04-13",
+     "last_seen": "2026-04-13",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "coc"
+    },
+    {
+     "first_seen": "2018-11-28",
+     "last_seen": "2018-11-28",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "liraglutide"
+    }
+   ],
+   "total_trials": 33
+  },
+  "Arrowhead Pharmaceuticals": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-04-22",
+     "last_seen": "2025-04-22",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "aro-alk7"
+    },
+    {
+     "first_seen": "2024-11-22",
+     "last_seen": "2024-11-22",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "aro-inhbe"
+    },
+    {
+     "first_seen": "2024-11-22",
+     "last_seen": "2024-11-22",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Ascletis Pharma": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE1": 2,
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2026": {
+     "PHASE1": 3,
+     "PHASE3": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-08-03",
+     "last_seen": "2026-08-03",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "asc30 tablets a1"
+    },
+    {
+     "first_seen": "2024-11-08",
+     "last_seen": "2024-11-08",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc30"
+    },
+    {
+     "first_seen": "2026-09-25",
+     "last_seen": "2026-09-25",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc35 injection b, for subcutaneous use"
+    },
+    {
+     "first_seen": "2026-10-23",
+     "last_seen": "2026-10-23",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc36 injection a, for subcutaneous use"
+    },
+    {
+     "first_seen": "2026-10-23",
+     "last_seen": "2026-10-23",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc36 injection b, for subcutaneous use"
+    },
+    {
+     "first_seen": "2026-10-23",
+     "last_seen": "2026-10-23",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc36 tablets, for oral use"
+    },
+    {
+     "first_seen": "2024-05-24",
+     "last_seen": "2024-05-24",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc47"
+    },
+    {
+     "first_seen": "2025-05-15",
+     "last_seen": "2025-05-15",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "asc47 +semaglutide"
+    },
+    {
+     "first_seen": "2026-09-25",
+     "last_seen": "2026-09-25",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    }
+   ],
+   "total_trials": 10
+  },
+  "Astellas": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "AstraZeneca": {
+   "by_year_phase": {
+    "2002": {
+     "PHASE2": 1
+    },
+    "2005": {
+     "PHASE2": 2,
+     "PHASE4": 1
+    },
+    "2006": {
+     "PHASE2": 2,
+     "PHASE3": 1
+    },
+    "2007": {
+     "PHASE2": 2
+    },
+    "2008": {
+     "PHASE2": 2
+    },
+    "2009": {
+     "PHASE2": 1
+    },
+    "2010": {
+     "PHASE1": 4,
+     "PHASE2": 1
+    },
+    "2011": {
+     "PHASE1": 1
+    },
+    "2015": {
+     "PHASE2": 1
+    },
+    "2016": {
+     "PHASE1": 1
+    },
+    "2017": {
+     "PHASE2": 1
+    },
+    "2018": {
+     "PHASE2": 1
+    },
+    "2019": {
+     "PHASE1": 2
+    },
+    "2020": {
+     "PHASE1": 1
+    },
+    "2022": {
+     "PHASE1": 2
+    },
+    "2023": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2024": {
+     "PHASE1": 2,
+     "PHASE2": 2
+    },
+    "2025": {
+     "PHASE1": 6,
+     "PHASE2": 3
+    },
+    "2026": {
+     "PHASE1": 5,
+     "PHASE3": 6
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2005-12-07",
+     "last_seen": "2005-12-07",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "rosuvastatin; improvement of lipid profile"
+    },
+    {
+     "first_seen": "2022-08-22",
+     "last_seen": "2026-11-06",
+     "max_phase": "PHASE3",
+     "n_trials": 8,
+     "name": "azd6234"
+    },
+    {
+     "first_seen": "2026-04-16",
+     "last_seen": "2026-08-20",
+     "max_phase": "PHASE3",
+     "n_trials": 3,
+     "name": "elecoglipron"
+    },
+    {
+     "first_seen": "2026-08-20",
+     "last_seen": "2026-08-25",
+     "max_phase": "PHASE3",
+     "n_trials": 3,
+     "name": "lenbelintide"
+    },
+    {
+     "first_seen": "2006-09-13",
+     "last_seen": "2007-07-12",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "exenatide"
+    },
+    {
+     "first_seen": "2002-08-05",
+     "last_seen": "2008-05-07",
+     "max_phase": "PHASE2",
+     "n_trials": 7,
+     "name": "pramlintide acetate"
+    },
+    {
+     "first_seen": "2024-08-15",
+     "last_seen": "2026-03-02",
+     "max_phase": "PHASE2",
+     "n_trials": 6,
+     "name": "azd5004"
+    },
+    {
+     "first_seen": "2023-11-30",
+     "last_seen": "2025-06-12",
+     "max_phase": "PHASE2",
+     "n_trials": 4,
+     "name": "azd9550"
+    },
+    {
+     "first_seen": "2006-10-26",
+     "last_seen": "2008-05-07",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "metreleptin"
+    },
+    {
+     "first_seen": "2008-11-05",
+     "last_seen": "2008-11-05",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "ac2307"
+    },
+    {
+     "first_seen": "2025-06-12",
+     "last_seen": "2025-06-12",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "azd6234 in combination with azd9550"
+    },
+    {
+     "first_seen": "2023-11-30",
+     "last_seen": "2023-11-30",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "azd9550 and azd6234"
+    }
+   ],
+   "total_trials": 53
+  },
+  "Bayer": {
+   "by_year_phase": {
+    "2009": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2009-04-01",
+     "last_seen": "2009-04-01",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "ethinylestradiol/gestodene (bay86-5016)"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Biocon": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Biogen": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Biohaven": {
+   "by_year_phase": {
+    "2025": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "taldefgrobep alfa"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Boehringer Ingelheim": {
+   "by_year_phase": {
+    "2005": {
+     "PHASE2": 1,
+     "PHASE4": 1
+    },
+    "2011": {
+     "PHASE3": 1
+    },
+    "2015": {
+     "PHASE2": 1
+    },
+    "2018": {
+     "PHASE1": 1
+    },
+    "2020": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2021": {
+     "PHASE1": 1
+    },
+    "2022": {
+     "PHASE1": 3
+    },
+    "2023": {
+     "PHASE1": 3,
+     "PHASE3": 4
+    },
+    "2024": {
+     "PHASE1": 6,
+     "PHASE3": 2
+    },
+    "2026": {
+     "PHASE1": 7,
+     "PHASE2": 1,
+     "PHASE3": 3
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2005-10-17",
+     "last_seen": "2005-10-17",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "telmisartan combined with hydrochlorothiazide (80/"
+    },
+    {
+     "first_seen": "2005-10-17",
+     "last_seen": "2005-10-17",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "valsartan combined with hydrochlorothiazide (160/"
+    },
+    {
+     "first_seen": "2023-10-04",
+     "last_seen": "2026-10-02",
+     "max_phase": "PHASE3",
+     "n_trials": 12,
+     "name": "survodutide"
+    },
+    {
+     "first_seen": "2011-03-01",
+     "last_seen": "2011-03-01",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "bi 10773"
+    },
+    {
+     "first_seen": "2018-07-19",
+     "last_seen": "2024-04-08",
+     "max_phase": "PHASE2",
+     "n_trials": 8,
+     "name": "bi 456906"
+    },
+    {
+     "first_seen": "2024-04-08",
+     "last_seen": "2026-08-10",
+     "max_phase": "PHASE2",
+     "n_trials": 4,
+     "name": "bi 3034701"
+    },
+    {
+     "first_seen": "2015-12-17",
+     "last_seen": "2015-12-17",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "empagliflozin"
+    },
+    {
+     "first_seen": "2005-09-07",
+     "last_seen": "2005-09-07",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "micardis® (telmisartan)"
+    },
+    {
+     "first_seen": "2015-12-17",
+     "last_seen": "2015-12-17",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "ramipril"
+    },
+    {
+     "first_seen": "2021-05-26",
+     "last_seen": "2024-04-08",
+     "max_phase": "PHASE1",
+     "n_trials": 3,
+     "name": "bi 1820237"
+    },
+    {
+     "first_seen": "2022-01-21",
+     "last_seen": "2024-12-20",
+     "max_phase": "PHASE1",
+     "n_trials": 3,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2026-02-17",
+     "last_seen": "2026-11-16",
+     "max_phase": "PHASE1",
+     "n_trials": 3,
+     "name": "survodutide formulation a"
+    }
+   ],
+   "total_trials": 37
+  },
+  "Bristol Myers Squibb": {
+   "by_year_phase": {
+    "2006": {
+     "PHASE2": 1
+    },
+    "2009": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2012": {
+     "PHASE2": 1
+    },
+    "2014": {
+     "PHASE2": 1
+    },
+    "2019": {
+     "PHASE1": 1
+    },
+    "2020": {
+     "PHASE1": 2
+    },
+    "2021": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2014-03-27",
+     "last_seen": "2020-12-02",
+     "max_phase": "PHASE2",
+     "n_trials": 3,
+     "name": "bms-986036"
+    },
+    {
+     "first_seen": "2009-04-08",
+     "last_seen": "2009-05-28",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "bms-830216"
+    },
+    {
+     "first_seen": "2006-10-17",
+     "last_seen": "2006-10-17",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "bms-646256"
+    },
+    {
+     "first_seen": "2012-05-21",
+     "last_seen": "2012-05-21",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "bms-823778"
+    },
+    {
+     "first_seen": "2019-10-04",
+     "last_seen": "2019-10-04",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "bms-963272"
+    },
+    {
+     "first_seen": "2021-06-14",
+     "last_seen": "2021-06-14",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "bms-986172"
+    }
+   ],
+   "total_trials": 9
+  },
+  "CSPC Pharmaceutical": {
+   "by_year_phase": {
+    "2026": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-04-16",
+     "last_seen": "2026-04-16",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "syh2082 injection"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Chugai Pharmaceutical": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Cipla": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Corxel Pharmaceuticals": {
+   "by_year_phase": {
+    "2025": {
+     "PHASE2": 1
+    },
+    "2026": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-06-10",
+     "last_seen": "2026-06-16",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "cx11"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Daewoong Pharmaceutical": {
+   "by_year_phase": {
+    "2026": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-04-20",
+     "last_seen": "2026-04-20",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "dwc202502"
+    },
+    {
+     "first_seen": "2026-04-20",
+     "last_seen": "2026-04-20",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "dwc202503"
+    },
+    {
+     "first_seen": "2026-04-20",
+     "last_seen": "2026-04-20",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "dwrx5003"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Daiichi Sankyo": {
+   "by_year_phase": {
+    "2005": {
+     "PHASE4": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2005-09-16",
+     "last_seen": "2005-09-16",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "atenolol"
+    },
+    {
+     "first_seen": "2005-09-16",
+     "last_seen": "2005-09-16",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "losartan potassium"
+    },
+    {
+     "first_seen": "2005-09-16",
+     "last_seen": "2005-09-16",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "olmesartan medoxomil"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Dong-A ST": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2024-02-09",
+     "last_seen": "2024-02-09",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "da-1726"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Dr. Reddy's": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "EMS": {
+   "by_year_phase": {
+    "2012": {
+     "PHASE3": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2012-12-24",
+     "last_seen": "2012-12-24",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "orlistat"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Eli Lilly": {
+   "by_year_phase": {
+    "2002": {
+     "PHASE4": 1
+    },
+    "2004": {
+     "PHASE4": 1
+    },
+    "2008": {
+     "PHASE2": 1
+    },
+    "2009": {
+     "PHASE2": 1
+    },
+    "2016": {
+     "PHASE1": 1
+    },
+    "2018": {
+     "PHASE1": 1
+    },
+    "2019": {
+     "PHASE1": 1,
+     "PHASE3": 1
+    },
+    "2020": {
+     "PHASE1": 2,
+     "PHASE3": 3
+    },
+    "2021": {
+     "PHASE2": 2,
+     "PHASE3": 3
+    },
+    "2022": {
+     "PHASE1": 7,
+     "PHASE2": 2,
+     "PHASE3": 2
+    },
+    "2023": {
+     "PHASE1": 5,
+     "PHASE2": 4,
+     "PHASE3": 11
+    },
+    "2024": {
+     "PHASE1": 7,
+     "PHASE2": 5,
+     "PHASE3": 9
+    },
+    "2025": {
+     "PHASE1": 8,
+     "PHASE2": 4,
+     "PHASE3": 16,
+     "PHASE4": 3
+    },
+    "2026": {
+     "PHASE1": 10,
+     "PHASE2": 3,
+     "PHASE3": 11,
+     "PHASE4": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2019-09-09",
+     "last_seen": "2026-10-19",
+     "max_phase": "PHASE4",
+     "n_trials": 43,
+     "name": "tirzepatide"
+    },
+    {
+     "first_seen": "2002-08-23",
+     "last_seen": "2009-10-12",
+     "max_phase": "PHASE4",
+     "n_trials": 2,
+     "name": "sibutramine"
+    },
+    {
+     "first_seen": "2004-08-23",
+     "last_seen": "2004-08-23",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "olanzapine"
+    },
+    {
+     "first_seen": "2004-08-23",
+     "last_seen": "2004-08-23",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "quetiapine"
+    },
+    {
+     "first_seen": "2023-04-07",
+     "last_seen": "2026-08-31",
+     "max_phase": "PHASE3",
+     "n_trials": 21,
+     "name": "orforglipron"
+    },
+    {
+     "first_seen": "2024-01-30",
+     "last_seen": "2026-10-28",
+     "max_phase": "PHASE3",
+     "n_trials": 16,
+     "name": "eloralintide"
+    },
+    {
+     "first_seen": "2023-05-31",
+     "last_seen": "2026-01-22",
+     "max_phase": "PHASE3",
+     "n_trials": 11,
+     "name": "retatrutide"
+    },
+    {
+     "first_seen": "2025-04-08",
+     "last_seen": "2026-10-19",
+     "max_phase": "PHASE3",
+     "n_trials": 3,
+     "name": "eloralintide and tirzepatide"
+    },
+    {
+     "first_seen": "2024-09-19",
+     "last_seen": "2024-09-19",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "ixekizumab"
+    },
+    {
+     "first_seen": "2025-04-22",
+     "last_seen": "2025-04-22",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "mirikizumab"
+    },
+    {
+     "first_seen": "2022-11-14",
+     "last_seen": "2023-04-21",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2023-04-07",
+     "last_seen": "2023-04-07",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "insulin glargine"
+    }
+   ],
+   "total_trials": 126
+  },
+  "Eurofarma": {
+   "by_year_phase": {
+    "2022": {
+     "PHASE3": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2022-01-27",
+     "last_seen": "2022-01-27",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "adf1 group eurofarma drug association of sibutramine ir"
+    },
+    {
+     "first_seen": "2022-01-27",
+     "last_seen": "2022-01-27",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "adf2 group eurofarma drug association of sibutramine ir"
+    },
+    {
+     "first_seen": "2022-01-27",
+     "last_seen": "2022-01-27",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "sib group sibus (sibutramine)"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Fosun Pharma": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "GSK": {
+   "by_year_phase": {
+    "2005": {
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2006": {
+     "PHASE1": 2,
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2007": {
+     "PHASE1": 3
+    },
+    "2008": {
+     "PHASE4": 1
+    },
+    "2009": {
+     "PHASE1": 5
+    },
+    "2010": {
+     "PHASE2": 1
+    },
+    "2011": {
+     "PHASE1": 1
+    },
+    "2012": {
+     "PHASE1": 2,
+     "PHASE2": 2
+    },
+    "2013": {
+     "PHASE1": 2
+    },
+    "2014": {
+     "NA": 1
+    },
+    "2016": {
+     "PHASE1": 1
+    },
+    "2021": {
+     "PHASE2": 1
+    },
+    "2024": {
+     "PHASE1": 2
+    },
+    "2025": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2008-09-15",
+     "last_seen": "2008-09-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "orlistat"
+    },
+    {
+     "first_seen": "2006-08-01",
+     "last_seen": "2012-11-12",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "metformin"
+    },
+    {
+     "first_seen": "2006-08-01",
+     "last_seen": "2006-08-01",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "avandamet"
+    },
+    {
+     "first_seen": "2005-09-20",
+     "last_seen": "2005-09-20",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "avandia"
+    },
+    {
+     "first_seen": "2006-08-01",
+     "last_seen": "2006-08-01",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "sulphonylurea"
+    },
+    {
+     "first_seen": "2009-12-21",
+     "last_seen": "2012-07-24",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "gsk1070806"
+    },
+    {
+     "first_seen": "2006-02-28",
+     "last_seen": "2007-07-02",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "gw869682"
+    },
+    {
+     "first_seen": "2024-12-04",
+     "last_seen": "2025-08-14",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "hs235"
+    },
+    {
+     "first_seen": "2021-05-10",
+     "last_seen": "2021-05-10",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "efimosfermin"
+    },
+    {
+     "first_seen": "2010-09-06",
+     "last_seen": "2010-09-06",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gsk1521498"
+    },
+    {
+     "first_seen": "2012-11-12",
+     "last_seen": "2012-11-12",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gsk2890457"
+    },
+    {
+     "first_seen": "2005-12-13",
+     "last_seen": "2005-12-13",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gw677954"
+    }
+   ],
+   "total_trials": 29
+  },
+  "Gan & Lee Pharmaceuticals": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE3": 1
+    },
+    "2025": {
+     "PHASE1": 5,
+     "PHASE3": 2
+    },
+    "2026": {
+     "PHASE1": 2,
+     "PHASE3": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-05-16",
+     "last_seen": "2026-03-30",
+     "max_phase": "PHASE3",
+     "n_trials": 6,
+     "name": "gzr18 injection"
+    },
+    {
+     "first_seen": "2024-12-11",
+     "last_seen": "2024-12-11",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "gzr18"
+    },
+    {
+     "first_seen": "2025-09-02",
+     "last_seen": "2025-09-02",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "part a gzr18"
+    },
+    {
+     "first_seen": "2025-09-02",
+     "last_seen": "2025-09-02",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "part a semaglutide(wegovy® )"
+    },
+    {
+     "first_seen": "2025-09-02",
+     "last_seen": "2025-09-02",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "part b gzr18"
+    },
+    {
+     "first_seen": "2026-08-25",
+     "last_seen": "2026-08-25",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzc8072 tablets"
+    },
+    {
+     "first_seen": "2025-05-16",
+     "last_seen": "2025-05-16",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzr102 injection"
+    },
+    {
+     "first_seen": "2026-01-21",
+     "last_seen": "2026-01-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzr18 injection a"
+    },
+    {
+     "first_seen": "2026-01-21",
+     "last_seen": "2026-01-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzr18 injection b"
+    },
+    {
+     "first_seen": "2025-08-19",
+     "last_seen": "2025-08-19",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzr18 injection,digoxin tablets, rosuvastatin calcium tablets and warfarin sodium tablets"
+    },
+    {
+     "first_seen": "2025-08-13",
+     "last_seen": "2025-08-13",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzr18 injection、[14c]gzr18 injection"
+    },
+    {
+     "first_seen": "2025-05-16",
+     "last_seen": "2025-05-16",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gzr4 injection"
+    }
+   ],
+   "total_trials": 12
+  },
+  "Gedeon Richter": {
+   "by_year_phase": {
+    "2013": {
+     "PHASE1": 1
+    },
+    "2022": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2022-04-11",
+     "last_seen": "2022-04-11",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "rgh-706"
+    },
+    {
+     "first_seen": "2013-12-05",
+     "last_seen": "2013-12-05",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "baclofen"
+    },
+    {
+     "first_seen": "2013-12-05",
+     "last_seen": "2013-12-05",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "memantine"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Gilead Sciences": {
+   "by_year_phase": {
+    "2008": {
+     "PHASE2": 1
+    },
+    "2024": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2008-06-19",
+     "last_seen": "2008-06-19",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "atorvastatin"
+    },
+    {
+     "first_seen": "2008-06-19",
+     "last_seen": "2008-06-19",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "mbx-8025"
+    },
+    {
+     "first_seen": "2024-08-20",
+     "last_seen": "2024-08-20",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "gs-4571"
+    },
+    {
+     "first_seen": "2024-08-20",
+     "last_seen": "2024-08-20",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "omeprazole"
+    }
+   ],
+   "total_trials": 2
+  },
+  "HK inno.N": {
+   "by_year_phase": {
+    "2025": {
+     "PHASE3": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-09-25",
+     "last_seen": "2025-09-25",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "in-b00009"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Hanmi Pharmaceutical": {
+   "by_year_phase": {
+    "2013": {
+     "PHASE3": 1
+    },
+    "2014": {
+     "PHASE2": 1
+    },
+    "2017": {
+     "PHASE1": 1
+    },
+    "2018": {
+     "PHASE1": 1
+    },
+    "2019": {
+     "PHASE1": 1
+    },
+    "2023": {
+     "PHASE3": 1
+    },
+    "2024": {
+     "PHASE1": 1
+    },
+    "2025": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2014-03-03",
+     "last_seen": "2023-12-18",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "hm11260c"
+    },
+    {
+     "first_seen": "2013-06-07",
+     "last_seen": "2013-06-07",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "als-l1023"
+    },
+    {
+     "first_seen": "2024-07-01",
+     "last_seen": "2025-10-03",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "hm15275"
+    },
+    {
+     "first_seen": "2019-11-19",
+     "last_seen": "2019-11-19",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "hm15136"
+    },
+    {
+     "first_seen": "2018-11-16",
+     "last_seen": "2018-11-16",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "hm15211"
+    },
+    {
+     "first_seen": "2025-10-22",
+     "last_seen": "2025-10-22",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "hm17321"
+    }
+   ],
+   "total_trials": 9
+  },
+  "Hansoh Pharma": {
+   "by_year_phase": {
+    "2023": {
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE1": 1,
+     "PHASE3": 1
+    },
+    "2026": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-02-21",
+     "last_seen": "2025-02-21",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "hs-20094 injection"
+    },
+    {
+     "first_seen": "2023-11-07",
+     "last_seen": "2023-11-07",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "hs-20094"
+    },
+    {
+     "first_seen": "2025-07-10",
+     "last_seen": "2025-07-10",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "hs-20094 ai pen;"
+    },
+    {
+     "first_seen": "2025-07-10",
+     "last_seen": "2025-07-10",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "hs-20094 mdv pen"
+    },
+    {
+     "first_seen": "2026-07-21",
+     "last_seen": "2026-07-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "hs-20136-2"
+    }
+   ],
+   "total_trials": 4
+  },
+  "Hikma Pharmaceuticals": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Hims & Hers Health": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Hisun Pharmaceutical": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Huadong Medicine": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE1": 4,
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE2": 1,
+     "PHASE3": 3
+    },
+    "2026": {
+     "PHASE1": 4,
+     "PHASE2": 1,
+     "PHASE3": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2024-07-15",
+     "last_seen": "2026-01-09",
+     "max_phase": "PHASE3",
+     "n_trials": 5,
+     "name": "hdm1002"
+    },
+    {
+     "first_seen": "2026-04-30",
+     "last_seen": "2026-09-18",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "hdm1005"
+    },
+    {
+     "first_seen": "2025-12-12",
+     "last_seen": "2025-12-12",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "hdm1005 1"
+    },
+    {
+     "first_seen": "2025-12-12",
+     "last_seen": "2025-12-12",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "hdm1005 2"
+    },
+    {
+     "first_seen": "2025-06-25",
+     "last_seen": "2025-06-25",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "hdm1702"
+    },
+    {
+     "first_seen": "2025-06-25",
+     "last_seen": "2025-06-25",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "wegovy ®"
+    },
+    {
+     "first_seen": "2026-04-13",
+     "last_seen": "2026-04-13",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "hdm1005 dose level 1"
+    },
+    {
+     "first_seen": "2026-04-13",
+     "last_seen": "2026-04-13",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "hdm1005 dose level 2"
+    },
+    {
+     "first_seen": "2026-04-13",
+     "last_seen": "2026-04-13",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "hdm1005 dose level 3"
+    },
+    {
+     "first_seen": "2026-04-13",
+     "last_seen": "2026-04-13",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    },
+    {
+     "first_seen": "2024-09-19",
+     "last_seen": "2026-03-30",
+     "max_phase": "PHASE1",
+     "n_trials": 2,
+     "name": "atorvastatin"
+    },
+    {
+     "first_seen": "2024-09-19",
+     "last_seen": "2026-03-30",
+     "max_phase": "PHASE1",
+     "n_trials": 2,
+     "name": "digoxin"
+    }
+   ],
+   "total_trials": 16
+  },
+  "Hypera Pharma": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Innogen Pharmaceutical": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Innovent Biologics": {
+   "by_year_phase": {
+    "2020": {
+     "PHASE2": 1
+    },
+    "2021": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2022": {
+     "PHASE3": 1
+    },
+    "2023": {
+     "PHASE1": 1,
+     "PHASE3": 2
+    },
+    "2024": {
+     "PHASE1": 1
+    },
+    "2025": {
+     "PHASE1": 2,
+     "PHASE2": 2,
+     "PHASE3": 3
+    },
+    "2026": {
+     "PHASE1": 3,
+     "PHASE3": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2020-06-19",
+     "last_seen": "2026-03-13",
+     "max_phase": "PHASE3",
+     "n_trials": 13,
+     "name": "ibi362"
+    },
+    {
+     "first_seen": "2023-12-28",
+     "last_seen": "2025-03-19",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2025-06-03",
+     "last_seen": "2025-06-03",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    },
+    {
+     "first_seen": "2023-04-18",
+     "last_seen": "2023-04-18",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "atorvastatin"
+    },
+    {
+     "first_seen": "2023-04-18",
+     "last_seen": "2023-04-18",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "digoxin"
+    },
+    {
+     "first_seen": "2025-09-12",
+     "last_seen": "2025-09-12",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ibi3032"
+    },
+    {
+     "first_seen": "2025-09-08",
+     "last_seen": "2025-09-08",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ibi3032 tablets"
+    },
+    {
+     "first_seen": "2026-08-28",
+     "last_seen": "2026-08-28",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ibi3042"
+    },
+    {
+     "first_seen": "2026-09-09",
+     "last_seen": "2026-09-09",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ibi3046"
+    },
+    {
+     "first_seen": "2021-02-26",
+     "last_seen": "2021-02-26",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ibi362 liquid formulation"
+    },
+    {
+     "first_seen": "2021-02-26",
+     "last_seen": "2021-02-26",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ibi362 lyophilized powder"
+    },
+    {
+     "first_seen": "2026-08-14",
+     "last_seen": "2026-08-14",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "mad: subcutaneous injection in the abdomen"
+    }
+   ],
+   "total_trials": 19
+  },
+  "Jiangsu Hengrui Pharmaceuticals": {
+   "by_year_phase": {
+    "2021": {
+     "PHASE2": 1
+    },
+    "2026": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2021-03-16",
+     "last_seen": "2021-03-16",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "shr20004"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Johnson & Johnson": {
+   "by_year_phase": {
+    "2005": {
+     "PHASE2": 4,
+     "PHASE3": 8
+    },
+    "2006": {
+     "PHASE3": 1
+    },
+    "2008": {
+     "PHASE2": 2
+    },
+    "2010": {
+     "PHASE2": 1
+    },
+    "2012": {
+     "PHASE1": 1
+    },
+    "2014": {
+     "PHASE2": 1
+    },
+    "2018": {
+     "PHASE1": 1,
+     "PHASE2": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2005-09-21",
+     "last_seen": "2006-03-28",
+     "max_phase": "PHASE3",
+     "n_trials": 13,
+     "name": "topiramate"
+    },
+    {
+     "first_seen": "2008-04-02",
+     "last_seen": "2012-12-25",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "canagliflozin (jnj-28431754)"
+    },
+    {
+     "first_seen": "2018-04-03",
+     "last_seen": "2018-07-16",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "jnj-64565111 dose level 1"
+    },
+    {
+     "first_seen": "2018-04-03",
+     "last_seen": "2018-07-16",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "jnj-64565111 dose level 2"
+    },
+    {
+     "first_seen": "2018-04-03",
+     "last_seen": "2018-07-16",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "jnj-64565111 dose level 3"
+    },
+    {
+     "first_seen": "2008-02-25",
+     "last_seen": "2010-01-01",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "r256918"
+    },
+    {
+     "first_seen": "2014-09-17",
+     "last_seen": "2014-09-17",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "canagliflozin"
+    },
+    {
+     "first_seen": "2018-04-03",
+     "last_seen": "2018-04-03",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "liraglutide"
+    },
+    {
+     "first_seen": "2014-09-17",
+     "last_seen": "2014-09-17",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "phentermine"
+    },
+    {
+     "first_seen": "2018-07-16",
+     "last_seen": "2018-07-16",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "jnj-64565111"
+    }
+   ],
+   "total_trials": 21
+  },
+  "Kailera Therapeutics": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Kelun Pharmaceutical": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "LG Chem": {
+   "by_year_phase": {
+    "2023": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2023-09-18",
+     "last_seen": "2023-09-18",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "lb54640"
+    },
+    {
+     "first_seen": "2023-09-15",
+     "last_seen": "2023-09-15",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "lb64640"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Livzon Pharmaceutical": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Lupin": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Madrigal Pharmaceuticals": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Menarini": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Merck & Co": {
+   "by_year_phase": {
+    "2004": {
+     "PHASE3": 2
+    },
+    "2005": {
+     "PHASE2": 1,
+     "PHASE3": 3
+    },
+    "2006": {
+     "PHASE3": 1
+    },
+    "2007": {
+     "PHASE2": 4,
+     "PHASE3": 2
+    },
+    "2008": {
+     "PHASE2": 1
+    },
+    "2009": {
+     "PHASE1": 3
+    },
+    "2010": {
+     "PHASE1": 4
+    },
+    "2012": {
+     "PHASE1": 1
+    },
+    "2014": {
+     "PHASE1": 1
+    },
+    "2015": {
+     "PHASE4": 1
+    },
+    "2017": {
+     "PHASE4": 1
+    },
+    "2024": {
+     "PHASE1": 1
+    },
+    "2025": {
+     "PHASE2": 1
+    },
+    "2026": {
+     "PHASE1": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2015-04-07",
+     "last_seen": "2017-11-17",
+     "max_phase": "PHASE4",
+     "n_trials": 2,
+     "name": "sugammadex"
+    },
+    {
+     "first_seen": "2015-04-07",
+     "last_seen": "2015-04-07",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "cisatracurium"
+    },
+    {
+     "first_seen": "2017-11-17",
+     "last_seen": "2017-11-17",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "neostigmine + glycopyrrolate"
+    },
+    {
+     "first_seen": "2015-04-07",
+     "last_seen": "2015-04-07",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "neostigmine/atropine"
+    },
+    {
+     "first_seen": "2015-04-07",
+     "last_seen": "2015-04-07",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "rocuronium"
+    },
+    {
+     "first_seen": "2017-11-17",
+     "last_seen": "2017-11-17",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "rocuronium or vecuronium"
+    },
+    {
+     "first_seen": "2015-04-07",
+     "last_seen": "2015-04-07",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "succinylcholine"
+    },
+    {
+     "first_seen": "2005-08-18",
+     "last_seen": "2007-02-02",
+     "max_phase": "PHASE3",
+     "n_trials": 5,
+     "name": "taranabant"
+    },
+    {
+     "first_seen": "2004-09-28",
+     "last_seen": "2007-09-21",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "mk0557"
+    },
+    {
+     "first_seen": "2007-06-05",
+     "last_seen": "2007-06-05",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "mk0493"
+    },
+    {
+     "first_seen": "2005-04-25",
+     "last_seen": "2005-04-25",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "mk0364"
+    },
+    {
+     "first_seen": "2008-03-25",
+     "last_seen": "2008-03-25",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "sch 497079"
+    }
+   ],
+   "total_trials": 29
+  },
+  "Merck KGaA": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Nestle Health Science": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Neurocrine Biosciences": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Novartis": {
+   "by_year_phase": {
+    "2004": {
+     "PHASE2": 1,
+     "PHASE4": 1
+    },
+    "2005": {
+     "PHASE3": 2,
+     "PHASE4": 2
+    },
+    "2006": {
+     "PHASE3": 1
+    },
+    "2007": {
+     "PHASE2": 1,
+     "PHASE4": 1
+    },
+    "2008": {
+     "PHASE4": 1
+    },
+    "2012": {
+     "PHASE2": 1
+    },
+    "2016": {
+     "PHASE2": 1,
+     "PHASE4": 1
+    },
+    "2017": {
+     "PHASE2": 6
+    },
+    "2018": {
+     "PHASE1": 1,
+     "PHASE4": 1
+    },
+    "2022": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2008-10-15",
+     "last_seen": "2008-10-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "aliskiren hydrochlorothiazide"
+    },
+    {
+     "first_seen": "2005-09-15",
+     "last_seen": "2005-09-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "atenolol"
+    },
+    {
+     "first_seen": "2007-02-26",
+     "last_seen": "2007-02-26",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "hctz + amlodipine"
+    },
+    {
+     "first_seen": "2005-09-15",
+     "last_seen": "2005-09-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "hydrochlorothiazide"
+    },
+    {
+     "first_seen": "2005-09-15",
+     "last_seen": "2005-09-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "octreotide"
+    },
+    {
+     "first_seen": "2008-10-15",
+     "last_seen": "2008-10-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "ramipril"
+    },
+    {
+     "first_seen": "2004-01-23",
+     "last_seen": "2004-01-23",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "sandostatin lar"
+    },
+    {
+     "first_seen": "2018-02-22",
+     "last_seen": "2018-02-22",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "secukinumab"
+    },
+    {
+     "first_seen": "2005-09-15",
+     "last_seen": "2005-09-15",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "valsartan"
+    },
+    {
+     "first_seen": "2007-02-26",
+     "last_seen": "2007-02-26",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "valsartan/hctz"
+    },
+    {
+     "first_seen": "2005-09-22",
+     "last_seen": "2007-07-10",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "aliskiren"
+    },
+    {
+     "first_seen": "2005-09-22",
+     "last_seen": "2005-09-22",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "aliskiren 150/"
+    }
+   ],
+   "total_trials": 22
+  },
+  "Novo Nordisk": {
+   "by_year_phase": {
+    "2007": {
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2008": {
+     "PHASE1": 2,
+     "PHASE3": 2,
+     "PHASE4": 1
+    },
+    "2009": {
+     "PHASE1": 1,
+     "PHASE3": 1
+    },
+    "2010": {
+     "PHASE1": 1
+    },
+    "2011": {
+     "PHASE1": 1,
+     "PHASE3": 2
+    },
+    "2012": {
+     "PHASE2": 2,
+     "PHASE3": 1
+    },
+    "2013": {
+     "PHASE1": 1
+    },
+    "2014": {
+     "PHASE1": 4
+    },
+    "2015": {
+     "PHASE1": 1,
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2016": {
+     "PHASE1": 6,
+     "PHASE3": 3
+    },
+    "2017": {
+     "PHASE1": 3
+    },
+    "2018": {
+     "PHASE1": 6,
+     "PHASE3": 6
+    },
+    "2019": {
+     "PHASE1": 7,
+     "PHASE2": 3,
+     "PHASE3": 3,
+     "PHASE4": 2
+    },
+    "2020": {
+     "PHASE1": 4,
+     "PHASE3": 1
+    },
+    "2021": {
+     "PHASE1": 1,
+     "PHASE2": 1,
+     "PHASE3": 8
+    },
+    "2022": {
+     "PHASE1": 4,
+     "PHASE2": 1,
+     "PHASE3": 7,
+     "PHASE4": 1
+    },
+    "2023": {
+     "PHASE1": 2,
+     "PHASE2": 2,
+     "PHASE3": 6
+    },
+    "2024": {
+     "PHASE1": 14,
+     "PHASE2": 2,
+     "PHASE3": 1,
+     "PHASE4": 1
+    },
+    "2025": {
+     "NA": 1,
+     "PHASE1": 8,
+     "PHASE2": 1,
+     "PHASE3": 5
+    },
+    "2026": {
+     "PHASE1": 26,
+     "PHASE2": 3,
+     "PHASE3": 20
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2014-03-06",
+     "last_seen": "2026-11-17",
+     "max_phase": "PHASE4",
+     "n_trials": 64,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2007-01-15",
+     "last_seen": "2025-11-10",
+     "max_phase": "PHASE4",
+     "n_trials": 24,
+     "name": "liraglutide"
+    },
+    {
+     "first_seen": "2007-07-20",
+     "last_seen": "2008-11-21",
+     "max_phase": "PHASE4",
+     "n_trials": 2,
+     "name": "insulin detemir"
+    },
+    {
+     "first_seen": "2007-07-20",
+     "last_seen": "2008-11-21",
+     "max_phase": "PHASE4",
+     "n_trials": 2,
+     "name": "insulin nph"
+    },
+    {
+     "first_seen": "2007-01-15",
+     "last_seen": "2022-10-13",
+     "max_phase": "PHASE4",
+     "n_trials": 2,
+     "name": "orlistat"
+    },
+    {
+     "first_seen": "2019-12-06",
+     "last_seen": "2019-12-06",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "dulaglutide"
+    },
+    {
+     "first_seen": "2019-01-10",
+     "last_seen": "2019-01-10",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "medication for chronic weight management (rx)"
+    },
+    {
+     "first_seen": "2022-10-13",
+     "last_seen": "2022-10-13",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "naltrexone/bupropion"
+    },
+    {
+     "first_seen": "2022-10-13",
+     "last_seen": "2022-10-13",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "phentermine/topiramate"
+    },
+    {
+     "first_seen": "2021-06-25",
+     "last_seen": "2026-11-05",
+     "max_phase": "PHASE3",
+     "n_trials": 22,
+     "name": "cagrilintide"
+    },
+    {
+     "first_seen": "2023-09-22",
+     "last_seen": "2026-12-02",
+     "max_phase": "PHASE3",
+     "n_trials": 18,
+     "name": "nnc0487-0111"
+    },
+    {
+     "first_seen": "2026-06-25",
+     "last_seen": "2026-11-18",
+     "max_phase": "PHASE3",
+     "n_trials": 7,
+     "name": "zenagamtide"
+    }
+   ],
+   "total_trials": 183
+  },
+  "Organon": {
+   "by_year_phase": {
+    "2006": {
+     "PHASE3": 1
+    }
+   },
+   "interventions": [],
+   "total_trials": 1
+  },
+  "Otsuka": {
+   "by_year_phase": {
+    "2004": {
+     "PHASE3": 1
+    },
+    "2021": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2004-11-08",
+     "last_seen": "2004-11-08",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "aripiprazole"
+    },
+    {
+     "first_seen": "2021-04-09",
+     "last_seen": "2021-04-09",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "no-13065"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Pfizer": {
+   "by_year_phase": {
+    "2005": {
+     "PHASE3": 1
+    },
+    "2006": {
+     "NA": 1,
+     "PHASE1": 2,
+     "PHASE2": 1,
+     "PHASE3": 3
+    },
+    "2007": {
+     "NA": 1,
+     "PHASE1": 2,
+     "PHASE2": 2,
+     "PHASE3": 1
+    },
+    "2008": {
+     "PHASE1": 5
+    },
+    "2009": {
+     "PHASE1": 1
+    },
+    "2010": {
+     "PHASE1": 1
+    },
+    "2011": {
+     "NA": 1,
+     "PHASE1": 2
+    },
+    "2012": {
+     "PHASE1": 4
+    },
+    "2013": {
+     "PHASE1": 2
+    },
+    "2014": {
+     "PHASE1": 1
+    },
+    "2016": {
+     "PHASE1": 1
+    },
+    "2017": {
+     "PHASE1": 2
+    },
+    "2020": {
+     "PHASE1": 2,
+     "PHASE2": 1
+    },
+    "2021": {
+     "PHASE1": 2,
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2022": {
+     "PHASE2": 1
+    },
+    "2023": {
+     "PHASE1": 4
+    },
+    "2024": {
+     "PHASE1": 3,
+     "PHASE2": 2
+    },
+    "2025": {
+     "PHASE1": 2,
+     "PHASE2": 4,
+     "PHASE3": 1
+    },
+    "2026": {
+     "PHASE1": 7,
+     "PHASE2": 1,
+     "PHASE3": 12
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-08-28",
+     "last_seen": "2026-11-12",
+     "max_phase": "PHASE3",
+     "n_trials": 11,
+     "name": "berobenatide"
+    },
+    {
+     "first_seen": "2005-08-24",
+     "last_seen": "2008-03-27",
+     "max_phase": "PHASE3",
+     "n_trials": 8,
+     "name": "cp-945,598"
+    },
+    {
+     "first_seen": "2026-02-10",
+     "last_seen": "2026-09-29",
+     "max_phase": "PHASE3",
+     "n_trials": 6,
+     "name": "pf-08653944"
+    },
+    {
+     "first_seen": "2024-12-02",
+     "last_seen": "2025-12-31",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "met097"
+    },
+    {
+     "first_seen": "2006-09-13",
+     "last_seen": "2006-11-07",
+     "max_phase": "PHASE3",
+     "n_trials": 3,
+     "name": "cp-945,598 treatment b"
+    },
+    {
+     "first_seen": "2006-09-13",
+     "last_seen": "2006-11-07",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "cp-945,598 treatment a"
+    },
+    {
+     "first_seen": "2023-01-05",
+     "last_seen": "2026-09-29",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2005-08-24",
+     "last_seen": "2005-08-24",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "sibutramine"
+    },
+    {
+     "first_seen": "2021-01-06",
+     "last_seen": "2021-01-06",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "somatropin - adult cohort"
+    },
+    {
+     "first_seen": "2021-01-06",
+     "last_seen": "2021-01-06",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "somatropin - gh naïve pediatric cohort"
+    },
+    {
+     "first_seen": "2021-01-06",
+     "last_seen": "2021-01-06",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "somatropin - gh treated cohort"
+    },
+    {
+     "first_seen": "2026-09-29",
+     "last_seen": "2026-09-29",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    }
+   ],
+   "total_trials": 78
+  },
+  "Qilu Pharmaceutical": {
+   "by_year_phase": {
+    "2026": {
+     "PHASE1": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-11-16",
+     "last_seen": "2026-11-16",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "qls2406-1 injection"
+    },
+    {
+     "first_seen": "2026-11-20",
+     "last_seen": "2026-11-20",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "qls7402 injection"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Regeneron": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2025": {
+     "PHASE1": 1,
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2026": {
+     "PHASE1": 2,
+     "PHASE2": 4,
+     "PHASE3": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-02-24",
+     "last_seen": "2026-10-26",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "olatorepatide"
+    },
+    {
+     "first_seen": "2025-02-20",
+     "last_seen": "2026-10-02",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "aln-cideb"
+    },
+    {
+     "first_seen": "2024-08-12",
+     "last_seen": "2025-10-24",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "mibavademab"
+    },
+    {
+     "first_seen": "2024-03-07",
+     "last_seen": "2025-05-14",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "garetosmab"
+    },
+    {
+     "first_seen": "2026-03-17",
+     "last_seen": "2026-03-17",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "alirocumab"
+    },
+    {
+     "first_seen": "2024-03-07",
+     "last_seen": "2024-03-07",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "semaglutide"
+    },
+    {
+     "first_seen": "2024-03-07",
+     "last_seen": "2024-03-07",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "trevogrumab-part a"
+    },
+    {
+     "first_seen": "2024-03-07",
+     "last_seen": "2024-03-07",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "trevogrumab-part b and part c"
+    },
+    {
+     "first_seen": "2026-11-19",
+     "last_seen": "2026-11-19",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "regn20566"
+    },
+    {
+     "first_seen": "2026-05-18",
+     "last_seen": "2026-05-18",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "regn20934"
+    }
+   ],
+   "total_trials": 13
+  },
+  "Rhythm Pharmaceuticals": {
+   "by_year_phase": {
+    "2012": {
+     "PHASE2": 1
+    },
+    "2013": {
+     "PHASE1": 1
+    },
+    "2014": {
+     "PHASE2": 2
+    },
+    "2015": {
+     "PHASE1": 1
+    },
+    "2016": {
+     "PHASE3": 1
+    },
+    "2017": {
+     "PHASE2": 2,
+     "PHASE3": 1
+    },
+    "2018": {
+     "PHASE3": 2
+    },
+    "2021": {
+     "PHASE2": 2,
+     "PHASE3": 2
+    },
+    "2022": {
+     "PHASE3": 1
+    },
+    "2023": {
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2024": {
+     "PHASE2": 1,
+     "PHASE3": 1
+    },
+    "2025": {
+     "PHASE2": 2,
+     "PHASE3": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2012-12-13",
+     "last_seen": "2025-01-13",
+     "max_phase": "PHASE3",
+     "n_trials": 18,
+     "name": "setmelanotide"
+    },
+    {
+     "first_seen": "2023-09-21",
+     "last_seen": "2025-09-05",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "bivamelagon"
+    },
+    {
+     "first_seen": "2024-02-02",
+     "last_seen": "2024-02-02",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "part c: rm-718"
+    },
+    {
+     "first_seen": "2024-02-02",
+     "last_seen": "2024-02-02",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "part d: rm-718"
+    },
+    {
+     "first_seen": "2013-06-04",
+     "last_seen": "2015-05-01",
+     "max_phase": "PHASE1",
+     "n_trials": 2,
+     "name": "rm-493"
+    }
+   ],
+   "total_trials": 23
+  },
+  "Roche": {
+   "by_year_phase": {
+    "2009": {
+     "PHASE3": 2
+    },
+    "2015": {
+     "PHASE1": 1
+    },
+    "2016": {
+     "PHASE4": 1
+    },
+    "2021": {
+     "PHASE1": 2,
+     "PHASE2": 1
+    },
+    "2023": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2024": {
+     "PHASE2": 2
+    },
+    "2025": {
+     "PHASE1": 2,
+     "PHASE2": 2
+    },
+    "2026": {
+     "PHASE1": 1,
+     "PHASE2": 1,
+     "PHASE3": 7
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2016-03-11",
+     "last_seen": "2016-03-11",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "orlistat"
+    },
+    {
+     "first_seen": "2024-07-29",
+     "last_seen": "2026-11-05",
+     "max_phase": "PHASE3",
+     "n_trials": 7,
+     "name": "enicepatide"
+    },
+    {
+     "first_seen": "2026-05-15",
+     "last_seen": "2026-09-28",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "petrelintide"
+    },
+    {
+     "first_seen": "2009-07-16",
+     "last_seen": "2009-07-16",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "orlistat [xenical]"
+    },
+    {
+     "first_seen": "2009-01-16",
+     "last_seen": "2009-01-16",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "taspoglutide"
+    },
+    {
+     "first_seen": "2021-11-08",
+     "last_seen": "2023-10-02",
+     "max_phase": "PHASE2",
+     "n_trials": 3,
+     "name": "ct-868"
+    },
+    {
+     "first_seen": "2025-05-11",
+     "last_seen": "2025-08-22",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "ro7204239"
+    },
+    {
+     "first_seen": "2025-07-24",
+     "last_seen": "2025-07-24",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tifeglipron"
+    },
+    {
+     "first_seen": "2025-05-11",
+     "last_seen": "2025-05-11",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tirzepatide"
+    },
+    {
+     "first_seen": "2025-05-21",
+     "last_seen": "2026-03-30",
+     "max_phase": "PHASE1",
+     "n_trials": 2,
+     "name": "ro7795081"
+    },
+    {
+     "first_seen": "2015-11-02",
+     "last_seen": "2015-11-02",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "bfkb8488a"
+    },
+    {
+     "first_seen": "2021-04-09",
+     "last_seen": "2021-04-09",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "ct-388"
+    }
+   ],
+   "total_trials": 24
+  },
+  "Royalty Pharma": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "STADA": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Salubris Pharmaceuticals": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Sandoz": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Sanofi": {
+   "by_year_phase": {
+    "2002": {
+     "PHASE3": 3
+    },
+    "2005": {
+     "PHASE2": 1,
+     "PHASE3": 4
+    },
+    "2006": {
+     "PHASE1": 2,
+     "PHASE2": 1,
+     "PHASE3": 6
+    },
+    "2007": {
+     "PHASE2": 1,
+     "PHASE3": 8
+    },
+    "2008": {
+     "PHASE3": 1
+    },
+    "2009": {
+     "PHASE3": 1
+    },
+    "2010": {
+     "PHASE1": 1
+    },
+    "2014": {
+     "PHASE2": 1
+    },
+    "2015": {
+     "PHASE1": 1
+    },
+    "2016": {
+     "PHASE4": 1
+    },
+    "2017": {
+     "PHASE1": 2
+    },
+    "2018": {
+     "PHASE1": 1
+    },
+    "2020": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2007-03-20",
+     "last_seen": "2016-07-19",
+     "max_phase": "PHASE4",
+     "n_trials": 5,
+     "name": "metformin"
+    },
+    {
+     "first_seen": "2016-07-19",
+     "last_seen": "2016-07-19",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "acarbose"
+    },
+    {
+     "first_seen": "2016-07-19",
+     "last_seen": "2016-07-19",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "insulin glargine"
+    },
+    {
+     "first_seen": "2002-01-24",
+     "last_seen": "2008-05-15",
+     "max_phase": "PHASE3",
+     "n_trials": 12,
+     "name": "rimonabant (sr141716)"
+    },
+    {
+     "first_seen": "2005-09-28",
+     "last_seen": "2007-10-18",
+     "max_phase": "PHASE3",
+     "n_trials": 11,
+     "name": "rimonabant"
+    },
+    {
+     "first_seen": "2007-05-25",
+     "last_seen": "2007-05-25",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "anti-diabetic monotherapy"
+    },
+    {
+     "first_seen": "2007-03-20",
+     "last_seen": "2007-03-20",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "glimepiride"
+    },
+    {
+     "first_seen": "2009-09-15",
+     "last_seen": "2009-09-15",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "lixisenatide (ave0010)"
+    },
+    {
+     "first_seen": "2009-09-15",
+     "last_seen": "2009-09-15",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "sitagliptin"
+    },
+    {
+     "first_seen": "2006-06-28",
+     "last_seen": "2006-06-28",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "ave1625 b"
+    },
+    {
+     "first_seen": "2014-10-24",
+     "last_seen": "2014-10-24",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "lixisenatide ave0010"
+    },
+    {
+     "first_seen": "2005-10-14",
+     "last_seen": "2005-10-14",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "sr147778"
+    }
+   ],
+   "total_trials": 36
+  },
+  "Sciwind Biosciences": {
+   "by_year_phase": {
+    "2020": {
+     "PHASE1": 1
+    },
+    "2021": {
+     "PHASE2": 1
+    },
+    "2022": {
+     "PHASE1": 1
+    },
+    "2023": {
+     "PHASE3": 1
+    },
+    "2025": {
+     "PHASE1": 1,
+     "PHASE2": 2
+    },
+    "2026": {
+     "PHASE1": 1,
+     "PHASE2": 1,
+     "PHASE3": 4
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-07-18",
+     "last_seen": "2026-02-25",
+     "max_phase": "PHASE3",
+     "n_trials": 4,
+     "name": "xw003 injection"
+    },
+    {
+     "first_seen": "2026-07-29",
+     "last_seen": "2026-09-23",
+     "max_phase": "PHASE3",
+     "n_trials": 2,
+     "name": "ecnoglutide injection"
+    },
+    {
+     "first_seen": "2023-04-14",
+     "last_seen": "2023-04-14",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "ecnoglutide high dosage"
+    },
+    {
+     "first_seen": "2023-04-14",
+     "last_seen": "2023-04-14",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "ecnoglutide low dosage"
+    },
+    {
+     "first_seen": "2023-04-14",
+     "last_seen": "2023-04-14",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "ecnoglutide medium dosage"
+    },
+    {
+     "first_seen": "2026-11-10",
+     "last_seen": "2026-11-10",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "ecnoglutide tablet"
+    },
+    {
+     "first_seen": "2025-11-21",
+     "last_seen": "2025-11-21",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "ecnoglutide tablets"
+    },
+    {
+     "first_seen": "2021-11-08",
+     "last_seen": "2021-11-08",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "saxenda"
+    },
+    {
+     "first_seen": "2025-07-18",
+     "last_seen": "2025-07-18",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "semaglutide injection"
+    },
+    {
+     "first_seen": "2021-11-08",
+     "last_seen": "2021-11-08",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "xw003"
+    },
+    {
+     "first_seen": "2020-05-15",
+     "last_seen": "2020-05-15",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "cohort a"
+    },
+    {
+     "first_seen": "2020-05-15",
+     "last_seen": "2020-05-15",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "cohort b"
+    }
+   ],
+   "total_trials": 13
+  },
+  "Servier": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Shionogi": {
+   "by_year_phase": {
+    "2008": {
+     "PHASE2": 3
+    },
+    "2009": {
+     "PHASE2": 1
+    },
+    "2010": {
+     "PHASE2": 1
+    },
+    "2022": {
+     "PHASE1": 1
+    },
+    "2023": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2008-09-08",
+     "last_seen": "2008-09-08",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "s-2367"
+    },
+    {
+     "first_seen": "2022-02-21",
+     "last_seen": "2023-06-29",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "s-309309"
+    },
+    {
+     "first_seen": "2009-06-29",
+     "last_seen": "2009-06-29",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "jtt-130"
+    },
+    {
+     "first_seen": "2010-05-20",
+     "last_seen": "2010-05-20",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "orlistat"
+    },
+    {
+     "first_seen": "2008-11-11",
+     "last_seen": "2008-11-11",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "s-2367 (velneperit)"
+    },
+    {
+     "first_seen": "2010-05-20",
+     "last_seen": "2010-05-20",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "velneperit"
+    },
+    {
+     "first_seen": "2023-10-30",
+     "last_seen": "2023-10-30",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "itraconazole"
+    },
+    {
+     "first_seen": "2022-02-21",
+     "last_seen": "2022-02-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "midazolam"
+    },
+    {
+     "first_seen": "2023-10-30",
+     "last_seen": "2023-10-30",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "s309309"
+    }
+   ],
+   "total_trials": 8
+  },
+  "Sino Biopharmaceutical": {
+   "by_year_phase": {
+    "2024": {
+     "PHASE3": 1
+    },
+    "2026": {
+     "PHASE1": 2
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2024-12-18",
+     "last_seen": "2024-12-18",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "tqf3510 (semaglutide injection)"
+    },
+    {
+     "first_seen": "2024-12-18",
+     "last_seen": "2024-12-18",
+     "max_phase": "PHASE3",
+     "n_trials": 1,
+     "name": "wegovy®"
+    },
+    {
+     "first_seen": "2026-08-05",
+     "last_seen": "2026-09-01",
+     "max_phase": "PHASE1",
+     "n_trials": 2,
+     "name": "tqf3250 capsules"
+    }
+   ],
+   "total_trials": 3
+  },
+  "Sumitomo Pharma": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Sun Pharma": {
+   "by_year_phase": {
+    "2025": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gl0034 dose level 1"
+    },
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gl0034 dose level 2"
+    },
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gl0034 dose level 3"
+    },
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gl0034 dose level 4"
+    },
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gl0034 dose level 5"
+    },
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2025-12-15",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "gl0034 dose level 6"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Takeda": {
+   "by_year_phase": {
+    "2008": {
+     "PHASE4": 1
+    },
+    "2015": {
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2008-10-20",
+     "last_seen": "2008-10-20",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "candesartan and hydrochlorothiazide"
+    },
+    {
+     "first_seen": "2008-10-20",
+     "last_seen": "2008-10-20",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "hydrochlorothiazide (hct)"
+    },
+    {
+     "first_seen": "2015-02-24",
+     "last_seen": "2015-02-24",
+     "max_phase": "PHASE2",
+     "n_trials": 1,
+     "name": "tak-448"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Teva": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "The United Laboratories": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Tonghua Dongbao": {
+   "by_year_phase": {
+    "2025": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-04-30",
+     "last_seen": "2025-06-25",
+     "max_phase": "PHASE2",
+     "n_trials": 2,
+     "name": "thdbh120 injection"
+    }
+   ],
+   "total_trials": 2
+  },
+  "Torrent Pharmaceuticals": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Verdiva Bio": {
+   "by_year_phase": {
+    "2025": {
+     "PHASE2": 1
+    },
+    "2026": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2025-12-15",
+     "last_seen": "2026-06-04",
+     "max_phase": "PHASE2",
+     "n_trials": 3,
+     "name": "vrb-101"
+    },
+    {
+     "first_seen": "2026-06-04",
+     "last_seen": "2026-06-04",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "vrb-103"
+    }
+   ],
+   "total_trials": 3
+  },
+  "Vertex Pharmaceuticals": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Viatris": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Yuhan": {
+   "by_year_phase": {
+    "2026": {
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2026-11-27",
+     "last_seen": "2026-11-27",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "yh25724"
+    }
+   ],
+   "total_trials": 1
+  },
+  "Zai Lab": {
+   "by_year_phase": {},
+   "interventions": [],
+   "total_trials": 0
+  },
+  "Zealand Pharma": {
+   "by_year_phase": {
+    "2021": {
+     "PHASE1": 1
+    },
+    "2022": {
+     "PHASE1": 1
+    },
+    "2023": {
+     "PHASE1": 1
+    },
+    "2024": {
+     "PHASE2": 1
+    },
+    "2025": {
+     "PHASE1": 1,
+     "PHASE2": 1
+    },
+    "2026": {
+     "EARLY_PHASE1": 1,
+     "PHASE1": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2024-10-29",
+     "last_seen": "2026-01-13",
+     "max_phase": "PHASE2",
+     "n_trials": 3,
+     "name": "petrelintide"
+    },
+    {
+     "first_seen": "2021-10-27",
+     "last_seen": "2022-11-14",
+     "max_phase": "PHASE1",
+     "n_trials": 2,
+     "name": "zp8396"
+    },
+    {
+     "first_seen": "2025-01-06",
+     "last_seen": "2025-01-06",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "dapiglutide"
+    },
+    {
+     "first_seen": "2023-08-21",
+     "last_seen": "2023-08-21",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "zp7570"
+    },
+    {
+     "first_seen": "2026-07-23",
+     "last_seen": "2026-07-23",
+     "max_phase": "EARLY_PHASEHASE1",
+     "n_trials": 1,
+     "name": "zp6590, solution for injection"
+    }
+   ],
+   "total_trials": 8
+  },
+  "Zydus Lifesciences": {
+   "by_year_phase": {
+    "2012": {
+     "PHASE1": 1
+    },
+    "2023": {
+     "PHASE4": 1
+    }
+   },
+   "interventions": [
+    {
+     "first_seen": "2023-05-24",
+     "last_seen": "2023-05-24",
+     "max_phase": "PHASE4",
+     "n_trials": 1,
+     "name": "saroglitazar"
+    },
+    {
+     "first_seen": "2012-03-02",
+     "last_seen": "2012-03-02",
+     "max_phase": "PHASE1",
+     "n_trials": 1,
+     "name": "zyt1"
+    }
+   ],
+   "total_trials": 2
+  }
+ },
+ "meta": {
+  "condition_query": "obesity OR overweight",
+  "grand_total_trials": 873,
+  "limitations": "Lead-sponsor only: trials sponsored by partners, academic centres or subsidiaries whose names do not contain the listed aliases are missed (e.g. partnered Chinese-licensed assets, Metsera/Terns-type acquired companies counted only where the sponsor string matches). Condition filter is obesity OR overweight only (excludes diabetes-only studies). Includes 2026 up to 2026-12-04. Some intervention names are truncated at '/' or '(' where a dose string followed in the source.",
+  "matching_notes": "Matched sponsor strings include subsidiaries 'Terns, Inc., a subsidiary of Merck & Co., Inc.' (Merck & Co), '35Pharma Inc., a GSK company' (GSK), 'Carmot Therapeutics, Inc.' (Roche), 'Organon and Co' (Organon), 'Abbott Nutrition' (Abbott), 'Innovent Biologics Technology Limited (Shanghai R&D Center)' (Innovent), 'Sciwind Biosciences APAC CO Pty. Ltd.' (Sciwind), 'Guangdong Hengrui Pharmaceutical Co., Ltd' (Hengrui), 'NeuroBo Pharmaceuticals Inc.' (Dong-A ST, via alias).",
+  "method": "In-browser fetch loop, one query per sponsor alias, 160 ms spacing. A study is kept only if its lead sponsor name contains one of the company's ctgov_sponsor_names as a whole word/phrase (case-insensitive, word-boundary regex), so Merck KGaA hits are not credited to Merck & Co (whose trials are sponsored by Merck Sharp & Dohme LLC) and vice versa. Deduplicated by NCT id across aliases. Year = year of StudyFirstPostDate. Phase = highest token among the study's phases (PHASE1|PHASE2 -> PHASE2, PHASE2|PHASE3 -> PHASE3; NA kept as NA). Interventions: types DRUG/BIOLOGICAL/COMBINATION_PRODUCT/GENETIC, lower-cased and whitespace-collapsed, trailing dose strings trimmed, names containing placebo/saline/diet/comparator/sham/vehicle/usual care/standard of care/lifestyle/exercise/no treatment/control dropped, each name counted once per study; top 12 per company ordered by highest phase (PHASE4 > PHASE3 > ...), then n_trials. Because ordering is by highest phase, approved older drugs (PHASE4) can outrank current pipeline assets; use max_phase/first_seen/last_seen to judge currency. Names are not merged across code-name/INN synonyms.",
+  "n_companies_with_trials": 52,
+  "query": {
+   "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+   "fields": "NCTId,LeadSponsorName,Phase,OverallStatus,StudyFirstPostDate,InterventionName,InterventionType",
+   "filter.advanced": "AREA[StudyType]INTERVENTIONAL",
+   "pageSize": 1000,
+   "pagination": "nextPageToken followed to exhaustion",
+   "query.cond": "obesity OR overweight",
+   "query.lead": "<each name in universe ctgov_sponsor_names>"
+  },
+  "retrieved": "2026-12-04",
+  "source": "ClinicalTrials.gov API v2"
+ }
+}

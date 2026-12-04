@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "asset_class": "synthetic",
+  "retrieved": "2026-12-01"
+ },
+ "benchmark": {
+  "name": "tirzepatide (fixture)",
+  "facts": [
+   {
+    "claim": "Synthetic benchmark fact",
+    "url": "https://example.com/src/2000",
+    "title": "Synthetic source 2000",
+    "source_type": "company_press_release",
+    "date": "2026-09-15",
+    "strength": "strong"
+   }
+  ]
+ },
+ "demand_signals": [
+  {
+   "segment": "patients",
+   "finding": "Synthetic patient finding",
+   "evidence": [
+    {
+     "claim": "Fake claim about ExampleCo",
+     "url": "https://example.com/src/2001",
+     "title": "Synthetic source 2001",
+     "source_type": "company_press_release",
+     "date": "2026-09-15",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "segment": "deal_market",
+   "finding": "Synthetic deal market finding",
+   "evidence": []
+  }
+ ],
+ "differentiation": [
+  {
+   "tag": "efficacy",
+   "unmet_need": "Synthetic need",
+   "bar_to_beat": "Synthetic bar",
+   "competing_assets": [
+    "FAKE-X"
+   ],
+   "evidence": [
+    {
+     "claim": "Fake claim about ExampleCo",
+     "url": "https://example.com/src/2010",
+     "title": "Synthetic source 2010",
+     "source_type": "company_press_release",
+     "date": "2026-09-15",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "gi_tolerability",
+   "unmet_need": "Synthetic need",
+   "bar_to_beat": "Synthetic bar",
+   "competing_assets": [
+    "FAKE-X"
+   ],
+   "evidence": [
+    {
+     "claim": "Fake claim about ExampleCo",
+     "url": "https://example.com/src/2010",
+     "title": "Synthetic source 2010",
+     "source_type": "company_press_release",
+     "date": "2026-09-15",
+     "strength": "strong"
+    }
+   ]
+  },
+  {
+   "tag": "muscle_preservation",
+   "unmet_need": "Synthetic need",
+   "bar_to_beat": "Synthetic bar",
+   "competing_assets": [
+    "FAKE-X"
+   ],
+   "evidence": [
+    {
+     "claim": "Fake claim about ExampleCo",
+     "url": "https://example.com/src/2010",
+     "title": "Synthetic source 2010",
+     "source_type": "company_press_release",
+     "date": "2026-09-15",
+     "strength": "strong"
+    }
+   ]
+  }
+ ],
+ "topic_trends": {
+  "source": "PubMed",
+  "series": {
+   "synthetic topic A": {
+    "2023": 10,
+    "2024": 20
+   },
+   "synthetic topic B": {
+    "2023": 5
+   }
+  }
+ },
+ "competitive_landscape": [
+  {
+   "asset": "FAKE-X",
+   "company": "FakeBio One",
+   "mechanism": "synthetic",
+   "phase": "Phase 2",
+   "url": "https://example.com/comp/1"
+  }
+ ],
+ "limits": [
+  "Synthetic limit: nothing here is real."
+ ]
+}

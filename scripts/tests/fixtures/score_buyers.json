@@ -1,0 +1,440 @@
+[
+  {
+    "company": "ExampleCo Delta",
+    "negative_factors": [],
+    "obesity_position": "absent",
+    "ratings": {
+      "commercial_reach": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      },
+      "deal_history": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      },
+      "financial_capacity": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      },
+      "intent_signal": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "pipeline_gap": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      },
+      "strategy_fit": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim d1",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/d1"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "tech_complementarity": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      }
+    },
+    "tier": "B",
+    "type": "regional_pharma"
+  },
+  {
+    "company": "ExampleCo Gamma",
+    "need_tags": [
+      {
+        "evidence": [
+          {
+            "claim": "Synthetic claim gt1",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/gt1"
+          }
+        ],
+        "tag": "oral_or_convenient_dosing"
+      },
+      {
+        "evidence": [
+          {
+            "claim": "Synthetic claim gt2",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/gt2"
+          }
+        ],
+        "tag": "muscle_preservation"
+      },
+      {
+        "evidence": [
+          {
+            "claim": "Synthetic claim gt3",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/gt3"
+          }
+        ],
+        "tag": "low_cogs"
+      },
+      {
+        "evidence": [],
+        "tag": "adherence"
+      }
+    ],
+    "negative_factors": [],
+    "obesity_position": "absent_with_intent",
+    "ratings": {
+      "commercial_reach": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim g6",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g6"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "deal_history": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim g3",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g3"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "financial_capacity": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim g5",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g5"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "intent_signal": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim g4",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "weak",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g4"
+          },
+          {
+            "claim": "Synthetic claim g4b",
+            "date": "2026-09-01",
+            "source_type": "trade_media",
+            "strength": "weak",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g4b"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 4
+      },
+      "pipeline_gap": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim g2",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g2"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "strategy_fit": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim g1",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/g1"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "tech_complementarity": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      }
+    },
+    "tier": "A",
+    "type": "biotech"
+  },
+  {
+    "company": "ExampleCo Beta",
+    "negative_factors": [
+      {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bn1",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bn1"
+          }
+        ],
+        "factor": "synthetic blocker 1",
+        "severity": 3
+      },
+      {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bn2",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bn2"
+          }
+        ],
+        "factor": "synthetic blocker 2",
+        "severity": 3
+      }
+    ],
+    "obesity_position": "entrant",
+    "ratings": {
+      "commercial_reach": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bcommercial_reach",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bcommercial_reach"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "deal_history": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bdeal_history",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bdeal_history"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "financial_capacity": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bfinancial_capacity",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bfinancial_capacity"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "intent_signal": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bintent_signal",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bintent_signal"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "pipeline_gap": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bpipeline_gap",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bpipeline_gap"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "strategy_fit": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim bstrategy_fit",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/bstrategy_fit"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "tech_complementarity": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      }
+    },
+    "tier": "A",
+    "type": "mid_pharma"
+  },
+  {
+    "company": "ExampleCo Alpha",
+    "need_tags": [],
+    "negative_factors": [],
+    "obesity_position": "challenger",
+    "ratings": {
+      "commercial_reach": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim a6",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a6"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "deal_history": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim a3",
+            "date": "2025-06-01",
+            "source_type": "tier1_media",
+            "strength": "medium",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a3"
+          },
+          {
+            "claim": "Synthetic claim a3b",
+            "date": "2026-10-01",
+            "source_type": "other",
+            "strength": "weak",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a3b"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 3
+      },
+      "financial_capacity": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim a5",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a5"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "intent_signal": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim a4",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a4"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 4
+      },
+      "pipeline_gap": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim a2",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a2"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 5
+      },
+      "strategy_fit": {
+        "evidence": [
+          {
+            "claim": "Synthetic claim a1",
+            "date": "2026-10-01",
+            "source_type": "company_press_release",
+            "strength": "strong",
+            "title": "Synthetic",
+            "url": "https://example.org/synthetic/a1"
+          }
+        ],
+        "rationale": "synthetic",
+        "score": 4
+      },
+      "tech_complementarity": {
+        "evidence": [],
+        "rationale": "synthetic",
+        "score": null
+      }
+    },
+    "tier": "A",
+    "type": "big_pharma"
+  }
+]

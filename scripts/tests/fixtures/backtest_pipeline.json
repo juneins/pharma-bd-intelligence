@@ -1,0 +1,7 @@
+{"meta": {"source": "synthetic test fixture", "retrieved": "2026-01-01"},
+ "companies": {
+   "ExampleCo A": {"total_trials": 3, "by_year_phase": {"2017": {"PHASE3": 2, "PHASE1": 1}},
+                   "interventions": [{"name": "fakeglutide", "max_phase": "PHASE3", "first_seen": "2017-02-01", "last_seen": "2017-09-01", "n_trials": 3}]},
+   "ExampleCo B Ltd": {"total_trials": 3, "by_year_phase": {"2018": {"PHASE2": 3}}, "interventions": []},
+   "ExampleCo C": {"total_trials": 5, "by_year_phase": {"2020": {"PHASE1": 5}}, "interventions": []}
+ }}

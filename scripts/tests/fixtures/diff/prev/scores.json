@@ -1,0 +1,95 @@
+{
+  "buyers": [
+    {
+      "company": "ExampleCo A",
+      "confidence_label": "High",
+      "dimensions": {
+        "intent_signal": {
+          "score": 3
+        },
+        "strategy_fit": {
+          "score": 3
+        }
+      },
+      "evidence_confidence": 75,
+      "opportunity_score": 80,
+      "rank": 1
+    },
+    {
+      "company": "ExampleCo B",
+      "confidence_label": "Medium",
+      "dimensions": {
+        "intent_signal": {
+          "score": 3
+        },
+        "strategy_fit": {
+          "score": 3
+        }
+      },
+      "evidence_confidence": 60,
+      "opportunity_score": 70,
+      "rank": 2
+    },
+    {
+      "company": "ExampleCo C",
+      "confidence_label": "Medium",
+      "dimensions": {
+        "intent_signal": {
+          "score": 3
+        },
+        "strategy_fit": {
+          "score": 3
+        }
+      },
+      "evidence_confidence": 60,
+      "opportunity_score": 65,
+      "rank": 3
+    },
+    {
+      "company": "ExampleCo D",
+      "confidence_label": "Medium",
+      "dimensions": {
+        "intent_signal": {
+          "score": 3
+        },
+        "strategy_fit": {
+          "score": 3
+        }
+      },
+      "evidence_confidence": 60,
+      "opportunity_score": 60,
+      "rank": 4
+    },
+    {
+      "company": "ExampleCo E",
+      "confidence_label": "Medium",
+      "dimensions": {
+        "intent_signal": {
+          "score": 3
+        },
+        "strategy_fit": {
+          "score": 2
+        }
+      },
+      "evidence_confidence": 50,
+      "opportunity_score": 50,
+      "rank": 5
+    },
+    {
+      "company": "ExampleCo F",
+      "confidence_label": "Low",
+      "dimensions": {
+        "intent_signal": {
+          "score": 3
+        },
+        "strategy_fit": {
+          "score": 3
+        }
+      },
+      "evidence_confidence": 20,
+      "opportunity_score": 40,
+      "rank": 6
+    }
+  ],
+  "meta": {}
+}

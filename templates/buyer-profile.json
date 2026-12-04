@@ -1,0 +1,210 @@
+{
+  "_note": "Format example only, not intelligence. ExampleCo Therapeutics is fictional and every example.com URL is a placeholder. Real parts/buyers_*.json and buyers.json files are JSON arrays of objects like this one (without '_note'), with URLs returned by tools in the run. See references/schemas.md section 3.",
+  "company": "ExampleCo Therapeutics",
+  "country": "US",
+  "type": "mid_pharma",
+  "tier": "A",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+    {
+      "asset": "EXC-101",
+      "mechanism": "GLP-1 receptor agonist",
+      "modality": "peptide injectable",
+      "phase": "discontinued",
+      "origin": "internal",
+      "url": "https://www.example.com/pipeline"
+    },
+    {
+      "asset": "EXC-220",
+      "mechanism": "SGLT2 inhibitor",
+      "modality": "oral small molecule",
+      "phase": "marketed",
+      "origin": "licensed from ExampleBio B",
+      "url": "https://www.example.com/products/exc-220"
+    }
+  ],
+  "strategy_summary": "ExampleCo 在 2026 年投资者日将心血管代谢列为三大增长领域之一，并表示将通过外部引进补充肥胖管线。其内部 GLP-1 项目 EXC-101 于 2025 年因耐受性问题终止，目前没有临床阶段的减重资产。公司依托现有糖尿病产品在美国和欧洲拥有初级保健销售团队。",
+  "why_buy": [
+    "2026 年投资者日明确表示寻求外部肥胖资产（公司官方材料）。",
+    "EXC-101 终止后肥胖管线空缺，与现有糖尿病商业团队形成协同。",
+    "近三年有一笔代谢领域引进交易，说明具备执行能力。"
+  ],
+  "why_not": [
+    "现金储备约可支持 3 亿美元以内的首付款，难以承担大型全球授权。",
+    "EXC-101 因胃肠道耐受性失败，管理层可能对同类机制持谨慎态度，要求更成熟的数据。",
+    "新任 CEO 上任不足一年，业务发展优先级可能调整。"
+  ],
+  "need_tags": [
+    {
+      "tag": "gi_tolerability",
+      "evidence": [
+        {
+          "claim": "公司在投资者日表示，下一代肥胖资产需具备更好的胃肠道耐受性。",
+          "url": "https://www.example.com/investors/2026-investor-day",
+          "title": "ExampleCo 2026 Investor Day presentation",
+          "source_type": "company_press_release",
+          "date": "2026-06-15",
+          "strength": "strong"
+        }
+      ]
+    },
+    {
+      "tag": "oral_or_convenient_dosing",
+      "evidence": [
+        {
+          "claim": "公司 BD 合作页面列出口服或低频给药的代谢资产为优先引进方向。",
+          "url": "https://www.example.com/partnering",
+          "title": "Partnering with ExampleCo",
+          "source_type": "company_press_release",
+          "date": "unknown",
+          "strength": "strong"
+        }
+      ]
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-06-15",
+      "signal": "投资者日将肥胖列为增长领域并表示寻求外部资产。",
+      "strength": "strong",
+      "url": "https://www.example.com/investors/2026-investor-day"
+    },
+    {
+      "date": "2025-09-30",
+      "signal": "EXC-101 的 2 期试验在注册平台上标记为终止，原因为耐受性。",
+      "strength": "medium",
+      "url": "https://www.example.com/registry/NCT00000000"
+    },
+    {
+      "date": "2026-03-01",
+      "signal": "公司官网招聘页面发布多个肥胖临床开发职位。",
+      "strength": "weak",
+      "url": "https://www.example.com/careers"
+    }
+  ],
+  "historical_deals": [
+    "2024-05 ExampleCo<-ExampleBio B EXC-220"
+  ],
+  "contact_channel": {
+    "label": "Official partnering page",
+    "url": "https://www.example.com/partnering"
+  },
+  "suggested_deal_structure": "美国及欧洲区域授权，附 2 期数据读出后的全球选择权",
+  "ratings": {
+    "strategy_fit": {
+      "score": 5,
+      "rationale": "肥胖被列为优先增长领域，且 12 个月内明确寻求外部资产。",
+      "evidence": [
+        {
+          "claim": "公司在 2026 年投资者日将肥胖列为增长领域并寻求外部引进。",
+          "url": "https://www.example.com/investors/2026-investor-day",
+          "title": "ExampleCo 2026 Investor Day presentation",
+          "source_type": "company_press_release",
+          "date": "2026-06-15"
+        }
+      ]
+    },
+    "pipeline_gap": {
+      "score": 5,
+      "rationale": "有明确意向但没有临床阶段肥胖资产，唯一项目已失败。",
+      "evidence": [
+        {
+          "claim": "EXC-101 的 2 期研究因耐受性问题终止。",
+          "url": "https://www.example.com/registry/NCT00000000",
+          "title": "EXC-101 Phase 2 study record",
+          "source_type": "registry",
+          "date": "2025-09-30"
+        }
+      ]
+    },
+    "tech_complementarity": {
+      "score": null,
+      "rationale": "资产机制未披露；提供情景标签时由 score_buyers.py 根据 need_tags 计算。",
+      "evidence": []
+    },
+    "deal_history": {
+      "score": 4,
+      "rationale": "近三年有一笔代谢领域引进交易。",
+      "evidence": [
+        {
+          "claim": "公司于 2024 年从 ExampleBio B 引进 EXC-220 的美国权益。",
+          "url": "https://www.example.com/news/2024-05-exc-220-license",
+          "title": "ExampleCo licenses EXC-220",
+          "source_type": "company_press_release",
+          "date": "2024-05-20"
+        }
+      ]
+    },
+    "intent_signal": {
+      "score": 5,
+      "rationale": "12 个月内的强信号（投资者日明确表态），并有终止试验作为独立佐证。",
+      "evidence": [
+        {
+          "claim": "管理层表示将通过授权引进补充肥胖管线。",
+          "url": "https://www.example.com/investors/2026-investor-day",
+          "title": "ExampleCo 2026 Investor Day presentation",
+          "source_type": "company_press_release",
+          "date": "2026-06-15",
+          "strength": "strong"
+        }
+      ]
+    },
+    "financial_capacity": {
+      "score": 3,
+      "rationale": "现金及等价物可支持 5000 万至 3 亿美元的首付款。",
+      "evidence": [
+        {
+          "claim": "最新季度报告披露现金及等价物约 9 亿美元。",
+          "url": "https://www.example.com/investors/q3-2026-report",
+          "title": "ExampleCo Q3 2026 quarterly report",
+          "source_type": "company_filing",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    "commercial_reach": {
+      "score": 4,
+      "rationale": "在美国和欧洲两大区域拥有初级保健和糖尿病商业团队。",
+      "evidence": [
+        {
+          "claim": "年报显示公司糖尿病产品在美国和欧洲销售。",
+          "url": "https://www.example.com/investors/annual-report-2025",
+          "title": "ExampleCo Annual Report 2025",
+          "source_type": "company_filing",
+          "date": "2026-02-28"
+        }
+      ]
+    }
+  },
+  "negative_factors": [
+    {
+      "factor": "现金规模限制首付款金额，难以竞争大型全球授权。",
+      "severity": 1,
+      "evidence": [
+        {
+          "claim": "最新季度报告披露现金及等价物约 9 亿美元。",
+          "url": "https://www.example.com/investors/q3-2026-report",
+          "title": "ExampleCo Q3 2026 quarterly report",
+          "source_type": "company_filing",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "factor": "CEO 更替可能导致业务发展优先级调整。",
+      "severity": 1,
+      "evidence": [
+        {
+          "claim": "公司宣布新任 CEO 于 2026 年 4 月就任。",
+          "url": "https://www.example.com/news/2026-04-new-ceo",
+          "title": "ExampleCo appoints new CEO",
+          "source_type": "company_press_release",
+          "date": "2026-04-01"
+        }
+      ]
+    }
+  ],
+  "revenue_usd_bn": 2.4,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+}

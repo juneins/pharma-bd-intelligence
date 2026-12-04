@@ -1,0 +1,782 @@
+{
+ "meta": {
+  "generated": "2026-12-04",
+  "scenario": null,
+  "weights": {
+   "strategy_fit": 0.2,
+   "pipeline_gap": 0.2,
+   "tech_complementarity": 0.15,
+   "deal_history": 0.15,
+   "intent_signal": 0.15,
+   "financial_capacity": 0.1,
+   "commercial_reach": 0.05
+  },
+  "min_coverage_for_ranking": 0.5,
+  "penalty": {
+   "points_per_severity": 4,
+   "cap": 20
+  }
+ },
+ "buyers": [
+  {
+   "company": "ExampleCo A",
+   "rank": 9,
+   "opportunity_score": 56.7,
+   "coverage": 0.85,
+   "penalty_points": 8,
+   "evidence_confidence": 60,
+   "confidence_label": "Medium",
+   "map": {
+    "x_fit": 49.7,
+    "y_intent": 15.9,
+    "bubble": 1
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 3,
+     "weight": 0.2,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 2,
+     "weight": 0.15,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 2,
+     "weight": 0.1,
+     "contribution": 4.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 2,
+     "weight": 0.05,
+     "contribution": 2.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": [
+    "synthetic_flag"
+   ]
+  },
+  {
+   "company": "ExampleCo B",
+   "rank": 8,
+   "opportunity_score": 61.2,
+   "coverage": 0.85,
+   "penalty_points": 0,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": 38.2,
+    "y_intent": 22.3,
+    "bubble": 1
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 2,
+     "weight": 0.2,
+     "contribution": 8.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 2,
+     "weight": 0.15,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 3,
+     "weight": 0.15,
+     "contribution": 9.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 2,
+     "weight": 0.1,
+     "contribution": 4.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 5,
+     "weight": 0.05,
+     "contribution": 5.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo C",
+   "rank": 11,
+   "opportunity_score": 54.4,
+   "coverage": 0.85,
+   "penalty_points": 8,
+   "evidence_confidence": 30,
+   "confidence_label": "Low",
+   "map": {
+    "x_fit": 54.7,
+    "y_intent": 55.2,
+    "bubble": 3
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 3,
+     "weight": 0.2,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 2,
+     "weight": 0.15,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 3,
+     "weight": 0.15,
+     "contribution": 9.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 4,
+     "weight": 0.1,
+     "contribution": 8.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 2,
+     "weight": 0.05,
+     "contribution": 2.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo D",
+   "rank": 1,
+   "opportunity_score": 85.9,
+   "coverage": 0.85,
+   "penalty_points": 0,
+   "evidence_confidence": 30,
+   "confidence_label": "Low",
+   "map": {
+    "x_fit": 57.0,
+    "y_intent": 84.4,
+    "bubble": 4
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 4,
+     "weight": 0.15,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 4,
+     "weight": 0.15,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 3,
+     "weight": 0.1,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 3,
+     "weight": 0.05,
+     "contribution": 3.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo E",
+   "rank": 10,
+   "opportunity_score": 56.7,
+   "coverage": 0.85,
+   "penalty_points": 8,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": 21.2,
+    "y_intent": 57.4,
+    "bubble": 3
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 2,
+     "weight": 0.2,
+     "contribution": 8.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 2,
+     "weight": 0.15,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 3,
+     "weight": 0.1,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 4,
+     "weight": 0.05,
+     "contribution": 4.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": [
+    "synthetic_flag"
+   ]
+  },
+  {
+   "company": "ExampleCo F",
+   "rank": 3,
+   "opportunity_score": 80.0,
+   "coverage": 0.85,
+   "penalty_points": 0,
+   "evidence_confidence": 60,
+   "confidence_label": "Medium",
+   "map": {
+    "x_fit": 71.1,
+    "y_intent": 65.0,
+    "bubble": 4
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 2,
+     "weight": 0.1,
+     "contribution": 4.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 2,
+     "weight": 0.05,
+     "contribution": 2.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo G",
+   "rank": 6,
+   "opportunity_score": 72.0,
+   "coverage": 0.85,
+   "penalty_points": 8,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": 76.5,
+    "y_intent": 21.0,
+    "bubble": null
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 4,
+     "weight": 0.15,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 2,
+     "weight": 0.15,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 5,
+     "weight": 0.1,
+     "contribution": 10.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 4,
+     "weight": 0.05,
+     "contribution": 4.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo H",
+   "rank": 2,
+   "opportunity_score": 84.3,
+   "coverage": 0.7,
+   "penalty_points": 0,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": null,
+    "y_intent": 79.6,
+    "bubble": 5
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 3,
+     "weight": 0.2,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "intent_signal": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 5,
+     "weight": 0.1,
+     "contribution": 10.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 2,
+     "weight": 0.05,
+     "contribution": 2.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity",
+    "deal_history"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo I",
+   "rank": 5,
+   "opportunity_score": 76.7,
+   "coverage": 0.85,
+   "penalty_points": 8,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": 33.7,
+    "y_intent": 51.2,
+    "bubble": 5
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 4,
+     "weight": 0.15,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 3,
+     "weight": 0.1,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 3,
+     "weight": 0.05,
+     "contribution": 3.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": [
+    "synthetic_flag"
+   ]
+  },
+  {
+   "company": "ExampleCo J",
+   "rank": 7,
+   "opportunity_score": 65.7,
+   "coverage": 0.7,
+   "penalty_points": 0,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": 40.5,
+    "y_intent": 20.7,
+    "bubble": 5
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 3,
+     "weight": 0.2,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 4,
+     "weight": 0.2,
+     "contribution": 16.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 4,
+     "weight": 0.15,
+     "contribution": 12.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 2,
+     "weight": 0.15,
+     "contribution": 6.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": null,
+     "weight": 0.1,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "commercial_reach": {
+     "score": null,
+     "weight": 0.05,
+     "contribution": null,
+     "n_evidence": 0
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity",
+    "financial_capacity",
+    "commercial_reach"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo <K> & Sons",
+   "rank": 4,
+   "opportunity_score": 77.9,
+   "coverage": 0.85,
+   "penalty_points": 8,
+   "evidence_confidence": 82,
+   "confidence_label": "High",
+   "map": {
+    "x_fit": 20.4,
+    "y_intent": 27.7,
+    "bubble": 2
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 2,
+     "weight": 0.2,
+     "contribution": 8.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": 5,
+     "weight": 0.2,
+     "contribution": 20.0,
+     "n_evidence": 1
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "intent_signal": {
+     "score": 5,
+     "weight": 0.15,
+     "contribution": 15.0,
+     "n_evidence": 1
+    },
+    "financial_capacity": {
+     "score": 5,
+     "weight": 0.1,
+     "contribution": 10.0,
+     "n_evidence": 1
+    },
+    "commercial_reach": {
+     "score": 5,
+     "weight": 0.05,
+     "contribution": 5.0,
+     "n_evidence": 1
+    }
+   },
+   "unknown_dimensions": [
+    "tech_complementarity"
+   ],
+   "flags": []
+  },
+  {
+   "company": "ExampleCo L (low data)",
+   "rank": null,
+   "opportunity_score": null,
+   "coverage": 0.2,
+   "penalty_points": 0,
+   "evidence_confidence": 12,
+   "confidence_label": "Low",
+   "map": {
+    "x_fit": null,
+    "y_intent": null,
+    "bubble": 1
+   },
+   "dimensions": {
+    "strategy_fit": {
+     "score": 2,
+     "weight": 0.2,
+     "contribution": 8.0,
+     "n_evidence": 1
+    },
+    "pipeline_gap": {
+     "score": null,
+     "weight": 0.2,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "tech_complementarity": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "deal_history": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "intent_signal": {
+     "score": null,
+     "weight": 0.15,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "financial_capacity": {
+     "score": null,
+     "weight": 0.1,
+     "contribution": null,
+     "n_evidence": 0
+    },
+    "commercial_reach": {
+     "score": null,
+     "weight": 0.05,
+     "contribution": null,
+     "n_evidence": 0
+    }
+   },
+   "unknown_dimensions": [
+    "pipeline_gap",
+    "tech_complementarity",
+    "deal_history",
+    "intent_signal",
+    "financial_capacity",
+    "commercial_reach"
+   ],
+   "flags": [
+    "low_coverage"
+   ]
+  }
+ ]
+}

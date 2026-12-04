@@ -1,0 +1,1063 @@
+[
+ {
+  "company": "Roche",
+  "country": "CH",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [
+   "2023-12-roche-carmot",
+   "2025-03-roche-zealand",
+   "2025-09-roche-89bio",
+   "2026-08-genentech-hanmi",
+   "2026-09-roche-atavistik",
+   "2026-10-roche-rona"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "由交易库自动推导：近三年作为买方的肥胖/代谢领域交易 5 笔",
+    "evidence": [
+     {
+      "claim": "2025-03-12 与 Zealand Pharma 就 petrelintide (incl. combination with CT-388) 达成collaboration（obesity 领域，首付款约 1650 百万美元）",
+      "url": "https://www.roche.com/media/releases/med-cor-2025-03-12",
+      "title": "Roche and Zealand Pharma enter collaboration on petrelintide",
+      "source_type": "company_press_release",
+      "date": "2025-03-12"
+     },
+     {
+      "claim": "2025-09-18 与 89bio 就 pegozafermin 达成acquisition（mash 领域，首付款约 2400 百万美元）",
+      "url": "https://www.roche.com/media/releases/med-cor-2025-09-18",
+      "title": "Roche to acquire 89bio",
+      "source_type": "company_press_release",
+      "date": "2025-09-18"
+     },
+     {
+      "claim": "2026-08-24 与 Hanmi Pharmaceutical 就 HM17321 达成license（obesity 领域，首付款约 190 百万美元）",
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+      "source_type": "other",
+      "date": "2026-08-24"
+     },
+     {
+      "claim": "2026-09-24 与 Atavistik Bio 就 allosteric small molecules for cardiovascular, renal and metabolic targets 达成collaboration（other_metabolic 领域，首付款约 70 百万美元）",
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+      "source_type": "other",
+      "date": "2026-09-24"
+     },
+     {
+      "claim": "2026-10-13 与 Rona Therapeutics 就 ALK7-targeting RNAi programme 达成license（obesity 领域，首付款未披露）",
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+      "source_type": "other",
+      "date": "2026-10-13"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "AstraZeneca",
+  "country": "UK",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [
+   "2023-11-astrazeneca-eccogene",
+   "2026-01-astrazeneca-cspc",
+   "2026-10-astrazeneca-insitro"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "由交易库自动推导：近三年作为买方的肥胖/代谢领域交易 2 笔",
+    "evidence": [
+     {
+      "claim": "2026-01-30 与 CSPC Pharmaceutical 就 SYH2082 plus seven other once-monthly obesity/T2D programmes; LiquidGel platform option 达成collaboration（obesity 领域，首付款约 1200 百万美元）",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+      "title": "AstraZeneca enhances its weight management portfolio through collaboration agreement with CSPC Pharmaceuticals",
+      "source_type": "company_press_release",
+      "date": "2026-01-30"
+     },
+     {
+      "claim": "2026-10-15 与 insitro 就 novel targets for MASH and cardiomyopathies 达成collaboration（mash 领域，首付款约 40 百万美元）",
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "title": "Biotech BD&L Tracker 2026 (BioBucks aggregator)",
+      "source_type": "other",
+      "date": "2026-10-15"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Merck & Co",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [
+   "2024-12-merck-hansoh"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "由交易库自动推导：近三年作为买方的肥胖/代谢领域交易 1 笔",
+    "evidence": [
+     {
+      "claim": "2024-12-18 与 Hansoh Pharma 就 HS-10535 达成license（obesity 领域，首付款约 112 百万美元）",
+      "url": "https://www.merck.com/news/merck-enters-into-exclusive-global-license-agreement-with-hansoh-pharma-for-investigational-oral-glp-1-receptor-agonist/",
+      "title": "Merck Enters into Exclusive Global License Agreement with Hansoh Pharma for Investigational Oral GLP-1 Receptor Agonist",
+      "source_type": "company_press_release",
+      "date": "2024-12-18"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "AbbVie",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [
+   "2025-03-abbvie-gubra"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "由交易库自动推导：近三年作为买方的肥胖/代谢领域交易 1 笔",
+    "evidence": [
+     {
+      "claim": "2025-03-03 与 Gubra 就 GUB014295 (ABBV-295) 达成license（obesity 领域，首付款约 350 百万美元）",
+      "url": "https://news.abbvie.com/2025-03-03-AbbVie-and-Gubra-Announce-License-Agreement-to-Develop-an-Amylin-Analog-for-the-Treatment-of-Obesity",
+      "title": "AbbVie and Gubra Announce License Agreement to Develop an Amylin Analog for the Treatment of Obesity",
+      "source_type": "company_press_release",
+      "date": "2025-03-03"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Amgen",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Novartis",
+  "country": "CH",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Regeneron",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [
+   "2025-06-regeneron-hansoh"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "由交易库自动推导：近三年作为买方的肥胖/代谢领域交易 1 笔",
+    "evidence": [
+     {
+      "claim": "2025-06-02 与 Hansoh Pharma 就 HS-20094 (olatorepatide) 达成license（obesity 领域，首付款约 80 百万美元）",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-expands-clinical-stage-obesity-portfolio-strategic",
+      "title": "Regeneron Expands Clinical-Stage Obesity Portfolio with Strategic In-Licensing",
+      "source_type": "company_press_release",
+      "date": "2025-06-02"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Biogen",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Vertex Pharmaceuticals",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Organon",
+  "country": "US",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Sandoz",
+  "country": "CH",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Daiichi Sankyo",
+  "country": "JP",
+  "type": "big_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Salubris Pharmaceuticals",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Tonghua Dongbao",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Zai Lab",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Akeso",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ },
+ {
+  "company": "Hisun Pharmaceutical",
+  "country": "CN",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": null,
+  "pipeline": [],
+  "strategy_summary": "尚未完成研究：本轮公开检索额度用尽。下列内容仅由已核实来源的交易库自动推导，其余维度均为 Unknown。",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮检索额度用尽，尚未研究",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露；提供情景标签后由 need_tags 计算",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "交易库中近三年未见其作为买方的肥胖/代谢交易；不代表没有，待研究",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": null
+ }
+]

@@ -1,0 +1,3552 @@
+[
+ {
+  "company": "Zealand Pharma",
+  "country": "DK",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "petrelintide",
+    "mechanism": "长效amylin类似物",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal (与Roche合作共同开发商业化)",
+    "url": "https://www.indianpharmapost.com/clinical-trials/zealand-pharma-and-roche-charge-into-phase-3-with-obesity-drug-bet-19991"
+   },
+   {
+    "asset": "survodutide",
+    "mechanism": "GLP-1/glucagon双重激动剂",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "internal (授权给Boehringer Ingelheim,2027年计划申报)",
+    "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026"
+   }
+  ],
+  "strategy_summary": "Zealand将肥胖作为核心管线领域,但两条主力资产(petrelintide、survodutide)均已授权给Roche与Boehringer Ingelheim,自身角色更偏向授权方/共同开发方。2026年的外部动作主要是与Generate Biomedicines的代谢病AI蛋白平台合作和在剑桥(美国)设立研究中心,而非引进临床阶段资产;合作页表述为'全球共同开发与商业化合作'。现金约135亿丹麦克朗,2026年收入指引45亿丹麦克朗。",
+  "why_buy": [
+   "Zealand现金约135亿丹麦克朗(约20亿美元,汇率为估算)且营业盈利,具备资本余地",
+   "官网明确以肥胖为核心领域并寻求共同开发/商业化合作,且已与Roche、BI形成amylin与GLP-1/胰高血糖素两条路线,具备肥胖开发与合作经验",
+   "正在探索petrelintide与Roche enicepatide(CT-388)的联合方案,说明愿意围绕联合疗法扩展组合"
+  ],
+  "why_not": [
+   "petrelintide与survodutide均已绑定大药企伙伴,且petrelintide已进入3期,新增竞争性肥胖资产与既有合作可能冲突",
+   "Zealand自身商业化能力集中在罕见病,肥胖商业化依赖伙伴,不宜作为大型独立授权买家",
+   "2026年唯一外部合作为早期平台型(Generate),未见临床阶段资产引进先例"
+  ],
+  "need_tags": [
+   {
+    "tag": "gi_tolerability",
+    "evidence": [
+     {
+      "claim": "Zealand与Roche于2026年4月确认petrelintide(每周一次长效amylin类似物)将在2026下半年启动全球3期,CEO强调'卓越耐受性与理想减重'",
+      "url": "https://www.indianpharmapost.com/clinical-trials/zealand-pharma-and-roche-charge-into-phase-3-with-obesity-drug-bet-19991",
+      "title": "Zealand Pharma and Roche charge into Phase 3 with obesity drug bet",
+      "source_type": "trade_media",
+      "date": "2026-04-30",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-11-12",
+    "signal": "披露与Generate Biomedicines的代谢病AI蛋白合作及剑桥研究中心,petrelintide进入3期",
+    "strength": "medium",
+    "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026"
+   },
+   {
+    "date": "2026-08-12",
+    "signal": "向Royalty Pharma出售rusfertide权益换取1亿美元,用于自身增长重点",
+    "strength": "weak",
+    "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/"
+   }
+  ],
+  "historical_deals": [
+   "2025-03 Roche<-Zealand petrelintide (Zealand为授权方,最高约53亿美元)",
+   "2026 Zealand<-Generate Biomedicines 代谢病AI蛋白平台合作"
+  ],
+  "contact_channel": {
+   "label": "Official partnering page (无专用邮箱/表单)",
+   "url": "https://www.zealandpharma.com/about-us/partnering/"
+  },
+  "suggested_deal_structure": "更现实的是共同开发/共同商业化或联合疗法合作(如与petrelintide联用),而非Zealand单方独占引进;美国或欧洲区域共同推广可探讨",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖是Zealand核心管线领域且持续投入(petrelintide 3期、survodutide申报、剑桥研究中心);但近12个月并未明确公开寻求外部临床资产,故不评5",
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Zealand官网合作页称其寻求全球共同开发与商业化合作,关注领域含肥胖、罕见病、慢性炎症及肽类新靶点,但未列出BD联系邮箱或表单",
+      "url": "https://www.zealandpharma.com/about-us/partnering/",
+      "title": "We partner to deliver best-in-class treatment options to patients",
+      "source_type": "other",
+      "date": "unknown",
+      "strength": "weak"
+     },
+     {
+      "claim": "Swissinfo/Bloomberg报道2026年3月Zealand股价因肥胖药数据令人失望而大跌并拖累Roche(标题披露,分析师对数据看法分歧)",
+      "url": "https://www.swissinfo.ch/eng/zealand-plunge-pulls-roche-lower-after-obesity-shot-disappoints/91049650",
+      "title": "Zealand Plunge Pulls Roche Lower After Obesity Shot Disappoints",
+      "source_type": "trade_media",
+      "date": "2026-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "已有amylin与GLP-1/胰高血糖素两条已授权路线并有dapiglutide等,管线较宽,仅在口服等形态上有选择性缺口",
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Zealand与Roche于2026年4月确认petrelintide(每周一次长效amylin类似物)将在2026下半年启动全球3期,CEO强调'卓越耐受性与理想减重'",
+      "url": "https://www.indianpharmapost.com/clinical-trials/zealand-pharma-and-roche-charge-into-phase-3-with-obesity-drug-bet-19991",
+      "title": "Zealand Pharma and Roche charge into Phase 3 with obesity drug bet",
+      "source_type": "trade_media",
+      "date": "2026-04-30",
+      "strength": "medium"
+     },
+     {
+      "claim": "Dow Jones/Morningstar报道Roche与Zealand的petrelintide在2026年3月的中期(2期)试验达到主要目标(标题披露)",
+      "url": "https://www.morningstar.com/news/dow-jones/202603059458/roche-zealand-pharma-obesity-drug-hits-goal-in-midstage-trial",
+      "title": "Roche, Zealand Pharma Obesity Drug Hits Goal in Midstage Trial",
+      "source_type": "trade_media",
+      "date": "2026-03-05",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "以对外授权为主;近年引进类仅见Generate平台合作,临床阶段肥胖资产引进为偶发/未见",
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "2025年3月Roche与Zealand就petrelintide达成总额最高约53亿美元的授权合作(标题披露,首付等细节本轮未核实)",
+      "url": "https://pharmaphorum.com/news/roche-builds-obesity-53bn-zealand-licensing-deal",
+      "title": "Roche builds in obesity with $5.3bn Zealand licensing deal",
+      "source_type": "trade_media",
+      "date": "2025-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "Generate合作与剑桥中心为一个偏弱的中等信号,且属平台而非资产引进;无公开的资产寻求声明",
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Zealand官网合作页称其寻求全球共同开发与商业化合作,关注领域含肥胖、罕见病、慢性炎症及肽类新靶点,但未列出BD联系邮箱或表单",
+      "url": "https://www.zealandpharma.com/about-us/partnering/",
+      "title": "We partner to deliver best-in-class treatment options to patients",
+      "source_type": "other",
+      "date": "unknown",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "现金及有价证券约135亿丹麦克朗(约20亿美元,换算为估算),2026年已回购13亿丹麦克朗;理论上可承担大额首付,但1亿美元以上首付将占相当比例且无先例,保守评4(判断性评分)",
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 2,
+    "rationale": "肥胖商业化依赖Roche/BI,自有商业网络主要在罕见病/专科,肥胖领域自身覆盖有限",
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Zealand官网合作页称其寻求全球共同开发与商业化合作,关注领域含肥胖、罕见病、慢性炎症及肽类新靶点,但未列出BD联系邮箱或表单",
+      "url": "https://www.zealandpharma.com/about-us/partnering/",
+      "title": "We partner to deliver best-in-class treatment options to patients",
+      "source_type": "other",
+      "date": "unknown",
+      "strength": "weak"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "核心肥胖资产均已授权大药企,新增竞争性资产与既有合作存在排他/冲突风险",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Zealand与Roche于2026年4月确认petrelintide(每周一次长效amylin类似物)将在2026下半年启动全球3期,CEO强调'卓越耐受性与理想减重'",
+      "url": "https://www.indianpharmapost.com/clinical-trials/zealand-pharma-and-roche-charge-into-phase-3-with-obesity-drug-bet-19991",
+      "title": "Zealand Pharma and Roche charge into Phase 3 with obesity drug bet",
+      "source_type": "trade_media",
+      "date": "2026-04-30",
+      "strength": "medium"
+     },
+     {
+      "claim": "2025年3月Roche与Zealand就petrelintide达成总额最高约53亿美元的授权合作(标题披露,首付等细节本轮未核实)",
+      "url": "https://pharmaphorum.com/news/roche-builds-obesity-53bn-zealand-licensing-deal",
+      "title": "Roche builds in obesity with $5.3bn Zealand licensing deal",
+      "source_type": "trade_media",
+      "date": "2025-03",
+      "strength": "medium"
+     },
+     {
+      "claim": "Swissinfo/Bloomberg报道2026年3月Zealand股价因肥胖药数据令人失望而大跌并拖累Roche(标题披露,分析师对数据看法分歧)",
+      "url": "https://www.swissinfo.ch/eng/zealand-plunge-pulls-roche-lower-after-obesity-shot-disappoints/91049650",
+      "title": "Zealand Plunge Pulls Roche Lower After Obesity Shot Disappoints",
+      "source_type": "trade_media",
+      "date": "2026-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "自身肥胖商业化基础薄弱,适合作为合作方而非独立买家",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Zealand 2026年前九个月业绩:2026年9月30日现金及有价证券约135.1亿丹麦克朗(2025年底151.1亿);petrelintide(与Roche合作)已启动含约7000名受试者的三项注册试验;survodutide(BI)计划2027年提交全球肥胖申报;2026年与Generate Biomedicines达成代谢病AI蛋白合作;完成13亿丹麦克朗回购",
+      "url": "https://www.inderes.dk/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026",
+      "title": "Zealand Pharma announces financial results for the first nine months of 2026",
+      "source_type": "company_press_release",
+      "date": "2026-11-12",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Madrigal Pharmaceuticals",
+  "country": "US",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "SYH2086",
+    "mechanism": "口服GLP-1受体激动剂(拟与resmetirom复方)",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "licensed from CSPC (2025-07)",
+    "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing"
+   },
+   {
+    "asset": "Rezdiffra (resmetirom)",
+    "mechanism": "THR-β激动剂(MASH)",
+    "modality": "oral small molecule",
+    "phase": "marketed",
+    "origin": "internal",
+    "url": "https://finviz.com/news/414056/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+   }
+  ],
+  "strategy_summary": "Madrigal以MASH为核心,通过多笔授权(CSPC GLP-1、Pfizer DGAT2、Ribo siRNA、Arrowhead PNPLA3)构建与Rezdiffra配套的组合,CEO明言欲获取尽可能多的MASH相关机制,并将GLP-1视为市场扩容而非威胁。肥胖本身并非独立目标:唯一肥胖相关资产是临床前口服GLP-1,服务于MASH复方。2026年第三季度Rezdiffra销售4.31亿美元,公司已盈利。",
+  "why_buy": [
+   "BD非常活跃:12个月内至少3笔MASH授权,2025年另有CSPC GLP-1,CEO公开称仍在增加资产",
+   "已把口服GLP-1视为与Rezdiffra搭配的关键配件,若新一代肥胖药在减重、口服便利性或肝脏获益上具差异,可能作为复方/备选",
+   "Rezdiffra年化销售超17亿美元,现金约9.6亿美元,有能力支付中等规模首付"
+  ],
+  "why_not": [
+   "CEO强调聚焦MASH并保持独立,肥胖本身不是独立目标,资产需契合MASH复方逻辑",
+   "已通过CSPC授权占据口服GLP-1位置,新增GLP-1类资产可能冗余",
+   "现金9.6亿美元并计划多项早期授权,难以支付超大额首付(2025年单季BD费用即达1.173亿美元)"
+  ],
+  "need_tags": [
+   {
+    "tag": "oral_or_convenient_dosing",
+    "evidence": [
+     {
+      "claim": "2025年7月Madrigal获CSPC口服GLP-1 SYH2086全球授权:首付1.2亿美元,最高约20亿美元里程碑,临床前阶段;目的是与Rezdiffra组成一粒复方用于MASH",
+      "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+      "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1 with eye on Rezdiffra MASH pairing",
+      "source_type": "tier1_media",
+      "date": "2025-07-30",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-05-01",
+    "signal": "向Arrowhead支付2500万美元首付引进ARO-PNPLA3(MASH)",
+    "strength": "medium",
+    "url": "https://www.businesswire.com/news/home/20260804998802/en/"
+   },
+   {
+    "date": "2026-02-01",
+    "signal": "以约6000万美元获Ribo六个临床前siRNA项目;1月以5000万美元获Pfizer DGAT2抑制剂",
+    "strength": "medium",
+    "url": "https://www.fiercebiotech.com/biotech/its-making-difference-madrigal-ceo-talks-strategy-behind-mash-shopping-spree"
+   }
+  ],
+  "historical_deals": [
+   "2025-07 Madrigal<-CSPC SYH2086 (首付1.2亿美元,最高约20亿美元)",
+   "2026-01 Madrigal<-Pfizer DGAT2抑制剂 (5000万美元)",
+   "2026-02 Madrigal<-Ribo/Ribocure 六个siRNA (6000万美元)",
+   "2026-05 Madrigal<-Arrowhead ARO-PNPLA3 (2500万美元首付,最高9.75亿美元)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "针对MASH/肥胖合并人群的全球或美国区域授权,可设计与Rezdiffra联合开发选项;首付宜为中等规模并以里程碑为主",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "MASH(相邻代谢领域)为明确核心且明言扩充外部资产;但公开意图指向MASH而非肥胖本身,故评3",
+    "evidence": [
+     {
+      "claim": "Madrigal CEO称目标是获取一切在机制上合理或已证明对MASH有效的机制;2026年已向Pfizer(DGAT2,5000万美元)、Ribo(六个siRNA,6000万美元)、Arrowhead(2500万美元)引进资产;并希望保持独立、聚焦MASH",
+      "url": "https://www.fiercebiotech.com/biotech/its-making-difference-madrigal-ceo-talks-strategy-behind-mash-shopping-spree",
+      "title": "'It's making a difference': Madrigal CEO talks strategy behind MASH shopping spree",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     },
+     {
+      "claim": "2025年7月Madrigal获CSPC口服GLP-1 SYH2086全球授权:首付1.2亿美元,最高约20亿美元里程碑,临床前阶段;目的是与Rezdiffra组成一粒复方用于MASH",
+      "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+      "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1 with eye on Rezdiffra MASH pairing",
+      "source_type": "tier1_media",
+      "date": "2025-07-30",
+      "strength": "strong"
+     },
+     {
+      "claim": "Investing.com报道Madrigal获全球授权的口服GLP-1药物,用于与Rezdiffra联用(标题披露)",
+      "url": "https://ng.investing.com/news/company-news/madrigal-secures-global-license-for-oral-glp1-drug-to-combine-with-rezdiffra-93CH-2032912",
+      "title": "Madrigal secures global license for oral GLP-1 drug to combine with Rezdiffra",
+      "source_type": "trade_media",
+      "date": "2025-07",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有一个临床前口服GLP-1(单一机制,仅为MASH复方服务),在肥胖领域有明确缺口;但其目标是MASH,故不评5",
+    "evidence": [
+     {
+      "claim": "2025年7月Madrigal获CSPC口服GLP-1 SYH2086全球授权:首付1.2亿美元,最高约20亿美元里程碑,临床前阶段;目的是与Rezdiffra组成一粒复方用于MASH",
+      "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+      "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1 with eye on Rezdiffra MASH pairing",
+      "source_type": "tier1_media",
+      "date": "2025-07-30",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "近3年内至少4笔代谢相关授权(CSPC GLP-1、Pfizer DGAT2、Ribo siRNA、Arrowhead PNPLA3)",
+    "evidence": [
+     {
+      "claim": "2025年7月Madrigal获CSPC口服GLP-1 SYH2086全球授权:首付1.2亿美元,最高约20亿美元里程碑,临床前阶段;目的是与Rezdiffra组成一粒复方用于MASH",
+      "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+      "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1 with eye on Rezdiffra MASH pairing",
+      "source_type": "tier1_media",
+      "date": "2025-07-30",
+      "strength": "strong"
+     },
+     {
+      "claim": "Madrigal CEO称目标是获取一切在机制上合理或已证明对MASH有效的机制;2026年已向Pfizer(DGAT2,5000万美元)、Ribo(六个siRNA,6000万美元)、Arrowhead(2500万美元)引进资产;并希望保持独立、聚焦MASH",
+      "url": "https://www.fiercebiotech.com/biotech/its-making-difference-madrigal-ceo-talks-strategy-behind-mash-shopping-spree",
+      "title": "'It's making a difference': Madrigal CEO talks strategy behind MASH shopping spree",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     },
+     {
+      "claim": "Arrowhead披露Madrigal获ARO-PNPLA3全球MASH授权:首付2500万美元,最高9.75亿美元里程碑及分级特许权使用费",
+      "url": "https://www.businesswire.com/news/home/20260804998802/en/",
+      "title": "Arrowhead Pharmaceuticals Reports Fiscal 2026 Third Quarter Results",
+      "source_type": "company_press_release",
+      "date": "2026-08-04",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "CEO在2026年公开表达持续引进的强意愿,但对象是MASH机制,针对肥胖的信号仅为CSPC GLP-1(超12个月),按肥胖口径计为一个中等信号",
+    "evidence": [
+     {
+      "claim": "Madrigal CEO称目标是获取一切在机制上合理或已证明对MASH有效的机制;2026年已向Pfizer(DGAT2,5000万美元)、Ribo(六个siRNA,6000万美元)、Arrowhead(2500万美元)引进资产;并希望保持独立、聚焦MASH",
+      "url": "https://www.fiercebiotech.com/biotech/its-making-difference-madrigal-ceo-talks-strategy-behind-mash-shopping-spree",
+      "title": "'It's making a difference': Madrigal CEO talks strategy behind MASH shopping spree",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     },
+     {
+      "claim": "2025年7月Madrigal获CSPC口服GLP-1 SYH2086全球授权:首付1.2亿美元,最高约20亿美元里程碑,临床前阶段;目的是与Rezdiffra组成一粒复方用于MASH",
+      "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+      "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1 with eye on Rezdiffra MASH pairing",
+      "source_type": "tier1_media",
+      "date": "2025-07-30",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "2026年9月30日现金及有价证券9.618亿美元,Rezdiffra季销售4.31亿美元并已转盈;可承担3亿-10亿美元区间首付,但需兼顾多项MASH授权",
+    "evidence": [
+     {
+      "claim": "Madrigal 2026年第三季度Rezdiffra净销售额4.313亿美元(同比+50%),前九个月约11.07亿美元;截至2026年9月30日现金及有价证券9.618亿美元",
+      "url": "https://finviz.com/news/414056/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates",
+      "title": "Madrigal Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     },
+     {
+      "claim": "Madrigal 2025全年及第四季度财报标题披露:2025年Rezdiffra全年净销售额9.584亿美元",
+      "url": "https://www.barchart.com/story/news/300463/madrigal-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results",
+      "title": "Madrigal Reports Fourth-Quarter and Full-Year 2025 Financial Results",
+      "source_type": "company_press_release",
+      "date": "2026-02",
+      "strength": "medium"
+     },
+     {
+      "claim": "Madrigal 2026年Q2 Rezdiffra净销售额3.643亿美元,同比+71%",
+      "url": "https://www.barchart.com/story/news/3547107/madrigal-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-corporate-updates",
+      "title": "Madrigal Pharmaceuticals reports second quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-08",
+      "strength": "medium"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "Rezdiffra已在美国形成十亿美元级专科(肝病)销售,为单一主要市场的强势;本轮未核实欧洲/亚洲覆盖",
+    "evidence": [
+     {
+      "claim": "Madrigal 2026年第三季度Rezdiffra净销售额4.313亿美元(同比+50%),前九个月约11.07亿美元;截至2026年9月30日现金及有价证券9.618亿美元",
+      "url": "https://finviz.com/news/414056/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates",
+      "title": "Madrigal Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "CEO强调聚焦MASH且保持独立,肥胖独立资产与战略关联度有限",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Madrigal CEO称目标是获取一切在机制上合理或已证明对MASH有效的机制;2026年已向Pfizer(DGAT2,5000万美元)、Ribo(六个siRNA,6000万美元)、Arrowhead(2500万美元)引进资产;并希望保持独立、聚焦MASH",
+      "url": "https://www.fiercebiotech.com/biotech/its-making-difference-madrigal-ceo-talks-strategy-behind-mash-shopping-spree",
+      "title": "'It's making a difference': Madrigal CEO talks strategy behind MASH shopping spree",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     }
+    ]
+   },
+   {
+    "factor": "已持有CSPC口服GLP-1授权,新增GLP-1类资产易冗余",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2025年7月Madrigal获CSPC口服GLP-1 SYH2086全球授权:首付1.2亿美元,最高约20亿美元里程碑,临床前阶段;目的是与Rezdiffra组成一粒复方用于MASH",
+      "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
+      "title": "Madrigal pens $2B pact for CSPC's preclinical GLP-1 with eye on Rezdiffra MASH pairing",
+      "source_type": "tier1_media",
+      "date": "2025-07-30",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 0.9584,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Verdiva Bio",
+  "country": "UK",
+  "type": "newco",
+  "tier": "A",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "VRB-101 (口服ecnoglutide)",
+    "mechanism": "cAMP偏向性GLP-1受体激动剂",
+    "modality": "peptide oral (每周一次)",
+    "phase": "Phase 2",
+    "origin": "licensed from Sciwind Biosciences (ex-Greater China/Korea)",
+    "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity"
+   },
+   {
+    "asset": "VRB-103",
+    "mechanism": "口服每周一次amylin类似物",
+    "modality": "peptide oral",
+    "phase": "Phase 1",
+    "origin": "licensed from Sciwind Biosciences",
+    "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity"
+   },
+   {
+    "asset": "VRB-104",
+    "mechanism": "amylin/GLP-1双重激动剂",
+    "modality": "peptide injectable",
+    "phase": "preclinical",
+    "origin": "internal(相关新闻稿披露)",
+    "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity"
+   }
+  ],
+  "strategy_summary": "Verdiva是为引进Sciwind肥胖/心代谢资产而设立的英国新公司,聚焦每周一次口服GLP-1与口服/注射amylin及其联合。核心资产VRB-101的2b期EVOLVE-2顶线数据预计2026年底,阳性则2027年进入3期。未发现公开的追加外部资产引进声明;2026年的动作是砍掉低入组的切换试验并聚焦口服主线。",
+  "why_buy": [
+   "以4.1亿美元A轮为基础,专注肥胖与口服/amylin联合,对差异化(耐受性、给药便利)的新一代资产有战略兴趣",
+   "管线仅一个2期资产加早期amylin,存在明确缺口,若资产能与口服GLP-1或amylin联用可形成互补",
+   "属于由Asia授权衍生的newco,已有一次跨境授权的执行经验"
+  ],
+  "why_not": [
+   "公司围绕VRB-101的2b数据驱动,2026年底前很可能不会追加大型BD",
+   "A轮后无2026年新融资信息,现金余额未披露,3期资金需求大",
+   "已持有口服GLP-1与amylin两条路线,竞争性资产冲突风险高",
+   "不具备商业化能力,更可能依赖外部伙伴"
+  ],
+  "need_tags": [
+   {
+    "tag": "oral_or_convenient_dosing",
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     },
+     {
+      "claim": "Fierce报道Verdiva砍掉入组仅8/120人的GLP-1切换维持期2期试验,称其资金雄厚;CEO强调口服药的耐受性和合理疗效是关键,并提到amylin组合方向",
+      "url": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution",
+      "title": "Deep-pocketed Verdiva axes GLP-1 switching trial over 'market evolution'",
+      "source_type": "tier1_media",
+      "date": "unknown",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "tag": "gi_tolerability",
+    "evidence": [
+     {
+      "claim": "Fierce报道Verdiva砍掉入组仅8/120人的GLP-1切换维持期2期试验,称其资金雄厚;CEO强调口服药的耐受性和合理疗效是关键,并提到amylin组合方向",
+      "url": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution",
+      "title": "Deep-pocketed Verdiva axes GLP-1 switching trial over 'market evolution'",
+      "source_type": "tier1_media",
+      "date": "unknown",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-02-24",
+    "signal": "EVOLVE-2完成入组,顶线2026年底",
+    "strength": "weak",
+    "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity"
+   },
+   {
+    "date": "2025-09-01",
+    "signal": "终止GLP-1切换维持期2期试验(入组8/120)",
+    "strength": "weak",
+    "url": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution"
+   }
+  ],
+  "historical_deals": [
+   "2025-01 Verdiva<-Sciwind 口服ecnoglutide及amylin组合(除大中华区/韩国)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "联合开发/联用选项(如与口服amylin或GLP-1联用)或区域授权;不宜期待大额首付",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "公司只做肥胖/心代谢,且积极投入(2b期完成入组、amylin组合);但未发现公开寻求额外外部资产的声明,故评4",
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     },
+     {
+      "claim": "Verdiva于2026年2月宣布EVOLVE-2(VRB-101即口服ecnoglutide,2b期,约200人)完成入组,顶线数据预计2026年底,阳性则2027年启动3期",
+      "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity",
+      "title": "Verdiva Bio announces completion of enrollment for EVOLVE 2 Phase 2b study of VRB-101",
+      "source_type": "company_press_release",
+      "date": "2026-02-24",
+      "strength": "strong"
+     },
+     {
+      "claim": "STAT报道Verdiva为2025年1月成立的肥胖创业公司(标题披露)",
+      "url": "https://www.statnews.com/2025/01/09/obesity-startup-verdiva-bio/",
+      "title": "Obesity startup Verdiva Bio",
+      "source_type": "tier1_media",
+      "date": "2025-01-09",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "已有口服GLP-1、口服amylin、注射amylin及双靶点,覆盖口服与注射、单药与联合,缺口为选择性",
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     },
+     {
+      "claim": "Verdiva于2026年2月宣布EVOLVE-2(VRB-101即口服ecnoglutide,2b期,约200人)完成入组,顶线数据预计2026年底,阳性则2027年启动3期",
+      "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity",
+      "title": "Verdiva Bio announces completion of enrollment for EVOLVE 2 Phase 2b study of VRB-101",
+      "source_type": "company_press_release",
+      "date": "2026-02-24",
+      "strength": "strong"
+     },
+     {
+      "claim": "PharmaTimes报道Verdiva完成口服GLP-1候选药VRB-101的2b期入组",
+      "url": "https://pharmatimes.com/news/verdiva-bio-completes-enrolment-for-phase-2b-study-of-oral-glp-1-candidate-vrb-101/",
+      "title": "Verdiva Bio completes enrolment for phase 2b study of oral GLP-1 candidate VRB-101",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近3年仅1笔重大授权(2025年1月Sciwind),但该笔即为公司成立基础",
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     },
+     {
+      "claim": "Sciwind与Verdiva授权协议(2025年1月):Verdiva获口服ecnoglutide及两个amylin激动剂的大中华区和韩国以外全球权利(具体首付/里程碑本轮未核实)",
+      "url": "https://www.thepharmaletter.com/sciwinds-verdiva-bio-deal-earnings-could-top-2-4-billion",
+      "title": "Sciwind's Verdiva Bio deal earnings could top $2.4 billion",
+      "source_type": "trade_media",
+      "date": "2025-01-10",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到追加引进的公开信号;近期动作为终止切换试验并聚焦口服主线",
+    "evidence": [
+     {
+      "claim": "Fierce报道Verdiva砍掉入组仅8/120人的GLP-1切换维持期2期试验,称其资金雄厚;CEO强调口服药的耐受性和合理疗效是关键,并提到amylin组合方向",
+      "url": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution",
+      "title": "Deep-pocketed Verdiva axes GLP-1 switching trial over 'market evolution'",
+      "source_type": "tier1_media",
+      "date": "unknown",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "A轮4.1亿美元(2025年1月)为已知唯一融资;之后的现金余额与2026年融资未披露,按3期前的资金需求保守评为50-300百万美元可用的上限档",
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     },
+     {
+      "claim": "Fierce报道Verdiva砍掉入组仅8/120人的GLP-1切换维持期2期试验,称其资金雄厚;CEO强调口服药的耐受性和合理疗效是关键,并提到amylin组合方向",
+      "url": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution",
+      "title": "Deep-pocketed Verdiva axes GLP-1 switching trial over 'market evolution'",
+      "source_type": "tier1_media",
+      "date": "unknown",
+      "strength": "medium"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 1,
+    "rationale": "临床阶段newco,无商业基础设施;Sciwind权利排除大中华区与韩国",
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "已有口服GLP-1与amylin主线,资金与精力聚焦于VRB-101 2b读出",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Verdiva于2026年2月宣布EVOLVE-2(VRB-101即口服ecnoglutide,2b期,约200人)完成入组,顶线数据预计2026年底,阳性则2027年启动3期",
+      "url": "https://www.businesswire.com/news/home/20260224056167/en/Verdiva-Bio-Announces-Completion-of-Enrollment-for-EVOLVE-2-Phase-2b-Study-of-VRB-101-a-Potential-Once-Weekly-Oral-GLP-1-Peptide-Analog-in-Individuals-with-Obesity",
+      "title": "Verdiva Bio announces completion of enrollment for EVOLVE 2 Phase 2b study of VRB-101",
+      "source_type": "company_press_release",
+      "date": "2026-02-24",
+      "strength": "strong"
+     },
+     {
+      "claim": "Fierce报道Verdiva砍掉入组仅8/120人的GLP-1切换维持期2期试验,称其资金雄厚;CEO强调口服药的耐受性和合理疗效是关键,并提到amylin组合方向",
+      "url": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution",
+      "title": "Deep-pocketed Verdiva axes GLP-1 switching trial over 'market evolution'",
+      "source_type": "tier1_media",
+      "date": "unknown",
+      "strength": "medium"
+     }
+    ]
+   },
+   {
+    "factor": "现金余额未披露,3期及联合开发资金压力",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Verdiva于2025年1月以超过4.1亿美元A轮(Forbion、General Atlantic领投)成立,获Sciwind组合(除大中华区和韩国外)的全球开发商业化权利,管线含口服每周一次GLP-1(VRB-101)及口服/注射amylin",
+      "url": "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies",
+      "title": "Verdiva Bio launches with over $410M in Series A financing",
+      "source_type": "company_press_release",
+      "date": "2025-01-08",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Kailera Therapeutics",
+  "country": "US",
+  "type": "newco",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "ribupatide (KAI-9531/HRS9531) 注射",
+    "mechanism": "GLP-1/GIP双重激动剂",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "licensed from Hengrui (ex-Greater China)",
+    "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and"
+   },
+   {
+    "asset": "ribupatide 口服 (KAI-9531-T)",
+    "mechanism": "GLP-1/GIP",
+    "modality": "peptide oral",
+    "phase": "Phase 1",
+    "origin": "licensed from Hengrui",
+    "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and"
+   },
+   {
+    "asset": "KAI-7535",
+    "mechanism": "口服小分子GLP-1",
+    "modality": "oral small molecule",
+    "phase": "Phase 2",
+    "origin": "licensed from Hengrui(来源依据:公开报道称组合源自恒瑞)",
+    "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and"
+   },
+   {
+    "asset": "KAI-4729",
+    "mechanism": "注射三靶点激动剂",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "licensed from Hengrui(同上)",
+    "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and"
+   }
+  ],
+  "strategy_summary": "Kailera自称'肥胖优先',以恒瑞授权的GLP-1类单/双/三靶点产品(注射与口服)构建组合,力争在减重幅度和耐受性上对标Zepbound/Wegovy。2026年4月IPO募资6.25亿美元,现金11.7亿美元可支撑至2028年中,资金主要用于KaiNETIC 3期和口服项目。未发现公开寻求额外外部资产的声明。",
+  "why_buy": [
+   "资金充足(IPO+B轮)且全部聚焦肥胖,是亚洲授权资产的天然承接方",
+   "已证明跨境引进与推进3期的能力(恒瑞组合)",
+   "管线虽广但全部为GLP-1类,缺少amylin、肌肉保留等差异化机制,对新一代互补资产可能有兴趣"
+  ],
+  "why_not": [
+   "管线已覆盖GLP-1/GIP注射、口服肽、口服小分子与三靶点,竞争性资产冲突风险高",
+   "现金需支撑4700人3期与多个2期,约至2028年中,不具备大型额外首付空间",
+   "无商业化基础设施,上市后需自建或找伙伴"
+  ],
+  "need_tags": [
+   {
+    "tag": "gi_tolerability",
+    "evidence": [
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     }
+    ]
+   },
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-04-16",
+    "signal": "IPO募资6.25亿美元",
+    "strength": "medium",
+    "url": "https://finance.yahoo.com/sectors/healthcare/articles/kailera-nets-625m-one-biotech-203800407.html"
+   },
+   {
+    "date": "2026-08-12",
+    "signal": "二季报披露多项试验推进与资金跑道至2028年中",
+    "strength": "weak",
+    "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and"
+   }
+  ],
+  "historical_deals": [
+   "2024-05 Kailera<-Hengrui 多个肥胖候选药(首付及近期付款超1亿美元,20%股权,约60亿美元里程碑)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "互补机制(如amylin或肌肉保留)的联合开发/联用合作,或区域性授权;不宜预期大额独占首付",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "肥胖为唯一重点并有重金投入(IPO、3期);但无公开的'寻求外部资产'声明,故评4",
+    "evidence": [
+     {
+      "claim": "Kailera于2026年4月16日IPO定价(Nasdaq: KLRA),融资6.25亿美元;此前私募资金超10亿美元;组合主要来自恒瑞",
+      "url": "https://finance.yahoo.com/sectors/healthcare/articles/kailera-nets-625m-one-biotech-203800407.html",
+      "title": "Kailera nets $625M in one of biotech's biggest-ever IPOs",
+      "source_type": "trade_media",
+      "date": "2026-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Bloomberg报道Kailera于2026年3月27日提交美国IPO申请以资助肥胖药物",
+      "url": "https://www.bloomberg.com/news/articles/2026-03-27/kailera-therapeutics-files-for-us-ipo-to-fund-obesity-drugs",
+      "title": "Kailera Therapeutics Files for US IPO to Fund Obesity Drugs",
+      "source_type": "tier1_media",
+      "date": "2026-03-27",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "广泛的GLP-1类管线(注射/口服/小分子/三靶点)覆盖主要形态,缺口为机制多样性(如amylin)",
+    "evidence": [
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "MedCity News报道Kailera 2026年4月IPO,涉及GLP-1/GIP ribupatide注射与口服项目",
+      "url": "https://medcitynews.com/2026/04/kailera-ipo-glp1-gip-ribupatide-obesity-drug-injectable-oral-weight-loss-klra/",
+      "title": "Kailera IPO GLP-1 GIP ribupatide",
+      "source_type": "trade_media",
+      "date": "2026-04",
+      "strength": "medium"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近3年1笔重大肥胖授权(2024年5月恒瑞)",
+    "evidence": [
+     {
+      "claim": "Kailera于2024年5月获恒瑞多个候选药大中华区外权利:首付及近期付款超1亿美元、20%股权、近60亿美元里程碑;HRS9531对应KAI-9531",
+      "url": "https://www.biopharmadive.com/news/kailera-hengrui-obesity-drug-results-china/753050/",
+      "title": "Kailera Hengrui obesity drug results China",
+      "source_type": "trade_media",
+      "date": "2025-07-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到公开追加授权意图;近期信号集中于IPO与自有项目推进",
+    "evidence": [
+     {
+      "claim": "Kailera于2026年4月16日IPO定价(Nasdaq: KLRA),融资6.25亿美元;此前私募资金超10亿美元;组合主要来自恒瑞",
+      "url": "https://finance.yahoo.com/sectors/healthcare/articles/kailera-nets-625m-one-biotech-203800407.html",
+      "title": "Kailera nets $625M in one of biotech's biggest-ever IPOs",
+      "source_type": "trade_media",
+      "date": "2026-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "现金及有价证券11.72亿美元(2026年6月30日),但已被3期等占用,可动用的新首付预计在3亿美元以内到中等规模",
+    "evidence": [
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Kailera 2025年10月完成6亿美元B轮(Bain Capital领投,Royalty Pharma等参与),用于全球3期和口服GLP-1、三靶点产品推进",
+      "url": "https://www.biopharmadive.com/news/kailera-Series-B-bain-obesity-drugs-hengrui-GLP-1-GIP/802689",
+      "title": "Kailera Series B Bain obesity drugs Hengrui GLP-1 GIP",
+      "source_type": "trade_media",
+      "date": "2025-10-14",
+      "strength": "medium"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 1,
+    "rationale": "临床阶段,无商业基础设施;大中华区权利在恒瑞",
+    "evidence": [
+     {
+      "claim": "Kailera于2026年4月16日IPO定价(Nasdaq: KLRA),融资6.25亿美元;此前私募资金超10亿美元;组合主要来自恒瑞",
+      "url": "https://finance.yahoo.com/sectors/healthcare/articles/kailera-nets-625m-one-biotech-203800407.html",
+      "title": "Kailera nets $625M in one of biotech's biggest-ever IPOs",
+      "source_type": "trade_media",
+      "date": "2026-04",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "已持有恒瑞GLP-1类多条产品,新增同类资产与自有管线冲突",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     },
+     {
+      "claim": "Kailera于2024年5月获恒瑞多个候选药大中华区外权利:首付及近期付款超1亿美元、20%股权、近60亿美元里程碑;HRS9531对应KAI-9531",
+      "url": "https://www.biopharmadive.com/news/kailera-hengrui-obesity-drug-results-china/753050/",
+      "title": "Kailera Hengrui obesity drug results China",
+      "source_type": "trade_media",
+      "date": "2025-07-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   {
+    "factor": "现金跑道至2028年中且大部分已承诺用于3期",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Kailera 2026年二季报:截至6月30日现金及有价证券11.718亿美元,预计支撑至2028年中;ribupatide注射剂全球3期KaiNETIC入组超4700人(2028年数据);口服小分子KAI-7535 2期已启动;KAI-4729三靶点计划2026年底前启动1期;口服ribupatide 3期计划2027上半年",
+      "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-reports-second-quarter-2026-financial-results-and",
+      "title": "Kailera Reports Second Quarter 2026 Financial Results and Provides Business Updates",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Corxel Pharmaceuticals",
+  "country": "US",
+  "type": "newco",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "CX11",
+    "mechanism": "口服小分子GLP-1受体激动剂",
+    "modality": "oral small molecule",
+    "phase": "Phase 2",
+    "origin": "licensed from Vincentage Pharma (2024);亚洲已完成3期",
+    "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/"
+   },
+   {
+    "asset": "CX12",
+    "mechanism": "口服小分子amylin受体激动剂",
+    "modality": "oral small molecule",
+    "phase": "preclinical",
+    "origin": "internal",
+    "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/"
+   }
+  ],
+  "strategy_summary": "Corxel(原Ji Xing)为引进亚洲资产的美国newco,2026年10月宣布与Amanat SPAC合并,拟将两项肥胖药(CX11口服GLP-1、CX12 amylin)拆入上市实体,Biogen卒中药留在私有母公司。状态:交易预计2027年上半年交割,尚未完成,目前仍为独立公司但处于重组与CEO更替中。合并后现金约3.77亿美元,预计支撑至2029年,主要用于CX11 3期。",
+  "why_buy": [
+   "已有引进亚洲口服GLP-1的执行经验",
+   "SPAC/PIPE后现金3.77亿美元,公开市场平台便于后续融资",
+   "CX12 amylin为临床前,对更成熟的amylin或联用机制可能有兴趣"
+  ],
+  "why_not": [
+   "资金主要为CX11 3期预留,首付能力有限",
+   "CX11已占据口服GLP-1位置,冲突风险高",
+   "SPAC尚未交割且需要新CEO,战略重心为上市整合"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-10-26",
+    "signal": "宣布SPAC合并并拆分为肥胖专注公司",
+    "strength": "medium",
+    "url": "https://www.biopharmadive.com/news/corxel-pharmaceuticals-spac-public-obesity-drugs/872772/"
+   }
+  ],
+  "historical_deals": [
+   "2024 Corxel<-Vincentage CX11 (口服GLP-1,条款未核实)",
+   "2024 Corxel<-Biogen JX10 (卒中,非代谢)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "联用或互补机制的区域授权/共同开发,以里程碑为主",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "公司将成为肥胖专注型上市公司,CX11 3期和CX12 amylin为核心,属于有投入的优先领域;未见公开寻求新资产声明",
+    "evidence": [
+     {
+      "claim": "Corxel(原Ji Xing)于2026年10月26日宣布与SPAC Amanat合并上市:预计合并后现金约3.77亿美元(SPAC信托约7500万+PIPE约3亿),资金预计支撑至2029年,CX11计划2027上半年启动3期,CX12为临床前口服amylin",
+      "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/",
+      "title": "Corxel obesity oral GLP-1 Amanat SPAC merger",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "Corxel拆分为公开实体(两项肥胖药)与私有母公司(含Biogen授权的卒中药JX10),将在未来数月任命美国CEO;CX11来自Vincentage(2024)",
+      "url": "https://www.biopharmadive.com/news/corxel-pharmaceuticals-spac-public-obesity-drugs/872772/",
+      "title": "Corxel Pharmaceuticals SPAC public obesity drugs",
+      "source_type": "trade_media",
+      "date": "2026-10-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "CX11为中后期口服GLP-1,CX12为临床前amylin,缺少注射/长效与其他机制",
+    "evidence": [
+     {
+      "claim": "Corxel(原Ji Xing)于2026年10月26日宣布与SPAC Amanat合并上市:预计合并后现金约3.77亿美元(SPAC信托约7500万+PIPE约3亿),资金预计支撑至2029年,CX11计划2027上半年启动3期,CX12为临床前口服amylin",
+      "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/",
+      "title": "Corxel obesity oral GLP-1 Amanat SPAC merger",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近3年1笔肥胖相关引进(CX11,2024);Biogen卒中资产为非代谢",
+    "evidence": [
+     {
+      "claim": "Corxel拆分为公开实体(两项肥胖药)与私有母公司(含Biogen授权的卒中药JX10),将在未来数月任命美国CEO;CX11来自Vincentage(2024)",
+      "url": "https://www.biopharmadive.com/news/corxel-pharmaceuticals-spac-public-obesity-drugs/872772/",
+      "title": "Corxel Pharmaceuticals SPAC public obesity drugs",
+      "source_type": "trade_media",
+      "date": "2026-10-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到追加引进的公开信号;近期信号为融资与上市整合",
+    "evidence": [
+     {
+      "claim": "Corxel(原Ji Xing)于2026年10月26日宣布与SPAC Amanat合并上市:预计合并后现金约3.77亿美元(SPAC信托约7500万+PIPE约3亿),资金预计支撑至2029年,CX11计划2027上半年启动3期,CX12为临床前口服amylin",
+      "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/",
+      "title": "Corxel obesity oral GLP-1 Amanat SPAC merger",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "Corxel 2026年1月完成2.87亿美元D1轮,用于CX11美国2期、2型糖尿病中期研究并为3期做准备",
+      "url": "https://www.biospace.com/business/chinas-corxel-nabs-287m-series-d1-to-bankroll-glp-1-pill",
+      "title": "China's Corxel Nabs $287M Series D1 to Bankroll GLP-1 Pill",
+      "source_type": "tier1_media",
+      "date": "2026-01-23",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "合并后现金约3.77亿美元(整体项目资金),可用于新首付的空间有限",
+    "evidence": [
+     {
+      "claim": "Corxel(原Ji Xing)于2026年10月26日宣布与SPAC Amanat合并上市:预计合并后现金约3.77亿美元(SPAC信托约7500万+PIPE约3亿),资金预计支撑至2029年,CX11计划2027上半年启动3期,CX12为临床前口服amylin",
+      "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/",
+      "title": "Corxel obesity oral GLP-1 Amanat SPAC merger",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "SPAC尚未完成、需新任美国CEO,交易整合期决策迟缓",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Corxel(原Ji Xing)于2026年10月26日宣布与SPAC Amanat合并上市:预计合并后现金约3.77亿美元(SPAC信托约7500万+PIPE约3亿),资金预计支撑至2029年,CX11计划2027上半年启动3期,CX12为临床前口服amylin",
+      "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/",
+      "title": "Corxel obesity oral GLP-1 Amanat SPAC merger",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "Corxel拆分为公开实体(两项肥胖药)与私有母公司(含Biogen授权的卒中药JX10),将在未来数月任命美国CEO;CX11来自Vincentage(2024)",
+      "url": "https://www.biopharmadive.com/news/corxel-pharmaceuticals-spac-public-obesity-drugs/872772/",
+      "title": "Corxel Pharmaceuticals SPAC public obesity drugs",
+      "source_type": "trade_media",
+      "date": "2026-10-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   {
+    "factor": "资金主要用于CX11 3期,且CX11为竞争性口服GLP-1",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Corxel(原Ji Xing)于2026年10月26日宣布与SPAC Amanat合并上市:预计合并后现金约3.77亿美元(SPAC信托约7500万+PIPE约3亿),资金预计支撑至2029年,CX11计划2027上半年启动3期,CX12为临床前口服amylin",
+      "url": "https://www.medcitynews.com/2026/10/corxel-obesity-oral-glp-1-amanat-spac-merger-weight-loss-aman/",
+      "title": "Corxel obesity oral GLP-1 Amanat SPAC merger",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Rhythm Pharmaceuticals",
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "IMCIVREE (setmelanotide)",
+    "mechanism": "MC4R激动剂",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal",
+    "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update"
+   },
+   {
+    "asset": "bivamelagon",
+    "mechanism": "口服MC4R激动剂",
+    "modality": "oral small molecule",
+    "phase": "Phase 2",
+    "origin": "licensed from LG Chem",
+    "url": "https://seekingalpha.com/pr/20415037"
+   }
+  ],
+  "strategy_summary": "Rhythm专注罕见/遗传性与下丘脑性肥胖(MC4R通路),并非主流肥胖市场参与者:IMCIVREE于2026年3月获批用于获得性下丘脑性肥胖,Q3收入9210万美元。bivamelagon引自LG Chem。2026年11月Rhythm借入新债并重谈LG Chem付款;有媒体(未经公司确认)称AstraZeneca曾提出约100亿美元收购报价,独立性存在不确定性,需后续跟踪。",
+  "why_buy": [
+   "有已上市肥胖相关产品与专科商业化经验(美/欧/日/加)",
+   "有从LG Chem引进口服MC4R的先例"
+  ],
+  "why_not": [
+   "聚焦MC4R罕见/下丘脑性肥胖,与主流减重药战略关联弱",
+   "现金3.2亿美元但已承诺向LG Chem支付3.5亿美元并新增贷款,资本被占用",
+   "被传为收购目标(媒体未确认),可能不再作为独立买方"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-04",
+    "signal": "媒体报道AstraZeneca约100亿美元收购报价(未获公司确认)",
+    "strength": "weak",
+    "url": "https://finviz.com/news/414448/rhythm-pharmaceuticals-beats-as-hypothalamic-obesity-launch-accelerates-but-new-debt-and-lg-chem-payments-recast-the-story"
+   }
+  ],
+  "historical_deals": [
+   "2024 Rhythm<-LG Chem bivamelagon (年份据2025年报表述,条款未核实)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅在MC4R/下丘脑性肥胖相邻领域考虑区域授权",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "肥胖相邻但限于MC4R罕见病,对主流减重资产兴趣未见公开声明",
+    "evidence": [
+     {
+      "claim": "Rhythm 2025全年IMCIVREE净产品收入1.948亿美元;2025年底现金3.889亿美元;bivamelagon(口服MC4R激动剂)引自LG Chem,2026年底前计划启动下丘脑性肥胖3期",
+      "url": "https://seekingalpha.com/pr/20415037",
+      "title": "Rhythm Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "source_type": "trade_media",
+      "date": "2026-02-26",
+      "strength": "strong"
+     },
+     {
+      "claim": "Rhythm 2026年Q3 IMCIVREE收入9210万美元;现金3.209亿美元;FDA于2026年3月19日批准获得性下丘脑性肥胖;11月2日与HealthCare Royalty/Blackstone达成最高7.5亿美元定期贷款,并向LG Chem支付3.5亿美元换取降低bivamelagon特许权使用费",
+      "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "有已上市与口服MC4R,但缺少主流减重(GLP-1/amylin等)机制",
+    "evidence": [
+     {
+      "claim": "Rhythm 2025全年IMCIVREE净产品收入1.948亿美元;2025年底现金3.889亿美元;bivamelagon(口服MC4R激动剂)引自LG Chem,2026年底前计划启动下丘脑性肥胖3期",
+      "url": "https://seekingalpha.com/pr/20415037",
+      "title": "Rhythm Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "source_type": "trade_media",
+      "date": "2026-02-26",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近3年1笔相关引进(LG Chem bivamelagon)",
+    "evidence": [
+     {
+      "claim": "Rhythm 2025全年IMCIVREE净产品收入1.948亿美元;2025年底现金3.889亿美元;bivamelagon(口服MC4R激动剂)引自LG Chem,2026年底前计划启动下丘脑性肥胖3期",
+      "url": "https://seekingalpha.com/pr/20415037",
+      "title": "Rhythm Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "source_type": "trade_media",
+      "date": "2026-02-26",
+      "strength": "strong"
+     },
+     {
+      "claim": "Rhythm 2026年Q3 IMCIVREE收入9210万美元;现金3.209亿美元;FDA于2026年3月19日批准获得性下丘脑性肥胖;11月2日与HealthCare Royalty/Blackstone达成最高7.5亿美元定期贷款,并向LG Chem支付3.5亿美元换取降低bivamelagon特许权使用费",
+      "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "财报中无追加BD声明;近期信号为债务融资与LG Chem重谈",
+    "evidence": [
+     {
+      "claim": "Rhythm 2026年Q3 IMCIVREE收入9210万美元;现金3.209亿美元;FDA于2026年3月19日批准获得性下丘脑性肥胖;11月2日与HealthCare Royalty/Blackstone达成最高7.5亿美元定期贷款,并向LG Chem支付3.5亿美元换取降低bivamelagon特许权使用费",
+      "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "现金3.209亿美元(2026年9月30日),但已排除3.5亿美元LG Chem付款;另有最高7.5亿美元贷款额度(首期2.5亿美元)",
+    "evidence": [
+     {
+      "claim": "Rhythm 2026年Q3 IMCIVREE收入9210万美元;现金3.209亿美元;FDA于2026年3月19日批准获得性下丘脑性肥胖;11月2日与HealthCare Royalty/Blackstone达成最高7.5亿美元定期贷款,并向LG Chem支付3.5亿美元换取降低bivamelagon特许权使用费",
+      "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 4,
+    "rationale": "全球专科(美国73%、海外27%),覆盖美欧日加",
+    "evidence": [
+     {
+      "claim": "Rhythm 2026年Q3 IMCIVREE收入9210万美元;现金3.209亿美元;FDA于2026年3月19日批准获得性下丘脑性肥胖;11月2日与HealthCare Royalty/Blackstone达成最高7.5亿美元定期贷款,并向LG Chem支付3.5亿美元换取降低bivamelagon特许权使用费",
+      "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "传闻(未经证实)被AstraZeneca以约100亿美元报价,可能不再独立",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Finviz页面新闻列表显示:2026年11月4日有媒体(WSJ等)报道AstraZeneca曾向Rhythm提出约100亿美元报价;页面仅为标题,无公司确认、无结果",
+      "url": "https://finviz.com/news/414448/rhythm-pharmaceuticals-beats-as-hypothalamic-obesity-launch-accelerates-but-new-debt-and-lg-chem-payments-recast-the-story",
+      "title": "Rhythm Pharmaceuticals beats as hypothalamic obesity launch accelerates",
+      "source_type": "other",
+      "date": "2026-11-04",
+      "strength": "weak"
+     }
+    ]
+   },
+   {
+    "factor": "资金已承诺用于LG Chem付款和bivamelagon 3期",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Rhythm 2026年Q3 IMCIVREE收入9210万美元;现金3.209亿美元;FDA于2026年3月19日批准获得性下丘脑性肥胖;11月2日与HealthCare Royalty/Blackstone达成最高7.5亿美元定期贷款,并向LG Chem支付3.5亿美元换取降低bivamelagon特许权使用费",
+      "url": "https://finviz.com/news/414059/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update",
+      "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-11-03",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 0.1898,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Biohaven",
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "taldefgrobep alfa",
+    "mechanism": "肌肉抑素/激活素通路抑制剂",
+    "modality": "antibody-like biologic (皮下)",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results"
+   }
+  ],
+  "strategy_summary": "Biohaven的肥胖资产是肌肉抑素通路的taldefgrobep alfa(2期),2026年10月将2期扩展为含GLP-1联用组,顶线推迟到2027下半年,这意味着其可能需要GLP-1类伙伴,但未公开说明来源。公司主要动作是对外授权(Ono、SK Biopharmaceuticals)以补充现金;Q3现金仅1.64亿美元,另有2.64亿美元票据。",
+  "why_buy": [
+   "taldefgrobep联用GLP-1设计提示可能需要增肌/保肌联用伙伴",
+   "肌肉保留相关机制与新一代减重药可能互补(假设,需验证)"
+  ],
+  "why_not": [
+   "现金仅约1.64亿美元且有2.64亿美元票据,公司处于变现而非扩张模式",
+   "近期均为对外授权,无引进意图",
+   "战略重排后减少研发支出"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-10-29",
+    "signal": "肥胖2期加入GLP-1联用组,顶线推迟至2027下半年",
+    "strength": "weak",
+    "url": "https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results"
+   }
+  ],
+  "historical_deals": [
+   "2026-08 Biohaven->SK Biopharmaceuticals Kv7平台(对外)",
+   "2026-10 Biohaven->Ono MoDE降解剂(对外)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "联用试验合作(供应GLP-1类药物)或小规模共同开发",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "肥胖是管线领域之一,但2026年动作均为对外授权与成本削减,对引进肥胖资产无公开兴趣",
+    "evidence": [
+     {
+      "claim": "Biohaven 2026年Q1:现金约3.518亿美元;taldefgrobep alfa(肌肉抑素-激活素通路抑制剂)肥胖2期2026年一季度入组完成;公司已进行战略重排并降低研发支出",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000044/a2026q1bhvnearningsprex991.htm",
+      "title": "Biohaven Ltd. Form 8-K Q1 2026 earnings",
+      "source_type": "company_filing",
+      "date": "2026-05-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "Biohaven于2026年10月授权Ono其MoDE降解剂(日韩台东盟),8月向SK Biopharmaceuticals授权Kv7平台(总额4亿美元现金+最高1.5亿美元里程碑);均为对外授权,表明公司处于变现/外部合作模式",
+      "url": "https://www.securities.io/biohaven-q3-loss-narrows-as-fda-accepts-vyglxia-nda-resubmission/",
+      "title": "Biohaven Q3 loss narrows as FDA accepts Vyglxia NDA resubmission",
+      "source_type": "other",
+      "date": "2026-10",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅一个肌肉抑素通路2期资产(单一机制),且试验新增GLP-1联用组,存在明显缺口",
+    "evidence": [
+     {
+      "claim": "Biohaven 2026年Q3:现金约1.64亿美元;肥胖2期因加入GLP-1联用组,顶线推迟至2027下半年;已获Ono 8000万美元首付并等待SK约3.5亿美元交割款;应付票据2.643亿美元",
+      "url": "https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results",
+      "title": "Biohaven reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-10-29",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "以对外授权为主,偶发引进(如Knopp相关协议),肥胖领域无引进",
+    "evidence": [
+     {
+      "claim": "Biohaven 2026年Q1:现金约3.518亿美元;taldefgrobep alfa(肌肉抑素-激活素通路抑制剂)肥胖2期2026年一季度入组完成;公司已进行战略重排并降低研发支出",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001935979/000193597926000044/a2026q1bhvnearningsprex991.htm",
+      "title": "Biohaven Ltd. Form 8-K Q1 2026 earnings",
+      "source_type": "company_filing",
+      "date": "2026-05-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "Biohaven于2026年10月授权Ono其MoDE降解剂(日韩台东盟),8月向SK Biopharmaceuticals授权Kv7平台(总额4亿美元现金+最高1.5亿美元里程碑);均为对外授权,表明公司处于变现/外部合作模式",
+      "url": "https://www.securities.io/biohaven-q3-loss-narrows-as-fda-accepts-vyglxia-nda-resubmission/",
+      "title": "Biohaven Q3 loss narrows as FDA accepts Vyglxia NDA resubmission",
+      "source_type": "other",
+      "date": "2026-10",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有试验设计调整这一弱信号,无BD声明",
+    "evidence": [
+     {
+      "claim": "Biohaven 2026年Q3:现金约1.64亿美元;肥胖2期因加入GLP-1联用组,顶线推迟至2027下半年;已获Ono 8000万美元首付并等待SK约3.5亿美元交割款;应付票据2.643亿美元",
+      "url": "https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results",
+      "title": "Biohaven reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-10-29",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "Q3现金约1.64亿美元,另有Ono 8000万美元与SK约3.5亿美元待交割款;同时有2.64亿美元票据",
+    "evidence": [
+     {
+      "claim": "Biohaven 2026年Q3:现金约1.64亿美元;肥胖2期因加入GLP-1联用组,顶线推迟至2027下半年;已获Ono 8000万美元首付并等待SK约3.5亿美元交割款;应付票据2.643亿美元",
+      "url": "https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results",
+      "title": "Biohaven reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-10-29",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "现金紧张、变现模式,无引进能力与意愿",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Biohaven 2026年Q3:现金约1.64亿美元;肥胖2期因加入GLP-1联用组,顶线推迟至2027下半年;已获Ono 8000万美元首付并等待SK约3.5亿美元交割款;应付票据2.643亿美元",
+      "url": "https://finviz.com/news/411988/biohaven-reports-recent-business-developments-and-third-quarter-2026-financial-results",
+      "title": "Biohaven reports third quarter 2026 financial results",
+      "source_type": "company_press_release",
+      "date": "2026-10-29",
+      "strength": "strong"
+     },
+     {
+      "claim": "Biohaven于2026年10月授权Ono其MoDE降解剂(日韩台东盟),8月向SK Biopharmaceuticals授权Kv7平台(总额4亿美元现金+最高1.5亿美元里程碑);均为对外授权,表明公司处于变现/外部合作模式",
+      "url": "https://www.securities.io/biohaven-q3-loss-narrows-as-fda-accepts-vyglxia-nda-resubmission/",
+      "title": "Biohaven Q3 loss narrows as FDA accepts Vyglxia NDA resubmission",
+      "source_type": "other",
+      "date": "2026-10",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Alnylam Pharmaceuticals",
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "ALN-2232",
+    "mechanism": "siRNA(靶点本轮未核实)",
+    "modality": "siRNA",
+    "phase": "Phase 1",
+    "origin": "internal",
+    "url": "https://investors.alnylam.com/press-release?id=29491"
+   },
+   {
+    "asset": "ALN-4324",
+    "mechanism": "siRNA(2型糖尿病)",
+    "modality": "siRNA",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://investors.alnylam.com/press-release?id=29491"
+   }
+  ],
+  "strategy_summary": "Alnylam在2030战略中列出肥胖(ALN-2232,1期数据2026下半年)与2型糖尿病(ALN-4324)的自研siRNA,同时有zilebesiran(与Roche)高血压3期;提及'精选外部创新'但未点名任何方向。现金36亿美元,收入快速增长,具备大额交易能力,但战略以RNAi自研为主。",
+  "why_buy": [
+   "现金36亿美元且收入指引49-53亿美元,具备大额交易能力",
+   "有心代谢布局(高血压、糖尿病、肥胖)且设有外部创新预算",
+   "可考虑RNAi与incretin类药物联用或战略合作"
+  ],
+  "why_not": [
+   "肥胖管线仅1期,公司以RNAi平台自研为核心,不是传统资产引进方",
+   "未见肥胖资产引进的公开意图",
+   "商业化为罕见病/专科导向,缺少初级保健渠道"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-01-11",
+    "signal": "2030战略提及'精选外部创新'预算",
+    "strength": "weak",
+    "url": "https://investors.alnylam.com/press-release?id=29491"
+   }
+  ],
+  "historical_deals": [
+   "与Roche合作zilebesiran、与Regeneron合作ALN-HTT02(均为共同开发,非引进)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "联合开发或联用研究合作,而非独占引进",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "肥胖/糖尿病/高血压均在2030战略管线中,心代谢相邻且有外部创新预算,但未专门寻求肥胖资产",
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "有肥胖1期和糖尿病2期的自研siRNA,但缺少肽类/口服等主流减重机制与中后期肥胖资产",
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "主要合作为向Roche/Regeneron共同开发,引进式交易稀少",
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有'精选外部创新'这一弱信号",
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     },
+     {
+      "claim": "Zacks称Alnylam 2026年Q3业绩超预期后股价下跌约25%,因需求增长担忧(标题披露)",
+      "url": "https://zacks.com/stock/news/3019865/alny-stock-down-25-despite-q3-earnings-beat-on-demand-growth-concerns",
+      "title": "ALNY stock down 25% despite Q3 earnings beat on demand growth concerns",
+      "source_type": "trade_media",
+      "date": "2026-10",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "现金及有价证券36亿美元,2026年收入指引49-53亿美元",
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     },
+     {
+      "claim": "Alnylam 2026年Q3收入14.6亿美元(同比+17%),现金及有价证券36亿美元(2026年9月30日)",
+      "url": "https://www.quiverquant.com/news/Alnylam+Q3+Revenue+Rises+17%25+to+%241.46+Billion",
+      "title": "Alnylam Q3 Revenue Rises 17% to $1.46 Billion",
+      "source_type": "other",
+      "date": "2026-10-29",
+      "strength": "medium"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 4,
+    "rationale": "全球专科(罕见病/心脏)覆盖,非初级保健",
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "以RNAi自研为主,缺少引进肽类/小分子肥胖药的先例",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Alnylam 2030战略:预计将约30%收入投入非GAAP研发(含'精选外部创新');ALN-2232用于肥胖/体重管理,1期数据预计2026下半年;ALN-4324为2型糖尿病2期;2026净产品收入指引49-53亿美元",
+      "url": "https://investors.alnylam.com/press-release?id=29491",
+      "title": "Alnylam Launches 'Alnylam 2030' Strategy",
+      "source_type": "company_press_release",
+      "date": "2026-01-11",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 2.987,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Arrowhead Pharmaceuticals",
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "ARO-INHBE",
+    "mechanism": "siRNA靶向INHBE(Activin E)",
+    "modality": "siRNA",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://www.nasdaq.com/press-release/arrowhead-pharmaceuticals-announces-interim-clinical-data-rnai-based-obesity"
+   },
+   {
+    "asset": "ARO-ALK7",
+    "mechanism": "siRNA靶向ACVR1C(ALK7)",
+    "modality": "siRNA",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://www.nasdaq.com/press-release/arrowhead-pharmaceuticals-announces-interim-clinical-data-rnai-based-obesity"
+   }
+  ],
+  "strategy_summary": "Arrowhead是自研肥胖RNAi(INHBE、ALK7)的授权方而非引进方:既有数据显示与tirzepatide联用的初步信号,同时把ARO-PNPLA3授权给Madrigal。现金15.7亿美元。其战略兴趣在于为RNAi寻找incretin类联用伙伴或区域伙伴,而非引进资产。",
+  "why_buy": [
+   "自有RNAi与tirzepatide联用,需要incretin类联用伙伴(可能对新一代药物有联用试验兴趣)",
+   "现金15.7亿美元,2026财年收入快速增长"
+  ],
+  "why_not": [
+   "Arrowhead定位为授权方(如Madrigal),不是引进方",
+   "RNAi为核心平台,商业化经验有限",
+   "肥胖数据来自极小样本"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-01-06",
+    "signal": "公布INHBE/ALK7联用tirzepatide等1/2a期中期数据,未宣布伙伴",
+    "strength": "weak",
+    "url": "https://www.nasdaq.com/press-release/arrowhead-pharmaceuticals-announces-interim-clinical-data-rnai-based-obesity"
+   }
+  ],
+  "historical_deals": [
+   "2026-05 Arrowhead->Madrigal ARO-PNPLA3 (对外授权)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "联用临床合作(试验药物供应)而非引进",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "自有肥胖RNAi管线并以对外授权为主,对引进外部肥胖药无公开兴趣",
+    "evidence": [
+     {
+      "claim": "Arrowhead于2026年1月公布ARO-INHBE与ARO-ALK7的1/2a期中期数据:ARO-INHBE联用tirzepatide相对tirzepatide+安慰剂减重(16周)-9.4% vs -4.8%,内脏脂肪下降显著;样本很小(每组约3-5人);新闻稿未宣布合作伙伴",
+      "url": "https://www.nasdaq.com/press-release/arrowhead-pharmaceuticals-announces-interim-clinical-data-rnai-based-obesity",
+      "title": "Arrowhead announces interim clinical data from RNAi-based obesity programs",
+      "source_type": "company_press_release",
+      "date": "2026-01-06",
+      "strength": "strong"
+     },
+     {
+      "claim": "Arrowhead 2026财年Q3(截至6月30日):现金及证券15.669亿美元,收入7530万美元;披露Madrigal获ARO-PNPLA3 MASH全球授权(首付2500万美元,最高9.75亿美元)",
+      "url": "https://www.businesswire.com/news/home/20260804998802/en/",
+      "title": "Arrowhead Pharmaceuticals Reports Fiscal 2026 Third Quarter Results",
+      "source_type": "company_press_release",
+      "date": "2026-08-04",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "两个肥胖siRNA处于1/2a,缺少incretin等核心减重机制,联用设计显示需要incretin伙伴",
+    "evidence": [
+     {
+      "claim": "Arrowhead于2026年1月公布ARO-INHBE与ARO-ALK7的1/2a期中期数据:ARO-INHBE联用tirzepatide相对tirzepatide+安慰剂减重(16周)-9.4% vs -4.8%,内脏脂肪下降显著;样本很小(每组约3-5人);新闻稿未宣布合作伙伴",
+      "url": "https://www.nasdaq.com/press-release/arrowhead-pharmaceuticals-announces-interim-clinical-data-rnai-based-obesity",
+      "title": "Arrowhead announces interim clinical data from RNAi-based obesity programs",
+      "source_type": "company_press_release",
+      "date": "2026-01-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 1,
+    "rationale": "主要作为授权方,几乎不引进资产",
+    "evidence": [
+     {
+      "claim": "Arrowhead 2026财年Q3(截至6月30日):现金及证券15.669亿美元,收入7530万美元;披露Madrigal获ARO-PNPLA3 MASH全球授权(首付2500万美元,最高9.75亿美元)",
+      "url": "https://www.businesswire.com/news/home/20260804998802/en/",
+      "title": "Arrowhead Pharmaceuticals Reports Fiscal 2026 Third Quarter Results",
+      "source_type": "company_press_release",
+      "date": "2026-08-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "Madrigal CEO称2026年5月以2500万美元首付引进Arrowhead的1期RNAi疗法(J&J此前放弃),Arrowhead作为授权方",
+      "url": "https://www.fiercebiotech.com/biotech/its-making-difference-madrigal-ceo-talks-strategy-behind-mash-shopping-spree",
+      "title": "'It's making a difference': Madrigal CEO talks strategy behind MASH shopping spree",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未见引进意图的公开信号",
+    "evidence": [
+     {
+      "claim": "Arrowhead于2026年1月公布ARO-INHBE与ARO-ALK7的1/2a期中期数据:ARO-INHBE联用tirzepatide相对tirzepatide+安慰剂减重(16周)-9.4% vs -4.8%,内脏脂肪下降显著;样本很小(每组约3-5人);新闻稿未宣布合作伙伴",
+      "url": "https://www.nasdaq.com/press-release/arrowhead-pharmaceuticals-announces-interim-clinical-data-rnai-based-obesity",
+      "title": "Arrowhead announces interim clinical data from RNAi-based obesity programs",
+      "source_type": "company_press_release",
+      "date": "2026-01-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "现金及证券15.669亿美元(2026年6月30日),但仍在投入多个自研项目",
+    "evidence": [
+     {
+      "claim": "Arrowhead 2026财年Q3(截至6月30日):现金及证券15.669亿美元,收入7530万美元;披露Madrigal获ARO-PNPLA3 MASH全球授权(首付2500万美元,最高9.75亿美元)",
+      "url": "https://www.businesswire.com/news/home/20260804998802/en/",
+      "title": "Arrowhead Pharmaceuticals Reports Fiscal 2026 Third Quarter Results",
+      "source_type": "company_press_release",
+      "date": "2026-08-04",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "以授权方身份运作,与引进方角色不匹配",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Arrowhead 2026财年Q3(截至6月30日):现金及证券15.669亿美元,收入7530万美元;披露Madrigal获ARO-PNPLA3 MASH全球授权(首付2500万美元,最高9.75亿美元)",
+      "url": "https://www.businesswire.com/news/home/20260804998802/en/",
+      "title": "Arrowhead Pharmaceuticals Reports Fiscal 2026 Third Quarter Results",
+      "source_type": "company_press_release",
+      "date": "2026-08-04",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Hims & Hers Health",
+  "country": "US",
+  "type": "consumer_health",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [],
+  "strategy_summary": "Hims & Hers是远程医疗/消费健康渠道,不开发药物。2026年11月与Lilly达成品牌肥胖药销售协议(Zepbound、Foundayo),并承诺不再销售Lilly GLP-1的复方仿制品;此前2025年与Novo合作因复方药争议破裂。适合作为获批后商业渠道伙伴,而非资产的授权/收购方。",
+  "why_buy": [
+   "有约280万订阅用户和2026年约31亿美元收入指引的直接触达渠道",
+   "正转向品牌减重药并计划AI减重体验,对差异化(便利、耐受性)产品有渠道价值"
+  ],
+  "why_not": [
+   "无法开展临床开发或3期,不能作为资产的授权/收购方",
+   "已与Lilly达成品牌药协议,渠道竞争性绑定",
+   "Q3净亏损3300万美元,毛利率降低"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-11-06",
+    "signal": "与Lilly达成品牌肥胖药合作",
+    "strength": "medium",
+    "url": "https://www.morningstar.com/news/business-wire/20261106567564/lilly-and-hims-hers-expand-access-to-fda-approved-lilly-medicines"
+   }
+  ],
+  "historical_deals": [
+   "2026-11 Hims&Hers<-Lilly 渠道协议(非授权)",
+   "2025 Novo终止Wegovy合作(渠道)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "获批后的分销/商业合作,无授权首付",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "减重为其核心增长业务,但角色为渠道,不引进研发资产",
+    "evidence": [
+     {
+      "claim": "Hims & Hers 2026年Q3收入8.904亿美元(+49%),净亏损3300万美元;转向品牌减重药,毛利率降至57%;已与Lilly达成通过平台提供品牌肥胖药的协议",
+      "url": "https://www.fiercehealthcare.com/finance/hims-hers-reports-8904m-q3-revenue-tightens-2026-outlook",
+      "title": "Hims & Hers reports $890.4M Q3 revenue, tightens 2026 outlook",
+      "source_type": "trade_media",
+      "date": "2026-11",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年11月6日Lilly与Hims & Hers宣布扩大Lilly肥胖药(Zepbound、口服Foundayo)的自费销售渠道,Hims承诺不再提供Lilly GLP-1的复方仿制品",
+      "url": "https://www.morningstar.com/news/business-wire/20261106567564/lilly-and-hims-hers-expand-access-to-fda-approved-lilly-medicines",
+      "title": "Lilly and Hims & Hers expand access to FDA-approved Lilly medicines",
+      "source_type": "company_press_release",
+      "date": "2026-11-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "不开发药物,本维度不适用",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 1,
+    "rationale": "仅有渠道协议,未见药物授权引进",
+    "evidence": [
+     {
+      "claim": "2026年11月6日Lilly与Hims & Hers宣布扩大Lilly肥胖药(Zepbound、口服Foundayo)的自费销售渠道,Hims承诺不再提供Lilly GLP-1的复方仿制品",
+      "url": "https://www.morningstar.com/news/business-wire/20261106567564/lilly-and-hims-hers-expand-access-to-fda-approved-lilly-medicines",
+      "title": "Lilly and Hims & Hers expand access to FDA-approved Lilly medicines",
+      "source_type": "company_press_release",
+      "date": "2026-11-06",
+      "strength": "strong"
+     },
+     {
+      "claim": "2025年Novo曾因Hims销售复方GLP-1而终止Wegovy合作;Hims称正与Novo洽谈但无定论",
+      "url": "https://www.fiercehealthcare.com/health-tech/hims-hers-talks-renew-novo-nordisk-partnership-sell-wegovy-new-obesity-pill",
+      "title": "Hims & Hers in talks with Novo Nordisk to sell Wegovy injections, new obesity pill",
+      "source_type": "trade_media",
+      "date": "2025-11-03",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "转向品牌减重药与AI减重体验属弱信号,与资产引进无关",
+    "evidence": [
+     {
+      "claim": "Hims & Hers 2026年Q3收入8.904亿美元(+49%),净亏损3300万美元;转向品牌减重药,毛利率降至57%;已与Lilly达成通过平台提供品牌肥胖药的协议",
+      "url": "https://www.fiercehealthcare.com/finance/hims-hers-reports-8904m-q3-revenue-tightens-2026-outlook",
+      "title": "Hims & Hers reports $890.4M Q3 revenue, tightens 2026 outlook",
+      "source_type": "trade_media",
+      "date": "2026-11",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "约280万订阅用户,主要在美国的直接触达强项",
+    "evidence": [
+     {
+      "claim": "Hims & Hers 2026年Q3收入8.904亿美元(+49%),净亏损3300万美元;转向品牌减重药,毛利率降至57%;已与Lilly达成通过平台提供品牌肥胖药的协议",
+      "url": "https://www.fiercehealthcare.com/finance/hims-hers-reports-8904m-q3-revenue-tightens-2026-outlook",
+      "title": "Hims & Hers reports $890.4M Q3 revenue, tightens 2026 outlook",
+      "source_type": "trade_media",
+      "date": "2026-11",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Hims & Hers无法承担3期开发,不能引进未获批资产",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "Hims & Hers 2026年Q3收入8.904亿美元(+49%),净亏损3300万美元;转向品牌减重药,毛利率降至57%;已与Lilly达成通过平台提供品牌肥胖药的协议",
+      "url": "https://www.fiercehealthcare.com/finance/hims-hers-reports-8904m-q3-revenue-tightens-2026-outlook",
+      "title": "Hims & Hers reports $890.4M Q3 revenue, tightens 2026 outlook",
+      "source_type": "trade_media",
+      "date": "2026-11",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Nestle Health Science",
+  "country": "CH",
+  "type": "consumer_health",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Nestlé Health Science以营养与补充剂为主,不开发处方减重药。2026年出售主流VMS业务以聚焦高端科学营养,并计划开发针对GLP-1用药者副作用(如肌肉流失)的营养产品。更适合作为联合营养/伴随产品合作方,而非资产的授权方。",
+  "why_buy": [
+   "GLP-1用药者营养支持产品为潜在互补合作(肌肉/营养)",
+   "全球消费健康渠道"
+  ],
+  "why_not": [
+   "无处方药开发与授权经验",
+   "业务重整中,资金用于聚焦核心品类",
+   "不是资产的授权或收购方"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-08-01",
+    "signal": "宣布面向GLP-1用药者副作用的营养产品方向",
+    "strength": "weak",
+    "url": "https://www.nutraingredients.com/Article/2026/11/17/proof-is-now-the-price-of-entry-nestle-on-the-forces-reshaping-supplements/"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "伴随营养/联合营销合作,不涉授权首付",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "GLP-1伴随营养为机会性方向,与药物资产引进无关",
+    "evidence": [
+     {
+      "claim": "2026年9月2日Nestlé以10亿美元(约8亿瑞郎)将主流维生素/矿物质/补充剂业务出售给Yellow Wood Partners,保留Solgar与Pure Encapsulations等高端品牌,聚焦科学营养",
+      "url": "https://www.foodnavigator.com/Article/2026/09/02/nestle-sells-mainstream-vms-business-to-yellow-wood-partners-in-1bn-deal/",
+      "title": "Nestlé sheds mainstream VMS business in $1bn deal",
+      "source_type": "trade_media",
+      "date": "2026-09-02",
+      "strength": "medium"
+     },
+     {
+      "claim": "Nestlé 2026年8月表示将针对GLP-1用药者快速减重的副作用开发产品并使用AI研发;未披露具体产品或药企合作",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/proof-is-now-the-price-of-entry-nestle-on-the-forces-reshaping-supplements/",
+      "title": "Proof is now the price of entry: Nestle on the forces reshaping supplements",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "不开发处方药,本维度不适用",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 1,
+    "rationale": "未找到药物授权引进交易",
+    "evidence": [
+     {
+      "claim": "2026年9月2日Nestlé以10亿美元(约8亿瑞郎)将主流维生素/矿物质/补充剂业务出售给Yellow Wood Partners,保留Solgar与Pure Encapsulations等高端品牌,聚焦科学营养",
+      "url": "https://www.foodnavigator.com/Article/2026/09/02/nestle-sells-mainstream-vms-business-to-yellow-wood-partners-in-1bn-deal/",
+      "title": "Nestlé sheds mainstream VMS business in $1bn deal",
+      "source_type": "trade_media",
+      "date": "2026-09-02",
+      "strength": "medium"
+     },
+     {
+      "claim": "NutritionInsight报道Nestlé剥离主流维生素/矿物质/补充剂业务(标题披露)",
+      "url": "https://www.nutritioninsight.com/news/nestle-divestment-vitamins-minerals-supplements-business.html",
+      "title": "Nestlé to offload main vitamins, minerals & supplements business",
+      "source_type": "trade_media",
+      "date": "2026-09",
+      "strength": "weak"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号(GLP-1副作用营养产品计划)",
+    "evidence": [
+     {
+      "claim": "Nestlé 2026年8月表示将针对GLP-1用药者快速减重的副作用开发产品并使用AI研发;未披露具体产品或药企合作",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/proof-is-now-the-price-of-entry-nestle-on-the-forces-reshaping-supplements/",
+      "title": "Proof is now the price of entry: Nestle on the forces reshaping supplements",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "无处方药开发/授权能力,不是资产买方",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "2026年9月2日Nestlé以10亿美元(约8亿瑞郎)将主流维生素/矿物质/补充剂业务出售给Yellow Wood Partners,保留Solgar与Pure Encapsulations等高端品牌,聚焦科学营养",
+      "url": "https://www.foodnavigator.com/Article/2026/09/02/nestle-sells-mainstream-vms-business-to-yellow-wood-partners-in-1bn-deal/",
+      "title": "Nestlé sheds mainstream VMS business in $1bn deal",
+      "source_type": "trade_media",
+      "date": "2026-09-02",
+      "strength": "medium"
+     },
+     {
+      "claim": "Nestlé 2026年8月表示将针对GLP-1用药者快速减重的副作用开发产品并使用AI研发;未披露具体产品或药企合作",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/proof-is-now-the-price-of-entry-nestle-on-the-forces-reshaping-supplements/",
+      "title": "Proof is now the price of entry: Nestle on the forces reshaping supplements",
+      "source_type": "trade_media",
+      "date": "2026-11-17",
+      "strength": "weak"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Merck KGaA",
+  "country": "DE",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Merck KGaA(Darmstadt)的医药战略聚焦肿瘤、罕见病、神经免疫和生育;2025年以39亿美元收购SpringWorks。新CEO表示将扩大并购范围,但年报与管线中未提及肥胖,代谢仅为糖尿病/CM&E老产品(Glucophage)。2026年初反而在砍管线(含恒瑞引进的PARP1项目)。",
+  "why_buy": [
+   "新CEO称并购是关键增长杠杆,医药早中期管线'单薄'",
+   "有跨国商业网络和稳定现金流"
+  ],
+  "why_not": [
+   "未将肥胖列为战略领域,无肥胖/GLP-1管线或声明",
+   "正在精简管线,优先肿瘤/罕见病",
+   "刚完成SpringWorks大额收购并整合"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-03-05",
+    "signal": "2025年报未提及肥胖,CM&E仅为老糖尿病产品",
+    "strength": "weak",
+    "url": "https://www.emdgroup.com/en/news/q4-2025-05-03-2026"
+   }
+  ],
+  "historical_deals": [
+   "2025-04 Merck KGaA<-SpringWorks (肿瘤/罕见病,39亿美元,收购)",
+   "2023 Merck KGaA<-Hengrui PARP1 M9466 (已终止)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "若有意向,更可能为区域(欧洲)授权;目前无证据",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "战略领域为肿瘤/罕见病/神经免疫/生育,未提及肥胖",
+    "evidence": [
+     {
+      "claim": "Merck KGaA新CEO称将'扩大并购范围',医药管线中早中期'相当单薄',需外部创新;重点领域为肿瘤、罕见病、神经免疫和生育",
+      "url": "https://www.fiercepharma.com/pharma/merck-kgaa-looks-ma-bolster-its-rather-slim-pipeline",
+      "title": "Merck KGaA looks to M&A to bolster its 'rather slim' pipeline",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     },
+     {
+      "claim": "Merck KGaA 2025全年净销售额211.02亿欧元,医疗健康86.07亿欧元;代谢内容仅限CM&E(含Glucophage等),报告中未提及肥胖",
+      "url": "https://www.emdgroup.com/en/news/q4-2025-05-03-2026",
+      "title": "Merck KGaA: Guidance for 2025 Delivered, Growth Foundation in Place",
+      "source_type": "company_press_release",
+      "date": "2026-03-05",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "有SpringWorks收购和恒瑞授权,但均非代谢;近期反向砍项目",
+    "evidence": [
+     {
+      "claim": "Merck KGaA新CEO称将'扩大并购范围',医药管线中早中期'相当单薄',需外部创新;重点领域为肿瘤、罕见病、神经免疫和生育",
+      "url": "https://www.fiercepharma.com/pharma/merck-kgaa-looks-ma-bolster-its-rather-slim-pipeline",
+      "title": "Merck KGaA looks to M&A to bolster its 'rather slim' pipeline",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     },
+     {
+      "claim": "Merck KGaA 2026年初砍掉从恒瑞2023年以1.69亿美元引进的PARP1抑制剂M9466及SpringWorks来源的SW-682,趋向精简管线",
+      "url": "https://www.fiercebiotech.com/biotech/merck-kgaa-ending-pursuit-remaining-assets-39b-springworks-buyout",
+      "title": "Merck KGaA drops pipeline assets from SpringWorks buyout, Hengrui licensing deal",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有泛化的'扩大并购范围'声明,非针对肥胖,属弱到中等信号",
+    "evidence": [
+     {
+      "claim": "Merck KGaA新CEO称将'扩大并购范围',医药管线中早中期'相当单薄',需外部创新;重点领域为肿瘤、罕见病、神经免疫和生育",
+      "url": "https://www.fiercepharma.com/pharma/merck-kgaa-looks-ma-bolster-its-rather-slim-pipeline",
+      "title": "Merck KGaA looks to M&A to bolster its 'rather slim' pipeline",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "未将肥胖列为战略领域且正在精简非核心管线",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Merck KGaA新CEO称将'扩大并购范围',医药管线中早中期'相当单薄',需外部创新;重点领域为肿瘤、罕见病、神经免疫和生育",
+      "url": "https://www.fiercepharma.com/pharma/merck-kgaa-looks-ma-bolster-its-rather-slim-pipeline",
+      "title": "Merck KGaA looks to M&A to bolster its 'rather slim' pipeline",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "strong"
+     },
+     {
+      "claim": "Merck KGaA 2026年初砍掉从恒瑞2023年以1.69亿美元引进的PARP1抑制剂M9466及SpringWorks来源的SW-682,趋向精简管线",
+      "url": "https://www.fiercebiotech.com/biotech/merck-kgaa-ending-pursuit-remaining-assets-39b-springworks-buyout",
+      "title": "Merck KGaA drops pipeline assets from SpringWorks buyout, Hengrui licensing deal",
+      "source_type": "tier1_media",
+      "date": "2026",
+      "strength": "medium"
+     },
+     {
+      "claim": "Merck KGaA 2025全年净销售额211.02亿欧元,医疗健康86.07亿欧元;代谢内容仅限CM&E(含Glucophage等),报告中未提及肥胖",
+      "url": "https://www.emdgroup.com/en/news/q4-2025-05-03-2026",
+      "title": "Merck KGaA: Guidance for 2025 Delivered, Growth Foundation in Place",
+      "source_type": "company_press_release",
+      "date": "2026-03-05",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Servier",
+  "country": "FR",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Servier(法国基金会所有)的2030战略聚焦肿瘤(尤其罕见肿瘤),2026年以约25亿美元收购Day One;本轮未检索到肥胖或GLP-1的2026年管线或交易(仅有过期的GLP-1相关标题,未核实内容)。",
+  "why_buy": [
+   "基金会所有、可做长期投入,并有欧洲商业网络",
+   "刚完成大额并购,显示BD执行能力"
+  ],
+  "why_not": [
+   "战略重心为肿瘤,25亿美元资金刚被Day One占用",
+   "本轮未发现肥胖管线或意图",
+   "非上市,披露有限"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-04-23",
+    "signal": "完成Day One收购(肿瘤)",
+    "strength": "weak",
+    "url": "https://www.aap.com.au/aapreleases/cision20260423ae41998/"
+   }
+  ],
+  "historical_deals": [
+   "2026-03 Servier<-Day One Biopharmaceuticals (罕见肿瘤,约25亿美元,收购)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "区域(欧洲/新兴市场)授权,若出现意向",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "2030战略与最新大额交易均聚焦肿瘤,未见肥胖意向",
+    "evidence": [
+     {
+      "claim": "Servier于2026年3月宣布以约25亿美元收购Day One Biopharmaceuticals,强化罕见肿瘤靶向治疗(2030目标),计划以现有现金和投资支付,2026年4月完成",
+      "url": "https://servier.com/en/newsroom/acquisition-day-one-biopharmaceuticals-rare-oncology/",
+      "title": "Acquisition of Day One Biopharmaceuticals - rare oncology",
+      "source_type": "company_press_release",
+      "date": "2026-03-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "2026年有一笔大额收购(肿瘤)及其他平台合作,代谢领域引进未发现",
+    "evidence": [
+     {
+      "claim": "Servier于2026年3月宣布以约25亿美元收购Day One Biopharmaceuticals,强化罕见肿瘤靶向治疗(2030目标),计划以现有现金和投资支付,2026年4月完成",
+      "url": "https://servier.com/en/newsroom/acquisition-day-one-biopharmaceuticals-rare-oncology/",
+      "title": "Acquisition of Day One Biopharmaceuticals - rare oncology",
+      "source_type": "company_press_release",
+      "date": "2026-03-06",
+      "strength": "strong"
+     },
+     {
+      "claim": "Servier完成Day One收购",
+      "url": "https://www.aap.com.au/aapreleases/cision20260423ae41998/",
+      "title": "Servier completes the acquisition of Day One Biopharmaceuticals",
+      "source_type": "company_press_release",
+      "date": "2026-04-23",
+      "strength": "medium"
+     },
+     {
+      "claim": "STAT报道Servier 2026年3月收购Day One(儿童癌症,标题披露)",
+      "url": "https://www.statnews.com/2026/03/06/servier-dayone-pediatric-cancer/",
+      "title": "Servier acquires Day One (pediatric cancer)",
+      "source_type": "tier1_media",
+      "date": "2026-03-06",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "本轮未找到肥胖相关意图",
+    "evidence": [
+     {
+      "claim": "Servier于2026年3月宣布以约25亿美元收购Day One Biopharmaceuticals,强化罕见肿瘤靶向治疗(2030目标),计划以现有现金和投资支付,2026年4月完成",
+      "url": "https://servier.com/en/newsroom/acquisition-day-one-biopharmaceuticals-rare-oncology/",
+      "title": "Acquisition of Day One Biopharmaceuticals - rare oncology",
+      "source_type": "company_press_release",
+      "date": "2026-03-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "2026年资金与精力集中于肿瘤并购(Day One约25亿美元)",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Servier于2026年3月宣布以约25亿美元收购Day One Biopharmaceuticals,强化罕见肿瘤靶向治疗(2030目标),计划以现有现金和投资支付,2026年4月完成",
+      "url": "https://servier.com/en/newsroom/acquisition-day-one-biopharmaceuticals-rare-oncology/",
+      "title": "Acquisition of Day One Biopharmaceuticals - rare oncology",
+      "source_type": "company_press_release",
+      "date": "2026-03-06",
+      "strength": "strong"
+     },
+     {
+      "claim": "Servier完成Day One收购",
+      "url": "https://www.aap.com.au/aapreleases/cision20260423ae41998/",
+      "title": "Servier completes the acquisition of Day One Biopharmaceuticals",
+      "source_type": "company_press_release",
+      "date": "2026-04-23",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Menarini",
+  "country": "IT",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "bofanglutide (GZR18)",
+    "mechanism": "GLP-1受体激动剂(每两周一次)",
+    "modality": "peptide injectable",
+    "phase": "Phase 3",
+    "origin": "licensed from Gan & Lee (欧洲等39国)",
+    "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html"
+   }
+  ],
+  "strategy_summary": "Menarini于2026年9月以6200万欧元首付引进Gan & Lee的每两周一次GLP-1 bofanglutide(欧洲39国),标志其正式进入肥胖领域。该资产尚未获EMA批准,欧洲仍需3期。这是近期出现的有力信号,但同时意味着Menarini已有欧洲肥胖主力资产。",
+  "why_buy": [
+   "刚刚以肥胖进入战略完成授权,说明有意愿并有执行力",
+   "欧洲商业网络可覆盖区域授权",
+   "可能为联用/下一代组合寻找互补资产"
+  ],
+  "why_not": [
+   "刚签的bofanglutide欧洲授权已占据其肥胖位置,同类竞争资产冲突风险高",
+   "首付6200万欧元表明单笔预算在中等规模",
+   "资产尚未获批,需承担欧洲3期成本"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-09-04",
+    "signal": "以6200万欧元首付引进bofanglutide欧洲39国",
+    "strength": "medium",
+    "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html"
+   }
+  ],
+  "historical_deals": [
+   "2026-09 Menarini<-Gan & Lee bofanglutide (首付6200万欧元,最高6.64亿欧元,欧洲39国)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "若对接,更适合欧洲区域授权/共同推广,可与bofanglutide形成互补机制组合",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "将肥胖作为新战略并有实质投入(bofanglutide);未见'持续寻求更多资产'的明确声明,故评4",
+    "evidence": [
+     {
+      "claim": "2026年9月4日Gan & Lee与Menarini签署bofanglutide(GZR18,每两周一次GLP-1)欧洲等39国独占授权:首付6200万欧元,最高6.64亿欧元里程碑,双位数特许权使用费;中国3期和美国2期已达主要终点;欧洲尚需全球3期",
+      "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html",
+      "title": "Gan & Lee e Menarini Group collaborano per far progredire bofanglutide in Europa",
+      "source_type": "company_press_release",
+      "date": "2026-09-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "BioCentury称Gan & Lee的首个大型跨境交易使Menarini进入肥胖领域(标题披露)",
+      "url": "https://www.biocentury.com/article/660719/gan-lee-s-first-big-cross-border-deal-aids-menarini-push-into-obesity",
+      "title": "Gan & Lee's first big cross-border deal aids Menarini push into obesity",
+      "source_type": "tier1_media",
+      "date": "2026-09",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "仅有一个引进的肥胖资产(单一GLP-1机制),有明确缺口",
+    "evidence": [
+     {
+      "claim": "2026年9月4日Gan & Lee与Menarini签署bofanglutide(GZR18,每两周一次GLP-1)欧洲等39国独占授权:首付6200万欧元,最高6.64亿欧元里程碑,双位数特许权使用费;中国3期和美国2期已达主要终点;欧洲尚需全球3期",
+      "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html",
+      "title": "Gan & Lee e Menarini Group collaborano per far progredire bofanglutide in Europa",
+      "source_type": "company_press_release",
+      "date": "2026-09-04",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近3年1笔肥胖授权(2026年9月)",
+    "evidence": [
+     {
+      "claim": "2026年9月4日Gan & Lee与Menarini签署bofanglutide(GZR18,每两周一次GLP-1)欧洲等39国独占授权:首付6200万欧元,最高6.64亿欧元里程碑,双位数特许权使用费;中国3期和美国2期已达主要终点;欧洲尚需全球3期",
+      "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html",
+      "title": "Gan & Lee e Menarini Group collaborano per far progredire bofanglutide in Europa",
+      "source_type": "company_press_release",
+      "date": "2026-09-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "Pharma Letter报道Gan & Lee将肥胖药bofanglutide授权给Menarini用于欧洲(标题披露)",
+      "url": "https://www.thepharmaletter.com/pharma-news/gan-lee-licenses-obesity-drug-bofanglutide-to-menarini-for-europe",
+      "title": "Gan & Lee licenses obesity drug bofanglutide to Menarini for Europe",
+      "source_type": "trade_media",
+      "date": "2026-09",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "2026年9月的肥胖进入属于一个中等信号(进入肥胖领域);无进一步追加资产的声明",
+    "evidence": [
+     {
+      "claim": "2026年9月4日Gan & Lee与Menarini签署bofanglutide(GZR18,每两周一次GLP-1)欧洲等39国独占授权:首付6200万欧元,最高6.64亿欧元里程碑,双位数特许权使用费;中国3期和美国2期已达主要终点;欧洲尚需全球3期",
+      "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html",
+      "title": "Gan & Lee e Menarini Group collaborano per far progredire bofanglutide in Europa",
+      "source_type": "company_press_release",
+      "date": "2026-09-04",
+      "strength": "strong"
+     },
+     {
+      "claim": "BioCentury称Gan & Lee的首个大型跨境交易使Menarini进入肥胖领域(标题披露)",
+      "url": "https://www.biocentury.com/article/660719/gan-lee-s-first-big-cross-border-deal-aids-menarini-push-into-obesity",
+      "title": "Gan & Lee's first big cross-border deal aids Menarini push into obesity",
+      "source_type": "tier1_media",
+      "date": "2026-09",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "刚签的竞争性GLP-1欧洲授权,短期内追加同类资产的可能性低",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "2026年9月4日Gan & Lee与Menarini签署bofanglutide(GZR18,每两周一次GLP-1)欧洲等39国独占授权:首付6200万欧元,最高6.64亿欧元里程碑,双位数特许权使用费;中国3期和美国2期已达主要终点;欧洲尚需全球3期",
+      "url": "https://www.prnewswire.com/it/comunicati-stampa/gan--lee-e-menarini-group-collaborano-per-far-progredire-bofanglutide-in-europa-302869978.html",
+      "title": "Gan & Lee e Menarini Group collaborano per far progredire bofanglutide in Europa",
+      "source_type": "company_press_release",
+      "date": "2026-09-04",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Hikma Pharmaceuticals",
+  "country": "UK",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Hikma以注射剂仿制药和MENA专利药为主,2026年上半年收入17.28亿美元;在公开的中期业绩摘要和报道中未检索到GLP-1、利拉鲁肽、司美格鲁肽或肥胖的相关内容,因此无法验证'为GLP-1后续产品做准备'的假设。MENA区域合作活跃,提示可能是新兴市场分销授权方。",
+  "why_buy": [
+   "MENA区域新签十项合作,是区域授权方",
+   "注射剂生产与美国平台可用于肽类注射剂"
+  ],
+  "why_not": [
+   "本轮未找到任何GLP-1/肥胖战略声明",
+   "净债务/EBITDA 1.9x且上升",
+   "以仿制药为主,新一代未获批资产不是核心模式"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [
+   "2026上半年 Hikma MENA十项合作(未核实是否含代谢)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "MENA/新兴市场区域授权或分销",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "中期业绩摘要与报道均未出现肥胖/GLP-1,无公开兴趣",
+    "evidence": [
+     {
+      "claim": "Hikma 2026上半年收入17.28亿美元(+4%),净债务/核心EBITDA为1.9x(2025年底1.6x);在MENA新签十项合作,将'签署新合作'列为战略重点;摘要中未提及GLP-1、利拉鲁肽、司美格鲁肽或肥胖",
+      "url": "https://www.hikma.com/html-summary/hikma-pharmaceuticals-interim-results-2026/",
+      "title": "Hikma Pharmaceuticals Interim Results 2026",
+      "source_type": "company_press_release",
+      "date": "2026",
+      "strength": "medium"
+     },
+     {
+      "claim": "Hikma 2026上半年收入17.28亿美元(Branded 5.02亿、Injectables 6.85亿、Hikma Rx 5.20亿);新闻稿中未提及GLP-1",
+      "url": "https://www.nasdaq.com/articles/hikma-delivers-solid-h1-2026-performance-reiterates-full-year-outlook-stock",
+      "title": "Hikma Delivers Solid H1 2026 Performance",
+      "source_type": "trade_media",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 3,
+    "rationale": "MENA区域合作活跃(上半年十项),均非已证实的代谢/肥胖",
+    "evidence": [
+     {
+      "claim": "Hikma 2026上半年收入17.28亿美元(+4%),净债务/核心EBITDA为1.9x(2025年底1.6x);在MENA新签十项合作,将'签署新合作'列为战略重点;摘要中未提及GLP-1、利拉鲁肽、司美格鲁肽或肥胖",
+      "url": "https://www.hikma.com/html-summary/hikma-pharmaceuticals-interim-results-2026/",
+      "title": "Hikma Pharmaceuticals Interim Results 2026",
+      "source_type": "company_press_release",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到肥胖相关信号",
+    "evidence": [
+     {
+      "claim": "Hikma 2026上半年收入17.28亿美元(+4%),净债务/核心EBITDA为1.9x(2025年底1.6x);在MENA新签十项合作,将'签署新合作'列为战略重点;摘要中未提及GLP-1、利拉鲁肽、司美格鲁肽或肥胖",
+      "url": "https://www.hikma.com/html-summary/hikma-pharmaceuticals-interim-results-2026/",
+      "title": "Hikma Pharmaceuticals Interim Results 2026",
+      "source_type": "company_press_release",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "无肥胖战略声明,且杠杆上升",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Hikma 2026上半年收入17.28亿美元(+4%),净债务/核心EBITDA为1.9x(2025年底1.6x);在MENA新签十项合作,将'签署新合作'列为战略重点;摘要中未提及GLP-1、利拉鲁肽、司美格鲁肽或肥胖",
+      "url": "https://www.hikma.com/html-summary/hikma-pharmaceuticals-interim-results-2026/",
+      "title": "Hikma Pharmaceuticals Interim Results 2026",
+      "source_type": "company_press_release",
+      "date": "2026",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "STADA",
+  "country": "DE",
+  "type": "generics",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "Liraglutide STADA",
+    "mechanism": "GLP-1(Victoza参照仿制)",
+    "modality": "peptide injectable",
+    "phase": "marketed",
+    "origin": "internal(仿制)",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada"
+   }
+  ],
+  "strategy_summary": "STADA为德国仿制药/消费保健/专科三板块公司,2025年收入43亿欧元。公开表示已为semaglutide和liraglutide专利到期做准备,Liraglutide STADA于2026年7月获欧盟批准(糖尿病适应症)。其兴趣集中在仿制药及年度大量引进品种,而非创新肥胖资产。",
+  "why_buy": [
+   "已有GLP-1仿制产品并明确准备semaglutide等后续仿制,说明对GLP-1市场投入",
+   "2025年引进110个产品,区域授权执行力强",
+   "覆盖欧洲广泛药房/零售渠道"
+  ],
+  "why_not": [
+   "核心模式为仿制与成熟品牌,对未获批创新肥胖药兴趣未见证据",
+   "利润用于消费保健并购和生物类似药发布,资金分散",
+   "公开声明针对仿制品而非创新资产"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-07-15",
+    "signal": "Liraglutide STADA获欧盟批准",
+    "strength": "medium",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada"
+   }
+  ],
+  "historical_deals": [
+   "2025 STADA引进110个产品(类别未核实)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "欧洲区域授权/分销,以仿制或成熟阶段后续产品为主",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "GLP-1仿制与肥胖/糖尿病为明确准备方向(相邻代谢+声明),但对象为仿制药",
+    "evidence": [
+     {
+      "claim": "STADA 2025年报(2026年3月18日):调整后收入43亿欧元;CEO称已为semaglutide(Ozempic/Wegovy)和liraglutide(Saxenda/Victoza)的专利到期做好准备,'拥有充足的开发管线';2025年引进110个产品;评估消费保健并购",
+      "url": "https://www.presseportal.de/en/pm/13125/6237817",
+      "title": "STADA FY2025 results",
+      "source_type": "company_press_release",
+      "date": "2026-03-18",
+      "strength": "strong"
+     },
+     {
+      "claim": "EMA于2026年7月15日授予Liraglutide STADA(Victoza的混合型仿制产品,用于2型糖尿病)欧盟上市许可",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada",
+      "title": "Liraglutide STADA",
+      "source_type": "regulator",
+      "date": "2026-07-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "已有liraglutide,但缺少创新和长效/口服等新一代形态",
+    "evidence": [
+     {
+      "claim": "EMA于2026年7月15日授予Liraglutide STADA(Victoza的混合型仿制产品,用于2型糖尿病)欧盟上市许可",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada",
+      "title": "Liraglutide STADA",
+      "source_type": "regulator",
+      "date": "2026-07-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 3,
+    "rationale": "2025年引进110个产品,属活跃引进方,但本轮未证实其中代谢/肥胖创新资产",
+    "evidence": [
+     {
+      "claim": "STADA 2025年报(2026年3月18日):调整后收入43亿欧元;CEO称已为semaglutide(Ozempic/Wegovy)和liraglutide(Saxenda/Victoza)的专利到期做好准备,'拥有充足的开发管线';2025年引进110个产品;评估消费保健并购",
+      "url": "https://www.presseportal.de/en/pm/13125/6237817",
+      "title": "STADA FY2025 results",
+      "source_type": "company_press_release",
+      "date": "2026-03-18",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "CEO公开声明备战GLP-1专利到期,为一个中等信号(针对仿制而非创新资产)",
+    "evidence": [
+     {
+      "claim": "STADA 2025年报(2026年3月18日):调整后收入43亿欧元;CEO称已为semaglutide(Ozempic/Wegovy)和liraglutide(Saxenda/Victoza)的专利到期做好准备,'拥有充足的开发管线';2025年引进110个产品;评估消费保健并购",
+      "url": "https://www.presseportal.de/en/pm/13125/6237817",
+      "title": "STADA FY2025 results",
+      "source_type": "company_press_release",
+      "date": "2026-03-18",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "核心策略为仿制药,对未获批创新资产的授权意愿不明",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "STADA 2025年报(2026年3月18日):调整后收入43亿欧元;CEO称已为semaglutide(Ozempic/Wegovy)和liraglutide(Saxenda/Victoza)的专利到期做好准备,'拥有充足的开发管线';2025年引进110个产品;评估消费保健并购",
+      "url": "https://www.presseportal.de/en/pm/13125/6237817",
+      "title": "STADA FY2025 results",
+      "source_type": "company_press_release",
+      "date": "2026-03-18",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Gedeon Richter",
+  "country": "HU",
+  "type": "regional_pharma",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "semaglutide (Ozempic仿制)",
+    "mechanism": "GLP-1",
+    "modality": "peptide injectable",
+    "phase": "preclinical",
+    "origin": "co-development with Hetero (欧美申报2027)",
+    "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001"
+   },
+   {
+    "asset": "tirzepatide仿制",
+    "mechanism": "GLP-1/GIP",
+    "modality": "peptide injectable",
+    "phase": "Phase 1",
+    "origin": "co-development with Adalvo(FDA已接受两份ANDA,阶段表述为估计)",
+    "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/"
+   }
+  ],
+  "strategy_summary": "Richter(匈牙利,中东欧/独联体强势)在2026年6月与Hetero合作司美格鲁肽、8月与Adalvo扩大tirzepatide合作,另有Wegovy仿制合作,明确以GLP-1仿制品作为糖尿病/肥胖增长点。均为仿制或后续产品共同开发,而非创新资产引进。",
+  "why_buy": [
+   "2026年连续两笔GLP-1合作,战略明确且有商业化网络(欧洲、中亚)",
+   "擅长合作共同开发与成本利润分成模式"
+  ],
+  "why_not": [
+   "战略为仿制/后续产品,对创新资产授权意愿未被证实",
+   "已与多家伙伴绑定司美格鲁肽/tirzepatide,精力有限",
+   "现金与财务容量本轮未核实"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-08-06",
+    "signal": "扩大Adalvo tirzepatide合作",
+    "strength": "medium",
+    "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/"
+   },
+   {
+    "date": "2026-06-10",
+    "signal": "与Hetero合作司美格鲁肽",
+    "strength": "medium",
+    "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001"
+   }
+  ],
+  "historical_deals": [
+   "2026-06 Richter<->Hetero 司美格鲁肽共同开发",
+   "2026-08 Richter<->Adalvo tirzepatide(扩大),此前有Wegovy合作"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "欧洲/中亚区域授权或共同开发,采用利润分成",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "GLP-1/肥胖是其公开投入的增长方向,但属于仿制品,故评4而非5",
+    "evidence": [
+     {
+      "claim": "2026年6月10日Gedeon Richter与Hetero就司美格鲁肽注射液(Ozempic仿制)签署全球合作,Richter负责欧洲和中亚商业化,欧美申报计划2027年;新闻稿未涉及肥胖适应症",
+      "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001",
+      "title": "Richter and Hetero announce global cooperation on semaglutide injection",
+      "source_type": "trade_media",
+      "date": "2026-06-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年8月6日Richter与Adalvo扩大tirzepatide合作(此前已有Wegovy仿制合作),FDA已接受两份tirzepatide仿制药ANDA;Richter计划在参照药独占期结束后广泛提供糖尿病和肥胖仿制药",
+      "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/",
+      "title": "Richter obesity business: diabetes, weight-loss drugs",
+      "source_type": "trade_media",
+      "date": "2026-08-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "按评分表字面:有明确意图但无临床阶段创新肥胖资产;注意其意图是仿制,不是创新资产",
+    "evidence": [
+     {
+      "claim": "2026年6月10日Gedeon Richter与Hetero就司美格鲁肽注射液(Ozempic仿制)签署全球合作,Richter负责欧洲和中亚商业化,欧美申报计划2027年;新闻稿未涉及肥胖适应症",
+      "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001",
+      "title": "Richter and Hetero announce global cooperation on semaglutide injection",
+      "source_type": "trade_media",
+      "date": "2026-06-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年8月6日Richter与Adalvo扩大tirzepatide合作(此前已有Wegovy仿制合作),FDA已接受两份tirzepatide仿制药ANDA;Richter计划在参照药独占期结束后广泛提供糖尿病和肥胖仿制药",
+      "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/",
+      "title": "Richter obesity business: diabetes, weight-loss drugs",
+      "source_type": "trade_media",
+      "date": "2026-08-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近一年内2-3笔GLP-1共同开发/合作(Hetero、Adalvo),但均为仿制合作,不是严格的创新资产授权",
+    "evidence": [
+     {
+      "claim": "2026年6月10日Gedeon Richter与Hetero就司美格鲁肽注射液(Ozempic仿制)签署全球合作,Richter负责欧洲和中亚商业化,欧美申报计划2027年;新闻稿未涉及肥胖适应症",
+      "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001",
+      "title": "Richter and Hetero announce global cooperation on semaglutide injection",
+      "source_type": "trade_media",
+      "date": "2026-06-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年8月6日Richter与Adalvo扩大tirzepatide合作(此前已有Wegovy仿制合作),FDA已接受两份tirzepatide仿制药ANDA;Richter计划在参照药独占期结束后广泛提供糖尿病和肥胖仿制药",
+      "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/",
+      "title": "Richter obesity business: diabetes, weight-loss drugs",
+      "source_type": "trade_media",
+      "date": "2026-08-06",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 4,
+    "rationale": "12个月内2笔GLP-1合作(中等信号),但不是明确的'寻求创新资产'声明",
+    "evidence": [
+     {
+      "claim": "2026年6月10日Gedeon Richter与Hetero就司美格鲁肽注射液(Ozempic仿制)签署全球合作,Richter负责欧洲和中亚商业化,欧美申报计划2027年;新闻稿未涉及肥胖适应症",
+      "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001",
+      "title": "Richter and Hetero announce global cooperation on semaglutide injection",
+      "source_type": "trade_media",
+      "date": "2026-06-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年8月6日Richter与Adalvo扩大tirzepatide合作(此前已有Wegovy仿制合作),FDA已接受两份tirzepatide仿制药ANDA;Richter计划在参照药独占期结束后广泛提供糖尿病和肥胖仿制药",
+      "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/",
+      "title": "Richter obesity business: diabetes, weight-loss drugs",
+      "source_type": "trade_media",
+      "date": "2026-08-06",
+      "strength": "strong"
+     },
+     {
+      "claim": "Pharma Letter报道Richter与Hetero合作Ozempic仿制药(标题披露);vg.hu标题称Richter进入减重(Ozempic)业务",
+      "url": "https://www.vg.hu/penz-es-tokepiac/2026/06/richter-beszall-a-sulycsokkento-uzletbe-ozempic",
+      "title": "Richter beszáll a súlycsökkentő üzletbe (Ozempic)",
+      "source_type": "trade_media",
+      "date": "2026-06",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "欧洲及中亚商业化强势(单一主要区域)",
+    "evidence": [
+     {
+      "claim": "2026年6月10日Gedeon Richter与Hetero就司美格鲁肽注射液(Ozempic仿制)签署全球合作,Richter负责欧洲和中亚商业化,欧美申报计划2027年;新闻稿未涉及肥胖适应症",
+      "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001",
+      "title": "Richter and Hetero announce global cooperation on semaglutide injection",
+      "source_type": "trade_media",
+      "date": "2026-06-10",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "以仿制品合作为主,创新资产授权意愿不明且已有多笔GLP-1合作占用资源",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "2026年6月10日Gedeon Richter与Hetero就司美格鲁肽注射液(Ozempic仿制)签署全球合作,Richter负责欧洲和中亚商业化,欧美申报计划2027年;新闻稿未涉及肥胖适应症",
+      "url": "https://www.outsourcedpharma.com/doc/richter-and-hetero-announce-global-cooperation-development-commercialization-semaglutide-injection-generic-ozempic-0001",
+      "title": "Richter and Hetero announce global cooperation on semaglutide injection",
+      "source_type": "trade_media",
+      "date": "2026-06-10",
+      "strength": "strong"
+     },
+     {
+      "claim": "2026年8月6日Richter与Adalvo扩大tirzepatide合作(此前已有Wegovy仿制合作),FDA已接受两份tirzepatide仿制药ANDA;Richter计划在参照药独占期结束后广泛提供糖尿病和肥胖仿制药",
+      "url": "https://www.economx.hu/vallalatok/2026/08/06/richter-elhizas-uzlet-cukorbetegseg-fogyasztoszerek/",
+      "title": "Richter obesity business: diabetes, weight-loss drugs",
+      "source_type": "trade_media",
+      "date": "2026-08-06",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04",
+  "evidence_basis": "generic_or_biosimilar",
+  "evidence_basis_note": "本档案中的战略、缺口、交易与意向证据均指向仿制药/生物类似药（已上市分子的仿制），不构成对创新在研资产的引进意向；评分时按 basis_caps 封顶。"
+ },
+ {
+  "company": "Neurocrine Biosciences",
+  "country": "US",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [],
+  "strategy_summary": "Neurocrine以神经/内分泌为核心(Ingrezza、Crenessity),2025年收入28.6亿美元、现金25.4亿美元。年报称CRF平台被扩展为'包括肥胖在内的新代谢药物类别',未点名具体候选药,表明有内部探索意向;2026年IPR&D预算仅约2000万美元,引进以早期小额为主。",
+  "why_buy": [
+   "现金25.4亿美元且盈利,具备大额交易能力",
+   "CRF平台明确指向代谢/肥胖,表示有兴趣但无临床阶段肥胖资产",
+   "有早期引进先例(小额首付)"
+  ],
+  "why_not": [
+   "肥胖仅为平台探索,未见清晰的外部引进计划",
+   "2026年IPR&D预算仅约2000万美元",
+   "商业化基础为神经/罕见内分泌专科,非初级保健"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-02-01",
+    "signal": "财报提及CRF平台拓展至肥胖代谢药物",
+    "strength": "weak",
+    "url": "https://seekingalpha.com/pr/20396559"
+   }
+  ],
+  "historical_deals": [
+   "2025 小额早期授权(合作伙伴/金额未披露)"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "若有兴趣,以美国专科或联合开发为主",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "代谢/肥胖在CRF平台拓展中被提及(相邻/新增兴趣),但非优先增长领域",
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "按评分表字面:有代谢/肥胖兴趣(CRF平台)但无临床阶段肥胖资产",
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "以小额早期引进为主,不含已证实的代谢资产",
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有平台拓展声明(弱信号)",
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "现金约25.4亿美元且盈利(2025年底)",
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "美国专科(神经/内分泌)较强,非初级保健和全球覆盖",
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "2026年外部引进预算小,肥胖目前仅为平台层面探索",
+    "severity": 1,
+    "evidence": [
+     {
+      "claim": "Neurocrine 2025全年收入28.605亿美元;2025年底现金约25.4亿美元;2026年新增CRF平台拓展为包括肥胖在内的新代谢药物类别(未点名候选药);2026年IPR&D仅约2000万美元",
+      "url": "https://seekingalpha.com/pr/20396559",
+      "title": "Neurocrine Biosciences reports fourth quarter and full year 2025 financial results",
+      "source_type": "trade_media",
+      "date": "2026-02",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 2.8605,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Royalty Pharma",
+  "country": "US",
+  "type": "mid_pharma",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Royalty Pharma是特许权/融资买方,不开发或商业化药物。其肥胖相关敞口为2025年参与Kailera B轮,及2026年与Zealand的特许权交易。2026年前九个月部署12亿美元,债务88亿美元。适合作为非稀释性融资/特许权买家而非资产授权方。",
+  "why_buy": [
+   "可为授权方或买方提供特许权融资或股权投资(如Kailera、Zealand先例)",
+   "资本部署能力强:前九个月部署12亿美元"
+  ],
+  "why_not": [
+   "不是药品授权/开发方,无法替代药企伙伴",
+   "债务88亿美元、现金5.14亿美元,单笔大额承诺受限",
+   "偏好已有后期数据的资产"
+  ],
+  "need_tags": [],
+  "recent_signals": [
+   {
+    "date": "2026-08-12",
+    "signal": "向Zealand购买rusfertide特许权1亿美元",
+    "strength": "weak",
+    "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/"
+   }
+  ],
+  "historical_deals": [
+   "2025-10 Royalty Pharma参与Kailera B轮",
+   "2026-08 Royalty Pharma<-Zealand rusfertide特许权"
+  ],
+  "contact_channel": null,
+  "suggested_deal_structure": "特许权/资金支持结构(与药企伙伴并行)",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "肥胖相关投资(Kailera、Zealand)说明对代谢领域有兴趣,但为融资角色",
+    "evidence": [
+     {
+      "claim": "Royalty Pharma 2026年8月与Zealand签署rusfertide 1亿美元特许权购买,CEO称这是第二次与Zealand合作,支持其肥胖与代谢健康管线",
+      "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/",
+      "title": "Royalty Pharma and Zealand Pharma enter into rusfertide funding agreement for $100 million",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "medium"
+     },
+     {
+      "claim": "Royalty Pharma参与Kailera 2025年10月6亿美元B轮融资",
+      "url": "https://www.biopharmadive.com/news/kailera-Series-B-bain-obesity-drugs-hengrui-GLP-1-GIP/802689",
+      "title": "Kailera Series B Bain obesity drugs Hengrui GLP-1 GIP",
+      "source_type": "trade_media",
+      "date": "2025-10-14",
+      "strength": "medium"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "不开发药物,本维度不适用",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "近3年1笔肥胖直接敞口(Kailera B轮);Zealand交易为rusfertide,不是肥胖",
+    "evidence": [
+     {
+      "claim": "Royalty Pharma参与Kailera 2025年10月6亿美元B轮融资",
+      "url": "https://www.biopharmadive.com/news/kailera-Series-B-bain-obesity-drugs-hengrui-GLP-1-GIP/802689",
+      "title": "Kailera Series B Bain obesity drugs Hengrui GLP-1 GIP",
+      "source_type": "trade_media",
+      "date": "2025-10-14",
+      "strength": "medium"
+     },
+     {
+      "claim": "Royalty Pharma 2026年8月与Zealand签署rusfertide 1亿美元特许权购买,CEO称这是第二次与Zealand合作,支持其肥胖与代谢健康管线",
+      "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/",
+      "title": "Royalty Pharma and Zealand Pharma enter into rusfertide funding agreement for $100 million",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "仅有弱信号:既有肥胖/代谢投资,无针对本资产的意向",
+    "evidence": [
+     {
+      "claim": "Royalty Pharma 2026年8月与Zealand签署rusfertide 1亿美元特许权购买,CEO称这是第二次与Zealand合作,支持其肥胖与代谢健康管线",
+      "url": "https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/",
+      "title": "Royalty Pharma and Zealand Pharma enter into rusfertide funding agreement for $100 million",
+      "source_type": "company_press_release",
+      "date": "2026-08-12",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "前九个月部署12亿美元,单季约3.6亿美元,但现金仅5.14亿美元且债务88亿美元",
+    "evidence": [
+     {
+      "claim": "Royalty Pharma 2026年Q3:组合收入8.9亿美元;现金5.14亿美元,债务本金88亿美元;前九个月资本部署12亿美元;新增交易含Zealand的rusfertide特许权1亿美元;摘要未提及肥胖",
+      "url": "https://finviz.com/news/415238/royalty-pharma-reports-third-quarter-2026-results",
+      "title": "Royalty Pharma reports third quarter 2026 results",
+      "source_type": "company_press_release",
+      "date": "2026-11-04",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "为融资方而非授权/开发方,无法单独完成商业化",
+    "severity": 3,
+    "evidence": [
+     {
+      "claim": "Royalty Pharma 2026年Q3:组合收入8.9亿美元;现金5.14亿美元,债务本金88亿美元;前九个月资本部署12亿美元;新增交易含Zealand的rusfertide特许权1亿美元;摘要未提及肥胖",
+      "url": "https://finviz.com/news/415238/royalty-pharma-reports-third-quarter-2026-results",
+      "title": "Royalty Pharma reports third quarter 2026 results",
+      "source_type": "company_press_release",
+      "date": "2026-11-04",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": null,
+  "revenue_year": null,
+  "researched_on": "2026-12-04"
+ },
+ {
+  "company": "Abbott",
+  "country": "US",
+  "type": "consumer_health",
+  "tier": "B",
+  "obesity_position": "absent",
+  "pipeline": [],
+  "strategy_summary": "Abbott业务为医疗器械、诊断、营养、已发布药品。本轮未发现其肥胖药物意图(其2026年第三季度新闻中也未涉及);2026年计划在2027年底前拆分营养业务。其潜在价值在于血糖监测/营养伴随产品的联合,而非药物授权。",
+  "why_buy": [
+   "全球渠道(营养、已发布药品)和血糖监测设备可为联用项目服务",
+   "现金流强,销售额443亿美元"
+  ],
+  "why_not": [
+   "不在肥胖药物开发,本轮无相关声明",
+   "正在推动营养业务拆分、整合Exact Sciences",
+   "已发布药品业务以新兴市场品牌仿制为主"
+  ],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "仅可探讨区域分销/联合营销,不涉授权首付",
+  "ratings": {
+   "strategy_fit": {
+    "score": 1,
+    "rationale": "本轮检索未找到肥胖药物兴趣的公开声明",
+    "evidence": [
+     {
+      "claim": "Abbott 2026年Q3收入130.1亿美元(营养22.6亿美元,已发布药品16.1亿美元);计划2027年底前将营养业务拆分独立上市;页面未提及肥胖/GLP-1药物合作",
+      "url": "https://grafa.com/en/news/united-states/abbott-q3-2026-revenue-13-billion-nutrition-spinoff",
+      "title": "Abbott Q3 2026 revenue $13 billion, nutrition spinoff",
+      "source_type": "other",
+      "date": "2026-10-21",
+      "strength": "medium"
+     },
+     {
+      "claim": "Abbott 2025全年销售额443.28亿美元,营养业务84.51亿美元;可见页面未显示肥胖/GLP-1内容(页面被截断,未必完整)",
+      "url": "https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook",
+      "title": "Abbott Reports Fourth-Quarter and Full-Year 2025 Results",
+      "source_type": "company_press_release",
+      "date": "2026-01-22",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "资产机制未披露;仅在提供情景且有具体证据时才评分",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 1,
+    "rationale": "本轮未发现代谢药物授权引进",
+    "evidence": [
+     {
+      "claim": "Abbott 2026年Q3收入130.1亿美元(营养22.6亿美元,已发布药品16.1亿美元);计划2027年底前将营养业务拆分独立上市;页面未提及肥胖/GLP-1药物合作",
+      "url": "https://grafa.com/en/news/united-states/abbott-q3-2026-revenue-13-billion-nutrition-spinoff",
+      "title": "Abbott Q3 2026 revenue $13 billion, nutrition spinoff",
+      "source_type": "other",
+      "date": "2026-10-21",
+      "strength": "medium"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 1,
+    "rationale": "未找到肥胖药物信号",
+    "evidence": [
+     {
+      "claim": "Abbott 2026年Q3收入130.1亿美元(营养22.6亿美元,已发布药品16.1亿美元);计划2027年底前将营养业务拆分独立上市;页面未提及肥胖/GLP-1药物合作",
+      "url": "https://grafa.com/en/news/united-states/abbott-q3-2026-revenue-13-billion-nutrition-spinoff",
+      "title": "Abbott Q3 2026 revenue $13 billion, nutrition spinoff",
+      "source_type": "other",
+      "date": "2026-10-21",
+      "strength": "medium"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "本轮未找到可核实的证据",
+    "evidence": []
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "无肥胖药物研发/授权战略,近期重点为营养拆分与诊断整合",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Abbott 2026年Q3收入130.1亿美元(营养22.6亿美元,已发布药品16.1亿美元);计划2027年底前将营养业务拆分独立上市;页面未提及肥胖/GLP-1药物合作",
+      "url": "https://grafa.com/en/news/united-states/abbott-q3-2026-revenue-13-billion-nutrition-spinoff",
+      "title": "Abbott Q3 2026 revenue $13 billion, nutrition spinoff",
+      "source_type": "other",
+      "date": "2026-10-21",
+      "strength": "medium"
+     }
+    ]
+   }
+  ],
+  "revenue_usd_bn": 44.328,
+  "revenue_year": 2025,
+  "researched_on": "2026-12-04"
+ }
+]

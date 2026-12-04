@@ -1,0 +1,1727 @@
+[
+ {
+  "company": "ExampleCo A",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "FAKE-000",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/0"
+   }
+  ],
+  "strategy_summary": "ExampleCo A is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/900",
+      "title": "Synthetic source 900",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-01-10",
+    "signal": "Synthetic signal",
+    "strength": "strong",
+    "url": "https://example.com/sig/0"
+   }
+  ],
+  "historical_deals": [
+   "2025-05-exampleco-a-fake"
+  ],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://example.org/partner/0"
+  },
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/1",
+      "title": "Synthetic source 1",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/2",
+      "title": "Synthetic source 2",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/4",
+      "title": "Synthetic source 4",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/5",
+      "title": "Synthetic source 5",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 2,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/6",
+      "title": "Synthetic source 6",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 2,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/7",
+      "title": "Synthetic source 7",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Synthetic competing in-house asset",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/950",
+      "title": "Synthetic source 950",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo B",
+  "country": "CH",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "leader",
+  "pipeline": [
+   {
+    "asset": "FAKE-001",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/1"
+   }
+  ],
+  "strategy_summary": "ExampleCo B is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/901",
+      "title": "Synthetic source 901",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-02-10",
+    "signal": "Synthetic signal",
+    "strength": "strong",
+    "url": "https://example.com/sig/1"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 5,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/8",
+      "title": "Synthetic source 8",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/9",
+      "title": "Synthetic source 9",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/11",
+      "title": "Synthetic source 11",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/12",
+      "title": "Synthetic source 12",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 2,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/13",
+      "title": "Synthetic source 13",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 5,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/14",
+      "title": "Synthetic source 14",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo C",
+  "country": "US",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "leader",
+  "pipeline": [
+   {
+    "asset": "FAKE-002",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/2"
+   }
+  ],
+  "strategy_summary": "ExampleCo C is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/902",
+      "title": "Synthetic source 902",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-03-10",
+    "signal": "Synthetic signal",
+    "strength": "strong",
+    "url": "https://example.com/sig/2"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/15",
+      "title": "Synthetic source 15",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 3,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/16",
+      "title": "Synthetic source 16",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/18",
+      "title": "Synthetic source 18",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 3,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/19",
+      "title": "Synthetic source 19",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 4,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/20",
+      "title": "Synthetic source 20",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 2,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/21",
+      "title": "Synthetic source 21",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Synthetic competing in-house asset",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/952",
+      "title": "Synthetic source 952",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo D",
+  "country": "CH",
+  "type": "big_pharma",
+  "tier": "A",
+  "obesity_position": "leader",
+  "pipeline": [
+   {
+    "asset": "FAKE-003",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/3"
+   }
+  ],
+  "strategy_summary": "ExampleCo D is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/903",
+      "title": "Synthetic source 903",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-04-10",
+    "signal": "Synthetic signal",
+    "strength": "medium",
+    "url": "https://example.com/sig/3"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://example.org/partner/3"
+  },
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 5,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/22",
+      "title": "Synthetic source 22",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/23",
+      "title": "Synthetic source 23",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/25",
+      "title": "Synthetic source 25",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 4,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/26",
+      "title": "Synthetic source 26",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/27",
+      "title": "Synthetic source 27",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/28",
+      "title": "Synthetic source 28",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo E",
+  "country": "JP",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+   {
+    "asset": "FAKE-004",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/4"
+   }
+  ],
+  "strategy_summary": "ExampleCo E is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/904",
+      "title": "Synthetic source 904",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-05-10",
+    "signal": "Synthetic signal",
+    "strength": "weak",
+    "url": "https://example.com/sig/4"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/29",
+      "title": "Synthetic source 29",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 2,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/30",
+      "title": "Synthetic source 30",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 2,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/32",
+      "title": "Synthetic source 32",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/33",
+      "title": "Synthetic source 33",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/34",
+      "title": "Synthetic source 34",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 4,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/35",
+      "title": "Synthetic source 35",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Synthetic competing in-house asset",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/954",
+      "title": "Synthetic source 954",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo F",
+  "country": "JP",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "leader",
+  "pipeline": [
+   {
+    "asset": "FAKE-005",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/5"
+   }
+  ],
+  "strategy_summary": "ExampleCo F is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/905",
+      "title": "Synthetic source 905",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-06-10",
+    "signal": "Synthetic signal",
+    "strength": "weak",
+    "url": "https://example.com/sig/5"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/36",
+      "title": "Synthetic source 36",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/37",
+      "title": "Synthetic source 37",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/39",
+      "title": "Synthetic source 39",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/40",
+      "title": "Synthetic source 40",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 2,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/41",
+      "title": "Synthetic source 41",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 2,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/42",
+      "title": "Synthetic source 42",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo G",
+  "country": "US",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+   {
+    "asset": "FAKE-006",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/6"
+   }
+  ],
+  "strategy_summary": "ExampleCo G is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/906",
+      "title": "Synthetic source 906",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-07-10",
+    "signal": "Synthetic signal",
+    "strength": "strong",
+    "url": "https://example.com/sig/6"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://example.org/partner/6"
+  },
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/43",
+      "title": "Synthetic source 43",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/44",
+      "title": "Synthetic source 44",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/46",
+      "title": "Synthetic source 46",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/47",
+      "title": "Synthetic source 47",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/48",
+      "title": "Synthetic source 48",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 4,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/49",
+      "title": "Synthetic source 49",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Synthetic competing in-house asset",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/956",
+      "title": "Synthetic source 956",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo H",
+  "country": "JP",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+   {
+    "asset": "FAKE-007",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/7"
+   }
+  ],
+  "strategy_summary": "ExampleCo H is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/907",
+      "title": "Synthetic source 907",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-08-10",
+    "signal": "Synthetic signal",
+    "strength": "medium",
+    "url": "https://example.com/sig/7"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/50",
+      "title": "Synthetic source 50",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/51",
+      "title": "Synthetic source 51",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/54",
+      "title": "Synthetic source 54",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/55",
+      "title": "Synthetic source 55",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 2,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/56",
+      "title": "Synthetic source 56",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo I",
+  "country": "CH",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "challenger",
+  "pipeline": [
+   {
+    "asset": "FAKE-008",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/8"
+   }
+  ],
+  "strategy_summary": "ExampleCo I is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/908",
+      "title": "Synthetic source 908",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-01-10",
+    "signal": "Synthetic signal",
+    "strength": "weak",
+    "url": "https://example.com/sig/8"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 4,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/57",
+      "title": "Synthetic source 57",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/58",
+      "title": "Synthetic source 58",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/60",
+      "title": "Synthetic source 60",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/61",
+      "title": "Synthetic source 61",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 3,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/62",
+      "title": "Synthetic source 62",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 3,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/63",
+      "title": "Synthetic source 63",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Synthetic competing in-house asset",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/958",
+      "title": "Synthetic source 958",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo J",
+  "country": "JP",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "entrant",
+  "pipeline": [
+   {
+    "asset": "FAKE-009",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/9"
+   }
+  ],
+  "strategy_summary": "ExampleCo J is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "adherence",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/909",
+      "title": "Synthetic source 909",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-02-10",
+    "signal": "Synthetic signal",
+    "strength": "weak",
+    "url": "https://example.com/sig/9"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": {
+   "label": "Official partnering page",
+   "url": "https://example.org/partner/9"
+  },
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 3,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/64",
+      "title": "Synthetic source 64",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 4,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/65",
+      "title": "Synthetic source 65",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 4,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/67",
+      "title": "Synthetic source 67",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 2,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/68",
+      "title": "Synthetic source 68",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo <K> & Sons",
+  "country": "JP",
+  "type": "biotech",
+  "tier": "A",
+  "obesity_position": "absent_with_intent",
+  "pipeline": [
+   {
+    "asset": "FAKE-010",
+    "mechanism": "synthetic mechanism",
+    "modality": "peptide injectable",
+    "phase": "Phase 2",
+    "origin": "internal",
+    "url": "https://example.com/pipe/10"
+   }
+  ],
+  "strategy_summary": "ExampleCo <K> & Sons is a fictional company used only for tests.",
+  "why_buy": [
+   "Synthetic reason to buy A",
+   "Synthetic reason B"
+  ],
+  "why_not": [
+   "Synthetic reason to decline"
+  ],
+  "need_tags": [
+   {
+    "tag": "efficacy",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/910",
+      "title": "Synthetic source 910",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "recent_signals": [
+   {
+    "date": "2026-03-10",
+    "signal": "Synthetic signal",
+    "strength": "strong",
+    "url": "https://example.com/sig/10"
+   }
+  ],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": "ex-China license",
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/71",
+      "title": "Synthetic source 71",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": 5,
+    "rationale": "Synthetic rationale for pipeline_gap",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/72",
+      "title": "Synthetic source 72",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": 5,
+    "rationale": "Synthetic rationale for deal_history",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/74",
+      "title": "Synthetic source 74",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "intent_signal": {
+    "score": 5,
+    "rationale": "Synthetic rationale for intent_signal",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/75",
+      "title": "Synthetic source 75",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "financial_capacity": {
+    "score": 5,
+    "rationale": "Synthetic rationale for financial_capacity",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/76",
+      "title": "Synthetic source 76",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "commercial_reach": {
+    "score": 5,
+    "rationale": "Synthetic rationale for commercial_reach",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/77",
+      "title": "Synthetic source 77",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  },
+  "negative_factors": [
+   {
+    "factor": "Synthetic competing in-house asset",
+    "severity": 2,
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/960",
+      "title": "Synthetic source 960",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   }
+  ],
+  "researched_on": "2026-12-01"
+ },
+ {
+  "company": "ExampleCo L (low data)",
+  "country": "CN",
+  "type": "biotech",
+  "tier": "B",
+  "obesity_position": "leader",
+  "pipeline": [],
+  "strategy_summary": "ExampleCo L (low data) is a fictional company used only for tests.",
+  "why_buy": [],
+  "why_not": [],
+  "need_tags": [],
+  "recent_signals": [],
+  "historical_deals": [],
+  "contact_channel": null,
+  "suggested_deal_structure": null,
+  "ratings": {
+   "strategy_fit": {
+    "score": 2,
+    "rationale": "Synthetic rationale for strategy_fit",
+    "evidence": [
+     {
+      "claim": "Fake claim about ExampleCo",
+      "url": "https://example.com/src/78",
+      "title": "Synthetic source 78",
+      "source_type": "company_press_release",
+      "date": "2026-09-15",
+      "strength": "strong"
+     }
+    ]
+   },
+   "pipeline_gap": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "tech_complementarity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "deal_history": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "intent_signal": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "financial_capacity": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   },
+   "commercial_reach": {
+    "score": null,
+    "rationale": "Unknown",
+    "evidence": []
+   }
+  },
+  "negative_factors": [],
+  "researched_on": "2026-12-01"
+ }
+]

@@ -1,0 +1,27 @@
+# Asset profile. Fill what is known; leave the rest as Unknown.
+# Everything under `confidential` stays local: it must never be placed in a web search,
+# an external API call, or any outbound request unless the user explicitly authorises it.
+asset:
+  internal_code: Unknown            # do not use in searches
+  public_description: ""            # the only text that may be used to build external queries
+  therapeutic_area: ""              # e.g. obesity and metabolic disease
+  benchmark_product: ""             # e.g. tirzepatide
+  positioning: ""                   # e.g. next-generation weight-loss drug
+  development_stage: Unknown        # preclinical | Phase 1 | Phase 2 | Phase 3 | Unknown
+  modality: Unknown                 # peptide injectable | oral small molecule | ... | Unknown
+  target_mechanism: Unknown         # leave Unknown unless the user states it
+  route_and_frequency: Unknown
+  territories_available: global
+deal:
+  models_considered: []             # license-out | co-development | regional license | asset sale | commercial partnership
+  scoring_preset: default           # default | regional_license | asset_acquisition | preclinical_asset
+differentiation_hypotheses:         # claims to be tested, not established advantages
+  # each: tag (from config/scoring.json need_tags), status: hypothesis | supported_by_data, data_available: ""
+  - {tag: efficacy, status: hypothesis, data_available: ""}
+scenario_tags: []                   # tags the user wants scored as if proven; empty = mechanism-agnostic base case
+confidential:
+  structure_or_sequence: Unknown
+  target_details: Unknown
+  clinical_data: Unknown
+  patent_strategy: Unknown
+  external_sharing_authorised: false

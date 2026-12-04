@@ -1,0 +1,10 @@
+{
+ "summary": "Synthetic radar summary",
+ "new_signals": [
+  {
+   "company": "ExampleCo B",
+   "change": "up 2 ranks",
+   "note": null
+  }
+ ]
+}
