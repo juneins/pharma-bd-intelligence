@@ -8,10 +8,11 @@ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft
 .bdmap .grid{stroke:var(--grid);stroke-width:1}
 .bdmap .guide{stroke:var(--guide);stroke-width:1;stroke-dasharray:6 4}
 .bdmap .frame{fill:none;stroke:var(--muted);stroke-width:1}
-.bdmap text{fill:var(--ink);font-size:11px}
+.bdmap text{fill:var(--ink);font-size:15.5px}
 .bdmap .tick,.bdmap .axt{fill:var(--muted)}
-.bdmap .axt{font-size:12px}
-.bdmap .quad{fill:var(--muted);font-size:13px;font-weight:600;opacity:.75}
+.bdmap .tick{font-size:14px}
+.bdmap .axt{font-size:16px;font-weight:600}
+.bdmap .quad{fill:var(--muted);font-size:16.5px;font-weight:600;opacity:.75}
 .bdmap .lbl{paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
 .bdmap .leader{stroke:var(--muted);stroke-width:.8}
 .bdmap .bubble{stroke:var(--ink);stroke-width:1.4}
@@ -117,22 +118,24 @@ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft
 <circle class="bubble hollow" cx="514.2" cy="311.7" r="3.5"><title>Torrent Pharmaceuticals | 得分 51.0 | 置信度 低 (42)</title></circle>
 <circle class="bubble hollow" cx="615.9" cy="319.4" r="3.5"><title>Yuhan | 得分 57.8 | 置信度 低 (38)</title></circle>
 <circle class="bubble hollow" cx="533.2" cy="278.8" r="3.5"><title>Zydus Lifesciences | 得分 47.0 | 置信度 中 (60)</title></circle>
-<text class="lbl" x="567.5" y="31.5">Eli Lilly</text>
-<text class="lbl" x="567.5" y="54.2">Novo Nordisk</text>
-<text class="lbl" x="628.7" y="196.4">Menarini</text>
-<text class="lbl" x="731.0" y="196.4">Eurofarma</text>
-<text class="lbl" x="713.0" y="178.4">Cipla</text>
-<text class="lbl" x="644.6" y="105.1">Pfizer</text>
-<text class="lbl" x="721.8" y="328.2">Neurocrine Biosciences</text>
-<text class="lbl" x="480.7" y="223.8">Chugai Pharmaceutical</text>
-<text class="lbl" x="409.7" y="196.4">Boehringer Ingelheim</text>
-<text class="lbl" x="717.3" y="214.4">HK inno.N</text>
-<text class="lbl" x="463.5" y="169.0">Madrigal Pharmaceuticals</text>
+<text class="lbl" x="567.5" y="34.0">Eli Lilly</text>
+<text class="lbl" x="567.5" y="56.7">Novo Nordisk</text>
+<text class="lbl" x="608.6" y="198.9">Menarini</text>
+<text class="lbl" x="731.0" y="198.9">Eurofarma</text>
+<text class="lbl" x="713.0" y="180.9">Cipla</text>
+<text class="lbl" x="644.6" y="107.6">Pfizer</text>
+<line class="leader" x1="706.5" y1="312.4" x2="706.5" y2="282.4"/>
+<text class="lbl" x="609.0" y="279.4">Neurocrine Biosciences</text>
+<text class="lbl" x="427.8" y="226.3">Chugai Pharmaceutical</text>
+<text class="lbl" x="359.3" y="198.9">Boehringer Ingelheim</text>
+<text class="lbl" x="717.3" y="216.9">HK inno.N</text>
+<text class="lbl" x="403.0" y="171.5">Madrigal Pharmaceuticals</text>
 <text class="lbl" x="563.2" y="259.6">Alnylam Pharmaceuticals</text>
-<text class="lbl" x="644.6" y="351.7">Bristol Myers Squibb</text>
-<text class="lbl" x="644.6" y="337.3">Sanofi</text>
-<line class="leader" x1="568.1" y1="289.5" x2="578.9" y2="278.7"/>
-<text class="lbl" x="578.9" y="275.7">Lupin</text>
+<text class="lbl" x="644.6" y="354.2">Bristol Myers Squibb</text>
+<line class="leader" x1="638.0" y1="342.5" x2="659.8" y2="364.2"/>
+<text class="lbl" x="659.8" y="379.2">Sanofi</text>
+<line class="leader" x1="563.1" y1="289.5" x2="528.5" y2="254.9"/>
+<text class="lbl" x="481.1" y="251.9">Lupin</text>
 <text class="axt" x="66" y="570" style="font-weight:600">证据置信度</text>
 <circle class="lg c-high" fill-opacity="0.85" cx="196" cy="566" r="8"/>
 <text x="210" y="570">高</text>

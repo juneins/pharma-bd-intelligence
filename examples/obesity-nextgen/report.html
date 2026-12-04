@@ -9,26 +9,28 @@
 @media (prefers-color-scheme:dark){:root{--bg:#16181b;--ink:#e8e8e8;--muted:#a0a4a8;--line:#363a3f;--soft:#1f2226;--accent:#7db4f5;--warn:#2b2615;--warnline:#8a7430}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;
-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",Roboto,Helvetica,Arial,sans-serif;font-size:15px}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.7;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",Roboto,Helvetica,Arial,sans-serif;font-size:17px;
+-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+p,li{line-height:1.8}
 a{color:var(--accent)}
 .page{max-width:1120px;margin:0 auto;padding:24px 20px 64px}
 header.top{border-bottom:2px solid var(--line);padding-bottom:12px;margin-bottom:16px}
 h1{font-size:1.9rem;line-height:1.25;margin:.2em 0}
 h2{font-size:1.4rem;margin:2.2em 0 .6em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
 h3{font-size:1.15rem;margin:1.6em 0 .5em}
-h4{font-size:.95rem;margin:1.2em 0 .35em;color:var(--muted);text-transform:none;letter-spacing:.02em}
+h4{font-size:1rem;margin:1.2em 0 .35em;color:var(--muted);text-transform:none;letter-spacing:.02em}
 nav.toc{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px 16px;margin:12px 0}
 nav.toc ol{margin:.3em 0;padding-left:1.4em;columns:2;column-gap:2em}
 nav.toc li{break-inside:avoid}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:4px 8px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:.8em 0}
 .facts>div{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
-.facts dt{font-size:.78rem;color:var(--muted)}
+.facts dt{font-size:.85rem;color:var(--muted)}
 .facts dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
 .tablewrap{overflow-x:auto;margin:.6em 0;border:1px solid var(--line);border-radius:6px;-webkit-overflow-scrolling:touch}
-table{border-collapse:collapse;width:100%;font-size:.86rem}
-th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.55}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{background:var(--soft);position:sticky;top:0;white-space:nowrap}
 td{min-width:4.5em}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -36,27 +38,49 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--soft) 60%,transparen
 article.card{border:1px solid var(--line);border-radius:10px;padding:4px 18px 14px;margin:18px 0;background:var(--bg)}
 article.card h3{margin-top:.8em}
 .fallback{border:1px dashed var(--warnline);background:var(--warn);border-radius:8px;padding:6px 14px;margin:.8em 0}
-.fb-label{font-size:.82rem;font-weight:700;margin:.4em 0}
-.note,.meta,.url{color:var(--muted);font-size:.85rem}
+.fb-label{font-size:.88rem;font-weight:700;margin:.4em 0}
+.note,.meta,.url{color:var(--muted);font-size:.9rem}
 .url{overflow-wrap:anywhere}
-.chip{display:inline-block;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:1px 10px;margin:2px 4px 2px 0;font-size:.82rem}
+.chip{display:inline-block;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:1px 10px;margin:2px 4px 2px 0;font-size:.88rem}
 sup.ref a{text-decoration:none;font-size:.78em;margin-left:1px}
 figure.chart{margin:1em 0;padding:0;overflow-x:auto}
 figure.chart svg{display:block;width:100%;height:auto;max-width:900px;margin:0 auto}
+section[aria-labelledby="sec-map"] ul{columns:3;column-gap:2em}
 details{margin:.6em 0}summary{cursor:pointer;color:var(--accent)}
 ol.sources li{margin:.5em 0;overflow-wrap:anywhere}
 code{background:var(--soft);padding:0 4px;border-radius:3px}
-footer{margin-top:40px;color:var(--muted);font-size:.8rem}
-@media (max-width:640px){body{font-size:14px}nav.toc ol{columns:1}h1{font-size:1.5rem}.page{padding:14px 10px 40px}}
+footer{margin-top:40px;color:var(--muted);font-size:.85rem}
+@media (max-width:640px){body{font-size:16px}nav.toc ol{columns:1}h1{font-size:1.5rem}.page{padding:14px 10px 40px}}
+@page{size:A4;margin:17mm 15mm 19mm;@bottom-center{content:counter(page) " / " counter(pages);font-size:9pt;color:#666}}
+@page wide{size:A4 landscape;margin:15mm 14mm 18mm;@bottom-center{content:counter(page) " / " counter(pages);font-size:9pt;color:#666}}
 @media print{
-:root{--bg:#fff;--ink:#000;--muted:#333;--line:#999;--soft:#eee;--accent:#000}
-body{font-size:10.5pt;background:#fff;color:#000}.page{max-width:none;padding:0}
+/* Any element wider than the page makes the browser shrink the WHOLE document, which is how
+   print text ends up tiny. Wide-table sections therefore get landscape pages and cells may wrap. */
+section[aria-labelledby="sec-map"],section[aria-labelledby="sec-long"],section[aria-labelledby="sec-deals"],section[aria-labelledby="sec-backtest"]{page:wide}
+section[aria-labelledby="sec-map"] figure.chart svg{width:auto;max-width:100%;max-height:138mm}
+section[aria-labelledby="sec-deals"] table{font-size:9pt}
+section[aria-labelledby="sec-deals"] th,section[aria-labelledby="sec-deals"] td{padding:3pt 4pt}
+section[aria-labelledby="sec-deals"] td:first-child{white-space:nowrap}
+:root{--bg:#fff;--ink:#111;--muted:#444;--line:#aaa;--soft:#f0f1f3;--accent:#111}
+body{font-size:12pt;line-height:1.75;background:#fff;color:#111}.page{max-width:none;padding:0}
+p,li{line-height:1.8;orphans:3;widows:3}
+h1{font-size:24pt}h2{font-size:17pt;margin-top:0}h3{font-size:14pt}h4{font-size:12pt;color:#222}
 nav.toc,.skip{display:none}
-a{color:#000;text-decoration:none}
+a{color:#111;text-decoration:none}
 .tablewrap{overflow:visible;border:0}
-th{position:static}
-table{font-size:8.5pt}
-tr,article.card,figure.chart,.fallback{break-inside:avoid}
+th{position:static;white-space:normal}
+table{font-size:10pt;line-height:1.5}
+th,td{padding:4pt 6pt}
+td{min-width:0;overflow-wrap:break-word}
+td.num,th.num{white-space:normal}
+table{max-width:100%}
+.facts{grid-template-columns:repeat(3,1fr)}
+.facts dt{font-size:9.5pt}.facts dd{font-size:11.5pt}
+.note,.meta,.url{font-size:10pt}.chip{font-size:10pt}
+sup.ref a{font-size:.8em}
+ol.sources li{font-size:10pt;margin:.35em 0}
+article.card{border:0;border-top:1.5pt solid #777;border-radius:0;padding:0;margin:14pt 0 0}
+tr,figure.chart,.fallback,.facts>div{break-inside:avoid}
 h2,h3,h4{break-after:avoid}
 h2{break-before:page}
 h2:first-of-type{break-before:auto}
@@ -89,10 +113,11 @@ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft
 .bdmap .grid{stroke:var(--grid);stroke-width:1}
 .bdmap .guide{stroke:var(--guide);stroke-width:1;stroke-dasharray:6 4}
 .bdmap .frame{fill:none;stroke:var(--muted);stroke-width:1}
-.bdmap text{fill:var(--ink);font-size:11px}
+.bdmap text{fill:var(--ink);font-size:15.5px}
 .bdmap .tick,.bdmap .axt{fill:var(--muted)}
-.bdmap .axt{font-size:12px}
-.bdmap .quad{fill:var(--muted);font-size:13px;font-weight:600;opacity:.75}
+.bdmap .tick{font-size:14px}
+.bdmap .axt{font-size:16px;font-weight:600}
+.bdmap .quad{fill:var(--muted);font-size:16.5px;font-weight:600;opacity:.75}
 .bdmap .lbl{paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
 .bdmap .leader{stroke:var(--muted);stroke-width:.8}
 .bdmap .bubble{stroke:var(--ink);stroke-width:1.4}
@@ -198,22 +223,24 @@ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft
 <circle class="bubble hollow" cx="514.2" cy="311.7" r="3.5"><title>Torrent Pharmaceuticals | 得分 51.0 | 置信度 低 (42)</title></circle>
 <circle class="bubble hollow" cx="615.9" cy="319.4" r="3.5"><title>Yuhan | 得分 57.8 | 置信度 低 (38)</title></circle>
 <circle class="bubble hollow" cx="533.2" cy="278.8" r="3.5"><title>Zydus Lifesciences | 得分 47.0 | 置信度 中 (60)</title></circle>
-<text class="lbl" x="567.5" y="31.5">Eli Lilly</text>
-<text class="lbl" x="567.5" y="54.2">Novo Nordisk</text>
-<text class="lbl" x="628.7" y="196.4">Menarini</text>
-<text class="lbl" x="731.0" y="196.4">Eurofarma</text>
-<text class="lbl" x="713.0" y="178.4">Cipla</text>
-<text class="lbl" x="644.6" y="105.1">Pfizer</text>
-<text class="lbl" x="721.8" y="328.2">Neurocrine Biosciences</text>
-<text class="lbl" x="480.7" y="223.8">Chugai Pharmaceutical</text>
-<text class="lbl" x="409.7" y="196.4">Boehringer Ingelheim</text>
-<text class="lbl" x="717.3" y="214.4">HK inno.N</text>
-<text class="lbl" x="463.5" y="169.0">Madrigal Pharmaceuticals</text>
+<text class="lbl" x="567.5" y="34.0">Eli Lilly</text>
+<text class="lbl" x="567.5" y="56.7">Novo Nordisk</text>
+<text class="lbl" x="608.6" y="198.9">Menarini</text>
+<text class="lbl" x="731.0" y="198.9">Eurofarma</text>
+<text class="lbl" x="713.0" y="180.9">Cipla</text>
+<text class="lbl" x="644.6" y="107.6">Pfizer</text>
+<line class="leader" x1="706.5" y1="312.4" x2="706.5" y2="282.4"/>
+<text class="lbl" x="609.0" y="279.4">Neurocrine Biosciences</text>
+<text class="lbl" x="427.8" y="226.3">Chugai Pharmaceutical</text>
+<text class="lbl" x="359.3" y="198.9">Boehringer Ingelheim</text>
+<text class="lbl" x="717.3" y="216.9">HK inno.N</text>
+<text class="lbl" x="403.0" y="171.5">Madrigal Pharmaceuticals</text>
 <text class="lbl" x="563.2" y="259.6">Alnylam Pharmaceuticals</text>
-<text class="lbl" x="644.6" y="351.7">Bristol Myers Squibb</text>
-<text class="lbl" x="644.6" y="337.3">Sanofi</text>
-<line class="leader" x1="568.1" y1="289.5" x2="578.9" y2="278.7"/>
-<text class="lbl" x="578.9" y="275.7">Lupin</text>
+<text class="lbl" x="644.6" y="354.2">Bristol Myers Squibb</text>
+<line class="leader" x1="638.0" y1="342.5" x2="659.8" y2="364.2"/>
+<text class="lbl" x="659.8" y="379.2">Sanofi</text>
+<line class="leader" x1="563.1" y1="289.5" x2="528.5" y2="254.9"/>
+<text class="lbl" x="481.1" y="251.9">Lupin</text>
 <text class="axt" x="66" y="570" style="font-weight:600">证据置信度</text>
 <circle class="lg c-high" fill-opacity="0.85" cx="196" cy="566" r="8"/>
 <text x="210" y="570">高</text>

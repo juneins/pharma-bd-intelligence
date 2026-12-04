@@ -48,6 +48,7 @@ scripts/
   validate_run.py             按数据约定校验一次运行
   score_buyers.py             买方评分模型
   generate_report.py          生成 Markdown / HTML 报告和 BD Mapping 气泡图
+  export_pdf.py               用本机 Chrome/Edge 把 HTML 报告导出为 PDF（可嵌入指定字体）
   diff_runs.py                Opportunity Radar：两次运行的差异
   backtest.py                 历史回测
   tests/                      单元测试（合成数据）

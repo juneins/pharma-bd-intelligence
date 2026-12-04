@@ -148,6 +148,20 @@ python scripts/generate_report.py --run . --lang zh --out-md report.md --out-htm
 Use the user's language for `--lang` (`zh` or `en`). Open the HTML once to check the chart and
 tables before handing it over.
 
+If the user wants a PDF:
+
+```
+python scripts/export_pdf.py --html report.html --out report.pdf
+```
+
+It drives a local Chrome, Chromium or Edge; the report's print stylesheet sets 12pt body text, puts
+the wide tables and the BD map on landscape pages and adds page numbers. On Linux servers pass
+`--font-dir` with TrueType-flavoured fonts (for example Noto Sans SC) so Chinese text embeds
+properly; the script's docstring explains why. Check the result: measure the font size actually
+embedded (`pdffonts`, or any PDF text tool), because one element wider than the page makes the
+browser shrink the whole document and the text comes out tiny. Exit code 2 means no browser was
+found; tell the user to print the HTML to PDF from their own browser.
+
 ### Step 7. Opportunity radar (incremental runs)
 
 On every run after the first:
